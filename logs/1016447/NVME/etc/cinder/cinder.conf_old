@@ -13,8 +13,8 @@ interface = public
 auth_type = password
 
 [DEFAULT]
-cinder_internal_tenant_user_id = b70bc9864113495baa4fbfc943813fdc
-cinder_internal_tenant_project_id = 5f1b06c1871d49abadd972dc18864c0c
+cinder_internal_tenant_user_id = 10172ac26404431aab93287156653944
+cinder_internal_tenant_project_id = 07cb9bbfdc6b4f59ac131714c2401021
 graceful_shutdown_timeout = 5
 glance_api_servers = http://10.132.239.111/image
 log_color = True
@@ -105,3 +105,6 @@ auth_url = http://10.132.239.111/identity
 interface = public
 auth_type = password
 send_service_user_token = True
+
+[os_brick]
+lock_path = /opt/stack/data/os_brick
