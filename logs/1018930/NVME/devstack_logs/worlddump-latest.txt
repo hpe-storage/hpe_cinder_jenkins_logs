@@ -1,0 +1,600 @@
+
+File System Summary
+===================
+
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              1.6G  2.2M  1.6G   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   98G   24G   70G  25% /
+tmpfs                              7.9G  4.0K  7.9G   1% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+tmpfs                              7.9G  220K  7.9G   1% /run/qemu
+/dev/sda2                          2.0G  201M  1.6G  11% /boot
+tmpfs                              1.6G   16K  1.6G   1% /run/user/0
+tmpfs                              512M  123M  390M  24% /opt/stack/data/etcd
+
+
+Process Listing
+===============
+
+ps axo user,ppid,pid,pcpu,pmem,vsz,rss,tty,stat,start,time,args
+---------------------------------------------------------------
+
+USER        PPID     PID %CPU %MEM    VSZ   RSS TT       STAT  STARTED     TIME COMMAND
+root           0       1  0.7  0.0  23148 14644 ?        Ss     Nov 25 01:24:35 /usr/lib/systemd/systemd --system --deserialize=35
+root           0       2  0.0  0.0      0     0 ?        S      Nov 25 00:00:01 [kthreadd]
+root           2       3  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [pool_workqueue_release]
+root           2       4  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-rcu_g]
+root           2       5  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-rcu_p]
+root           2       6  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-slub_]
+root           2       7  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-netns]
+root           2      12  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-mm_pe]
+root           2      13  0.0  0.0      0     0 ?        I      Nov 25 00:00:00 [rcu_tasks_kthread]
+root           2      14  0.0  0.0      0     0 ?        I      Nov 25 00:00:00 [rcu_tasks_rude_kthread]
+root           2      15  0.0  0.0      0     0 ?        I      Nov 25 00:00:00 [rcu_tasks_trace_kthread]
+root           2      16  0.0  0.0      0     0 ?        S      Nov 25 00:00:45 [ksoftirqd/0]
+root           2      17  0.0  0.0      0     0 ?        I      Nov 25 00:11:13 [rcu_preempt]
+root           2      18  0.0  0.0      0     0 ?        S      Nov 25 00:00:10 [migration/0]
+root           2      19  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [idle_inject/0]
+root           2      20  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [cpuhp/0]
+root           2      21  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [cpuhp/1]
+root           2      22  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [idle_inject/1]
+root           2      23  0.0  0.0      0     0 ?        S      Nov 25 00:00:11 [migration/1]
+root           2      24  0.0  0.0      0     0 ?        S      Nov 25 00:00:46 [ksoftirqd/1]
+root           2      27  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [cpuhp/2]
+root           2      28  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [idle_inject/2]
+root           2      29  0.0  0.0      0     0 ?        S      Nov 25 00:00:10 [migration/2]
+root           2      30  0.0  0.0      0     0 ?        S      Nov 25 00:00:48 [ksoftirqd/2]
+root           2      33  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [cpuhp/3]
+root           2      34  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [idle_inject/3]
+root           2      35  0.0  0.0      0     0 ?        S      Nov 25 00:00:10 [migration/3]
+root           2      36  0.0  0.0      0     0 ?        S      Nov 25 00:00:42 [ksoftirqd/3]
+root           2      43  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [kdevtmpfs]
+root           2      44  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-inet_]
+root           2      45  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [kauditd]
+root           2      46  0.0  0.0      0     0 ?        S      Nov 25 00:00:01 [khungtaskd]
+root           2      47  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [oom_reaper]
+root           2      49  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-write]
+root           2      51  0.0  0.0      0     0 ?        S      Nov 25 00:00:37 [kcompactd0]
+root           2      52  0.0  0.0      0     0 ?        SN     Nov 25 00:00:00 [ksmd]
+root           2      54  0.0  0.0      0     0 ?        SN     Nov 25 00:00:00 [khugepaged]
+root           2      55  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-kinte]
+root           2      56  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-kbloc]
+root           2      57  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-blkcg]
+root           2      58  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/9-acpi]
+root           2      60  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-tpm_d]
+root           2      61  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-ata_s]
+root           2      62  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-md]
+root           2      63  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-md_bi]
+root           2      64  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-edac-]
+root           2      65  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-devfr]
+root           2      66  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [watchdogd]
+root           2      68  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-quota]
+root           2      70  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [kswapd0]
+root           2      71  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [ecryptfs-kthread]
+root           2      72  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-kthro]
+root           2      74  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/24-pciehp]
+root           2      75  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/25-pciehp]
+root           2      76  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/26-pciehp]
+root           2      77  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/27-pciehp]
+root           2      78  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/28-pciehp]
+root           2      79  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/29-pciehp]
+root           2      80  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/30-pciehp]
+root           2      81  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/31-pciehp]
+root           2      82  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/32-pciehp]
+root           2      83  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/33-pciehp]
+root           2      84  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/34-pciehp]
+root           2      85  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/35-pciehp]
+root           2      86  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/36-pciehp]
+root           2      87  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/37-pciehp]
+root           2      88  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/38-pciehp]
+root           2      89  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/39-pciehp]
+root           2      90  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/40-pciehp]
+root           2      91  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/41-pciehp]
+root           2      92  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/42-pciehp]
+root           2      93  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/43-pciehp]
+root           2      94  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/44-pciehp]
+root           2      95  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/45-pciehp]
+root           2      96  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/46-pciehp]
+root           2      97  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/47-pciehp]
+root           2      98  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/48-pciehp]
+root           2      99  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/49-pciehp]
+root           2     100  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/50-pciehp]
+root           2     101  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/51-pciehp]
+root           2     102  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/52-pciehp]
+root           2     103  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/53-pciehp]
+root           2     104  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/54-pciehp]
+root           2     105  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/55-pciehp]
+root           2     106  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-acpi_]
+root           2     108  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_0]
+root           2     109  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     110  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_1]
+root           2     111  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     116  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-mld]
+root           2     118  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-ipv6_]
+root           2     126  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-kstrp]
+root           2     128  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/u13:0]
+root           2     129  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/u14:0]
+root           2     130  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/u15:0]
+root           2     131  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/u16:0]
+root           2     132  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/u17:0]
+root           2     138  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-crypt]
+root           2     148  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-charg]
+root           2     203  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_2]
+root           2     204  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     205  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-vmw_p]
+root           2     226  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_3]
+root           2     227  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     228  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_4]
+root           2     229  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     230  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_5]
+root           2     231  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     232  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_6]
+root           2     233  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     234  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_7]
+root           2     235  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     236  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_8]
+root           2     237  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     239  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_9]
+root           2     240  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     241  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_10]
+root           2     242  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     243  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_11]
+root           2     244  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     245  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_12]
+root           2     246  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     247  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_13]
+root           2     248  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     249  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_14]
+root           2     250  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     251  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_15]
+root           2     252  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     253  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_16]
+root           2     254  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     255  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_17]
+root           2     256  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     257  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_18]
+root           2     258  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     259  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_19]
+root           2     260  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     262  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_20]
+root           2     263  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     264  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_21]
+root           2     265  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     266  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_22]
+root           2     267  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     268  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_23]
+root           2     269  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     270  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_24]
+root           2     271  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     272  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_25]
+root           2     273  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     274  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_26]
+root           2     275  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     276  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_27]
+root           2     277  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     278  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_28]
+root           2     279  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     280  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_29]
+root           2     281  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     282  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_30]
+root           2     283  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     284  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_31]
+root           2     285  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     286  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [scsi_eh_32]
+root           2     287  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-scsi_]
+root           2     353  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-kdmfl]
+root           2     390  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-raid5]
+root           2     429  0.1  0.0      0     0 ?        S      Nov 25 00:16:27 [jbd2/dm-0-8]
+root           2     430  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-ext4-]
+root           2     531  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-nvme-]
+root           2     532  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-nvme-]
+root           2     533  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-kmpat]
+root           2     534  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-nvme-]
+root           2     535  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-kmpat]
+root           2     537  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-nvme-]
+root           1     539  0.0  0.1 420176 27704 ?        SLsl   Nov 25 00:01:54 /sbin/multipathd -d -s
+root           2     672  0.0  0.0      0     0 ?        S      Nov 25 00:00:06 [irq/63-vmw_vmci]
+root           2     673  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/64-vmw_vmci]
+root           2     675  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [jbd2/sda2-8]
+root           2     676  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-ext4-]
+root           2     677  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [irq/16-vmwgfx]
+root           2     678  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-ttm]
+root           2     864  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-cfg80]
+message+       1    1108  0.1  0.0  10224  5808 ?        Ss     Nov 25 00:13:35 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root           1    1179  0.0  0.0  18248  9080 ?        Ss     Nov 25 00:03:44 /usr/lib/systemd/systemd-logind
+root           1    1202  0.0  0.0  71296 15200 ?        Ss     Nov 25 00:00:00 /usr/sbin/virtlockd
+root           1    1426  0.0  0.0   7992  3116 ?        S      Nov 25 00:00:44 /bin/bash /usr/sbin/ksmtuned
+root           1    1469  0.0  0.1 109712 23232 ?        Ssl    Nov 25 00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root           1    1573  0.0  0.0   6828  2904 ?        Ss     Nov 25 00:00:03 /usr/sbin/cron -f -P
+root           1    1694  0.0  0.0   6108  2040 tty1     Ss+    Nov 25 00:00:00 /sbin/agetty -o -p -- \u --noclear - linux
+root           2    1713  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-targe]
+root           2    1714  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-targe]
+root           2    1715  0.0  0.0      0     0 ?        I<     Nov 25 00:00:00 [kworker/R-xcopy]
+libvirt+       1    2536  0.0  0.0  11496  2292 ?        S      Nov 25 00:00:00 /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+root        2536    2537  0.0  0.0  11496  1292 ?        S      Nov 25 00:00:00 /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+root           1    3235  0.2  0.0  16028 11780 ?        Ss     Nov 25 00:27:36 sshd: root@notty
+root           1    3240  0.0  0.0  20292 11380 ?        Ss     Nov 25 00:00:04 /usr/lib/systemd/systemd --user
+root        3240    3241  0.0  0.0  21176  3504 ?        S      Nov 25 00:00:00 (sd-pam)
+root           2    3246  0.0  0.0      0     0 ?        S      Nov 25 00:00:00 [psimon]
+root        3235    3361  1.0  1.3 7849296 217492 ?      Ssl    Nov 25 01:59:37 java -jar remoting.jar -workDir /root/jenkins-agent -jar-cache /root/jenkins-agent/remoting/jarCache
+root           2   40507  0.0  0.0      0     0 ?        I<     Nov 26 00:00:00 [kworker/R-tls-s]
+root           2   40511  0.0  0.0      0     0 ?        I<     Nov 26 00:00:00 [kworker/R-nvme_]
+root           2  125472  0.0  0.0      0     0 ?        I<     Nov 26 00:00:00 [kworker/R-iscsi]
+root           2  162690  0.0  0.0      0     0 ?        I<     Nov 26 00:00:00 [kworker/R-dio/d]
+root           2  187876  0.0  0.0      0     0 ?        I<     Dec 01 00:00:35 [kworker/2:2H-kblockd]
+root           2  190004  0.0  0.0      0     0 ?        I<     Nov 26 00:00:00 [kworker/R-dm_bu]
+root           2  342284  0.0  0.0      0     0 ?        I<     Dec 01 00:00:34 [kworker/0:2H-kblockd]
+root           2 1258898  0.0  0.0      0     0 ?        I<     Dec 02 00:00:23 [kworker/3:0H-kblockd]
+root           2 1569183  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/0:1H]
+root           2 2031377  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/2:0H]
+polkitd        1 2376754  0.0  0.0 308184  8156 ?        Ssl    Dec 02 00:00:04 /usr/lib/polkit-1/polkitd --no-debug
+root           1 2376822  0.0  0.0 392096 12968 ?        Ssl    Dec 02 00:00:00 /usr/sbin/ModemManager
+root           1 2660771  0.0  0.0  17572  8076 ?        Ss   02:12:48 00:00:38 /usr/lib/systemd/systemd-machined
+systemd+       1 2660798  0.0  0.0  21340 13144 ?        Ss   02:12:48 00:00:00 /usr/lib/systemd/systemd-resolved
+root           1 2660809  0.0  0.0  29220  8052 ?        Ss   02:12:48 00:00:04 /usr/lib/systemd/systemd-udevd
+root           1 2660814  0.0  0.0 313968  9092 ?        Ssl  02:12:48 00:00:00 /usr/libexec/upowerd
+root           1 2660837  0.0  0.0  53472 12176 ?        Ss   02:12:48 00:00:00 /usr/bin/VGAuthService
+root           1 2660839  0.1  0.0 316176 10028 ?        Ssl  02:12:48 00:02:45 /usr/bin/vmtoolsd
+root           1 2660840  0.0  0.0  12028  8372 ?        Ss   02:12:48 00:00:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root           2 2661050  0.0  0.0      0     0 ?        S    02:12:49 00:00:00 [psimon]
+systemd+       1 2661053  0.0  0.0  22052 10160 ?        Ss   02:12:49 00:00:02 /usr/lib/systemd/systemd-networkd
+systemd+       1 2661478  0.0  0.0  91384  8264 ?        Ssl  02:12:52 00:00:10 /usr/lib/systemd/systemd-timesyncd
+pcp            1 2661486  0.0  0.0  14932  7704 ?        Ss   02:12:52 00:00:16 /usr/lib/pcp/bin/pmcd -A
+root     2661486 2661489  0.0  0.0  14796  5808 ?        S    02:12:52 00:00:00 /var/lib/pcp/pmdas/root/pmdaroot
+root     2661489 2661490  0.0  0.0  15148  6960 ?        S    02:12:52 00:00:33 /var/lib/pcp/pmdas/proc/pmdaproc -d 3
+root     2661489 2661491  0.0  0.0  14028  5432 ?        S    02:12:52 00:00:00 /var/lib/pcp/pmdas/xfs/pmdaxfs -d 11
+root     2661489 2661492  0.7  0.0  14908  7060 ?        S    02:12:52 00:10:34 /var/lib/pcp/pmdas/linux/pmdalinux
+root     2661489 2661494  0.0  0.0  14088  5792 ?        S    02:12:52 00:00:00 /var/lib/pcp/pmdas/kvm/pmdakvm -d 95
+pcp            1 2661501  0.0  0.0  15568  9576 ?        Ssl  02:12:52 00:00:28 /usr/lib/pcp/bin/pmproxy -F -A
+pcp            1 2662018  0.0  0.0  14624  7048 ?        S    02:12:54 00:00:00 /usr/bin/pmie -b -m pmie_check -F -P -l /var/log/pcp/pmie/ubuntu/pmie.log -c config.default
+pcp            1 2662033  0.0  0.0  13856  4840 ?        Ss   02:12:54 00:00:00 /usr/lib/pcp/bin/pmpause
+pcp            1 2662135  0.0  0.0  15516  7632 ?        S    02:12:54 00:00:04 /usr/lib/pcp/bin/pmlogger -N -P -d "/var/log/pcp/pmlogger/LOCALHOSTNAME" -r -T24h10m -c config.default -v 100mb -mreexec %Y%m%d.%H.%M
+pcp            1 2662263  0.0  0.0  13856  4808 ?        Ss   02:12:55 00:00:00 /usr/lib/pcp/bin/pmpause
+root           1 3064006  0.0  0.0 468988 13812 ?        Ssl  06:26:18 00:00:01 /usr/libexec/udisks2/udisksd
+syslog         1 3064504  0.1  0.0 222516  6912 ?        Ssl  06:26:39 00:01:45 /usr/sbin/rsyslogd -n -iNONE
+root           2 3196846  0.0  0.0      0     0 ?        I<   12:53:38 00:00:00 [kworker/3:1H]
+root           1 3215857  0.0  0.1 464696 28728 ?        Ssl  13:07:22 00:00:04 /usr/libexec/fwupd/fwupd
+root           2 3934403  0.0  0.0      0     0 ?        I    19:33:31 00:00:02 [kworker/u8:0-ext4-rsv-conversion]
+root           2 3936428  0.0  0.0      0     0 ?        I<   19:34:45 00:00:00 [kworker/1:0H]
+root           2 3950517  0.0  0.0      0     0 ?        I    19:48:33 00:00:02 [kworker/u8:1-ext4-rsv-conversion]
+root           2 3955041  0.0  0.0      0     0 ?        I<   19:53:02 00:00:00 [kworker/1:2H-kblockd]
+root           1 3963806  0.0  0.0  96928 12716 ?        Ss   19:54:35 00:00:00 /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+haproxy  3963806 3963823  0.0  0.0 246220  6984 ?        Sl   19:54:36 00:00:00 /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+root           2 3978658  0.0  0.0      0     0 ?        I    00:08:07 00:00:00 [kworker/3:1-events]
+root           2 3978666  0.0  0.0      0     0 ?        I    00:08:43 00:00:01 [kworker/u12:3-events_power_efficient]
+root           2 3979330  0.0  0.0      0     0 ?        I    00:20:06 00:00:00 [kworker/u11:1-events_power_efficient]
+root           2 3979929  0.0  0.0      0     0 ?        I    00:25:03 00:00:00 [kworker/2:2-events]
+root           2 3980143  0.0  0.0      0     0 ?        I    00:28:08 00:00:00 [kworker/0:2-events]
+root           2 3980307  0.0  0.0      0     0 ?        I    00:36:41 00:00:01 [kworker/u11:0-flush-252:0]
+root           2 3980389  0.0  0.0      0     0 ?        I    00:47:44 00:00:01 [kworker/u10:0-events_unbound]
+root           1 3981874  0.0  0.0   2808   984 ?        S    01:01:07 00:00:00 sh -c (cp '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/script.sh' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/script.sh.copy'; { while [ -d '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9' -a \! -f '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-result.txt' ]; do touch '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-log.txt'; sleep 3; done } & jsc=durable-48fa919cc1a698e8e6691b90b22bd481cb9a823bedcf53e2ffdbe7a576017ad3; JENKINS_SERVER_COOKIE=$jsc 'sh' -xe  '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/script.sh.copy' > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-log.txt' 2>&1; echo $? > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-result.txt.tmp'; mv '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-result.txt.tmp' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-result.txt'; wait) >&- 2>&- &
+root     3981874 3981876  0.0  0.0   2808   924 ?        S    01:01:07 00:00:00 sh -c (cp '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/script.sh' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/script.sh.copy'; { while [ -d '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9' -a \! -f '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-result.txt' ]; do touch '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-log.txt'; sleep 3; done } & jsc=durable-48fa919cc1a698e8e6691b90b22bd481cb9a823bedcf53e2ffdbe7a576017ad3; JENKINS_SERVER_COOKIE=$jsc 'sh' -xe  '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/script.sh.copy' > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-log.txt' 2>&1; echo $? > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-result.txt.tmp'; mv '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-result.txt.tmp' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/jenkins-result.txt'; wait) >&- 2>&- &
+root     3981874 3981877  0.0  0.0   2804  1976 ?        S    01:01:07 00:00:00 sh -xe /root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack NVME CI@tmp/durable-c62ce0c9/script.sh.copy
+root     3981877 3981883  0.0  0.0  16920  7296 ?        S    01:01:07 00:00:00 sudo -u stack bash -c export TERM=xterm-256color; cd /opt/stack/devstack && ./stack.sh
+stack    3981883 3981884  0.0  0.0   7344  3532 ?        S    01:01:07 00:00:00 bash -c export TERM=xterm-256color; cd /opt/stack/devstack && ./stack.sh
+stack    3981884 3981885  2.5  0.0  14700 11220 ?        S    01:01:07 00:00:42 bash ./stack.sh
+stack    3981885 3984480  0.2  0.0  20032 12668 ?        S    01:01:24 00:00:03 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-04-010124
+stack    3981885 3984489  0.0  0.0  20032 12484 ?        S    01:01:24 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-04-010124.summary.2026-12-04-010124
+root           2 3989611  0.0  0.0      0     0 ?        I    01:03:48 00:00:00 [kworker/u10:3-events_unbound]
+root           2 3990247  0.0  0.0      0     0 ?        I    01:04:00 00:00:00 [kworker/1:1-cgroup_free]
+root           1 3991798  0.5  0.9 246380 157712 ?       S<s  01:05:04 00:00:08 /usr/lib/systemd/systemd-journald
+root           2 3992041  0.0  0.0      0     0 ?        I    01:05:25 00:00:00 [kworker/u9:0-writeback]
+root           2 3992680  0.0  0.0      0     0 ?        I    01:05:59 00:00:00 [kworker/u12:0-events_power_efficient]
+root           2 3993098  0.0  0.0      0     0 ?        I    01:06:11 00:00:01 [kworker/u9:1-flush-252:0]
+epmd           1 3993164  0.0  0.0   7168  3504 ?        Ss   01:06:12 00:00:00 /usr/bin/epmd -systemd
+rabbitmq       1 3993283  1.5  0.8 2638040 131500 ?      Ssl  01:06:21 00:00:21 /usr/lib/erlang/erts-13.2.2.5/bin/beam.smp -W w -MBas ageffcbf -MHas ageffcbf -MBlmbcs 512 -MHlmbcs 512 -MMmcs 30 -pc unicode -P 1048576 -t 5000000 -stbt db -zdbbl 128000 -sbwt none -sbwtdcpu none -sbwtdio none -- -root /usr/lib/erlang -bindir /usr/lib/erlang/erts-13.2.2.5/bin -progname erl -- -home /var/lib/rabbitmq -- -pa  -noshell -noinput -s rabbit boot -boot start_sasl -syslog logger [] -syslog syslog_error_logger false -kernel prevent_overlapping_partitions false -enable-feature maybe_expr
+rabbitmq 3993283 3993296  0.0  0.0   2692  1732 ?        Ss   01:06:21 00:00:00 erl_child_setup 65536
+rabbitmq 3993296 3993359  0.0  0.0   3656  1904 ?        Ss   01:06:23 00:00:00 /usr/lib/erlang/erts-13.2.2.5/bin/inet_gethost 4
+rabbitmq 3993359 3993360  0.0  0.0   3656  1496 ?        S    01:06:23 00:00:00 /usr/lib/erlang/erts-13.2.2.5/bin/inet_gethost 4
+rabbitmq 3993296 3993372  0.0  0.0   2804  1912 ?        Ss   01:06:37 00:00:00 /bin/sh -s rabbit_disk_monitor
+root           2 4002367  0.0  0.0      0     0 ?        I    01:11:22 00:00:00 [kworker/u10:2-events_unbound]
+root           2 4005947  0.0  0.0      0     0 ?        I    01:12:32 00:00:00 [kworker/3:2-cgroup_free]
+root           2 4013010  0.0  0.0      0     0 ?        I    01:17:00 00:00:00 [kworker/u12:1-events_freezable_power_]
+root           2 4015214  0.0  0.0      0     0 ?        I    01:18:46 00:00:00 [kworker/u11:3-events_power_efficient]
+root           2 4015318  0.0  0.0      0     0 ?        I    01:20:00 00:00:00 [kworker/2:0-cgroup_free]
+root           2 4016530  0.0  0.0      0     0 ?        I    01:21:25 00:00:00 [kworker/0:3-events]
+root           1 4016535  0.0  0.0  13820  2044 ?        Ss   01:21:25 00:00:00 /usr/sbin/iscsid
+root           1 4016536  0.0  0.0  14204 14188 ?        S<Ls 01:21:25 00:00:00 /usr/sbin/iscsid
+root           1 4023375  0.0  0.0  71300 15508 ?        Ss   01:22:13 00:00:00 /usr/sbin/virtlogd
+root           2 4023377  0.0  0.0      0     0 ?        I    01:22:13 00:00:00 [kworker/3:0-cgwb_release]
+root           1 4026570  0.0  0.0  21248 10820 ?        Ss   01:22:56 00:00:00 /usr/sbin/apache2 -k start
+www-data 4026570 4026584  0.1  0.1 2016524 20120 ?       Sl   01:22:56 00:00:00 /usr/sbin/apache2 -k start
+www-data 4026570 4026585  0.1  0.1 2016556 20148 ?       Sl   01:22:56 00:00:00 /usr/sbin/apache2 -k start
+root           2 4028334  0.0  0.0      0     0 ?        I    01:23:15 00:00:00 [kworker/1:2-mm_percpu_wq]
+mysql          1 4029514 10.4  2.6 2736372 427132 ?      Ssl  01:23:33 00:00:34 /usr/sbin/mysqld
+root           2 4030460  0.0  0.0      0     0 ?        I    01:23:40 00:00:00 [kworker/u10:1-events_unbound]
+root           2 4030489  0.0  0.0      0     0 ?        I    01:23:40 00:00:00 [kworker/u9:3-flush-252:0]
+stack          1 4030588  0.0  0.0   7344  3576 ?        Ss   01:23:42 00:00:00 /bin/bash /opt/stack/devstack/tools/dstat.sh /opt/stack/logs
+stack    4030588 4030663  0.4  0.1  37684 23496 ?        S    01:23:43 00:00:01 /usr/bin/python3 /bin/dstat -tcmndrylpg --tcp --output /opt/stack/logs/dstat-csv.log
+stack    4030588 4030664  0.4  0.1  37824 23580 ?        S    01:23:43 00:00:01 /usr/bin/python3 /bin/dstat -tcmndrylpg --swap --tcp
+root           1 4031902  1.0  0.1 11736976 28216 ?      Ssl  01:23:53 00:00:03 /opt/stack/bin/etcd --name ubuntu --data-dir /opt/stack/data/etcd --initial-cluster-state new --initial-cluster-token etcd-cluster-01 --initial-cluster ubuntu=http://10.132.239.111:2380 --initial-advertise-peer-urls http://10.132.239.111:2380 --advertise-client-urls http://10.132.239.111:2379 --listen-peer-urls http://0.0.0.0:2380 --listen-client-urls http://10.132.239.111:2379 --log-level=debug
+root           2 4033207  0.0  0.0      0     0 ?        I    01:24:20 00:00:00 [kworker/u12:2-events_power_efficient]
+stack          1 4033286  0.0  0.0   5696  1912 ?        S    01:24:21 00:00:00 cat /opt/stack/async/install_tempest.fifo
+root           2 4033347  0.0  0.0      0     0 ?        S    01:24:22 00:00:00 [psimon]
+stack          1 4033354  0.0  0.1  66544 19788 ?        Ss   01:24:22 00:00:00 keystoneuWSGI master
+stack    4033354 4033355 17.8  0.8 275864 145412 ?       Sl   01:24:22 00:00:50 keystoneuWSGI worker 1
+stack    4033354 4033356 17.7  0.8 275976 145784 ?       Sl   01:24:22 00:00:50 keystoneuWSGI worker 2
+memcache       1 4033607  0.8  0.0 422412 15944 ?        Ssl  01:24:28 00:00:02 /usr/bin/memcached -m 64 -p 11211 -u memcache -l 127.0.0.1 -l ::1 -P /var/run/memcached/memcached.pid
+root           2 4035547  0.0  0.0      0     0 ?        I    01:25:11 00:00:00 [kworker/2:1-mm_percpu_wq]
+root        1426 4046248  0.0  0.0   5688  2104 ?        S    01:28:24 00:00:00 sleep 60
+stack          1 4046453  0.0  0.0   5696  1916 ?        S    01:28:34 00:00:00 cat /opt/stack/async/init_glance.fifo
+root     3981876 4047092  0.0  0.0   5688  2104 ?        S    01:29:03 00:00:00 sleep 3
+stack    3981885 4047287 83.3  0.0  21792 14440 ?        S    01:29:05 00:00:00 /opt/stack/data/venv/bin/python3 /opt/stack/devstack/tools/worlddump.py -d /opt/stack/logs
+stack    4047287 4047290  0.0  0.0   2804  1908 ?        S    01:29:05 00:00:00 /bin/sh -c ps axo user,ppid,pid,pcpu,pmem,vsz,rss,tty,stat,start,time,args
+stack    4047290 4047291  800  0.0  11020  4652 ?        R    01:29:05 00:00:00 ps axo user,ppid,pid,pcpu,pmem,vsz,rss,tty,stat,start,time,args
+
+
+Network Dump
+============
+
+bridge link
+-----------
+
+
+ip link show type bridge
+------------------------
+
+6: virbr0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN mode DEFAULT group default qlen 1000
+    link/ether 52:54:00:72:06:28 brd ff:ff:ff:ff:ff:ff
+
+ip neigh
+--------
+
+10.132.239.3 dev ens192 lladdr 08:f1:ea:60:48:00 STALE 
+10.132.239.1 dev ens192 lladdr 00:00:00:00:00:60 REACHABLE 
+10.132.239.244 dev ens192 lladdr 00:50:56:af:47:21 REACHABLE 
+10.132.239.2 dev ens192 lladdr 08:f1:ea:60:88:00 STALE 
+
+ip addr
+-------
+
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: ens192: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether 00:50:56:a8:bb:e5 brd ff:ff:ff:ff:ff:ff
+    altname enp11s0
+    inet 10.132.239.111/24 brd 10.132.239.255 scope global ens192
+       valid_lft forever preferred_lft forever
+    inet6 fe80::250:56ff:fea8:bbe5/64 scope link 
+       valid_lft forever preferred_lft forever
+6: virbr0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default qlen 1000
+    link/ether 52:54:00:72:06:28 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.122.1/24 brd 192.168.122.255 scope global virbr0
+       valid_lft forever preferred_lft forever
+
+ip route
+--------
+
+default via 10.132.239.1 dev ens192 proto static 
+10.132.239.0/24 dev ens192 proto kernel scope link src 10.132.239.111 
+192.168.122.0/24 dev virbr0 proto kernel scope link src 192.168.122.1 linkdown 
+
+ip -6 route
+-----------
+
+fe80::/64 dev ens192 proto kernel metric 256 pref medium
+
+ip netns
+--------
+
+
+
+Open vSwitch Dump
+=================
+
+sudo ovs-vsctl show
+-------------------
+
+*** Failed to run 'sudo ovs-vsctl show': Command 'sudo ovs-vsctl show' returned non-zero exit status 1.
+
+IP Tables Dump
+==============
+
+sudo iptables --line-numbers -L -nv -t filter
+---------------------------------------------
+
+Chain INPUT (policy ACCEPT 102M packets, 103G bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1     102M  103G LIBVIRT_INP  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 LIBVIRT_FWX  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+2        0     0 LIBVIRT_FWI  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+3        0     0 LIBVIRT_FWO  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain OUTPUT (policy ACCEPT 67M packets, 29G bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1      67M   29G LIBVIRT_OUT  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain LIBVIRT_FWI (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 ACCEPT     0    --  *      virbr0  0.0.0.0/0            192.168.122.0/24     ctstate RELATED,ESTABLISHED
+2        0     0 REJECT     0    --  *      virbr0  0.0.0.0/0            0.0.0.0/0            reject-with icmp-port-unreachable
+
+Chain LIBVIRT_FWO (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 ACCEPT     0    --  virbr0 *       192.168.122.0/24     0.0.0.0/0           
+2        0     0 REJECT     0    --  virbr0 *       0.0.0.0/0            0.0.0.0/0            reject-with icmp-port-unreachable
+
+Chain LIBVIRT_FWX (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 ACCEPT     0    --  virbr0 virbr0  0.0.0.0/0            0.0.0.0/0           
+
+Chain LIBVIRT_INP (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 ACCEPT     17   --  virbr0 *       0.0.0.0/0            0.0.0.0/0            udp dpt:53
+2        0     0 ACCEPT     6    --  virbr0 *       0.0.0.0/0            0.0.0.0/0            tcp dpt:53
+3        0     0 ACCEPT     17   --  virbr0 *       0.0.0.0/0            0.0.0.0/0            udp dpt:67
+4        0     0 ACCEPT     6    --  virbr0 *       0.0.0.0/0            0.0.0.0/0            tcp dpt:67
+
+Chain LIBVIRT_OUT (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 ACCEPT     17   --  *      virbr0  0.0.0.0/0            0.0.0.0/0            udp dpt:53
+2        0     0 ACCEPT     6    --  *      virbr0  0.0.0.0/0            0.0.0.0/0            tcp dpt:53
+3        0     0 ACCEPT     17   --  *      virbr0  0.0.0.0/0            0.0.0.0/0            udp dpt:68
+4        0     0 ACCEPT     6    --  *      virbr0  0.0.0.0/0            0.0.0.0/0            tcp dpt:68
+
+sudo iptables --line-numbers -L -nv -t nat
+------------------------------------------
+
+Chain PREROUTING (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain POSTROUTING (policy ACCEPT 646K packets, 39M bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1     646K   39M LIBVIRT_PRT  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+2        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+3        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+4        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+5        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+6        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+7        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+8        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+9        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+10       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+11       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+12       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+13       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+14       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+15       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+16       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+17       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+18       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+19       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+20       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+21       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+22       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+23       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+24       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+25       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+26       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+27       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+28       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+29       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+30       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+31       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+32       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+33       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+34       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+35       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+36       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+37       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+38       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+39       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+40       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+41       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+42       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+43       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+44       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+45       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+46       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+47       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+48       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+49       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+50       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+51       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+52       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+53       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+
+Chain LIBVIRT_PRT (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 RETURN     0    --  *      *       192.168.122.0/24     224.0.0.0/24        
+2        0     0 RETURN     0    --  *      *       192.168.122.0/24     255.255.255.255     
+3        0     0 MASQUERADE  6    --  *      *       192.168.122.0/24    !192.168.122.0/24     masq ports: 1024-65535
+4        0     0 MASQUERADE  17   --  *      *       192.168.122.0/24    !192.168.122.0/24     masq ports: 1024-65535
+5        0     0 MASQUERADE  0    --  *      *       192.168.122.0/24    !192.168.122.0/24    
+
+sudo iptables --line-numbers -L -nv -t mangle
+---------------------------------------------
+
+Chain PREROUTING (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain POSTROUTING (policy ACCEPT 67M packets, 29G bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1      67M   29G LIBVIRT_PRT  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain LIBVIRT_PRT (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 CHECKSUM   17   --  *      virbr0  0.0.0.0/0            0.0.0.0/0            udp dpt:68 CHECKSUM fill
+
+
+EB Tables Dump
+==============
+
+sudo ebtables -t filter -L
+--------------------------
+
+Bridge table: filter
+
+Bridge chain: INPUT, entries: 0, policy: ACCEPT
+
+Bridge chain: FORWARD, entries: 0, policy: ACCEPT
+
+Bridge chain: OUTPUT, entries: 0, policy: ACCEPT
+
+sudo ebtables -t nat -L
+-----------------------
+
+Bridge table: nat
+
+Bridge chain: PREROUTING, entries: 0, policy: ACCEPT
+
+Bridge chain: OUTPUT, entries: 0, policy: ACCEPT
+
+Bridge chain: POSTROUTING, entries: 0, policy: ACCEPT
+
+
+Compute consoles
+================
+
+
+nova-compute Guru Meditation Report
+===================================
+
+Skipping as nova-compute does not appear to be running
+
+neutron-dhcp-agent Guru Meditation Report
+=========================================
+
+Skipping as neutron-dhcp-agent does not appear to be running
+
+neutron-l3-agent Guru Meditation Report
+=======================================
+
+Skipping as neutron-l3-agent does not appear to be running
+
+neutron-metadata-agent Guru Meditation Report
+=============================================
+
+Skipping as neutron-metadata-agent does not appear to be running
+
+neutron-openvswitch-agent Guru Meditation Report
+================================================
+
+Skipping as neutron-openvswitch-agent does not appear to be running
+
+cinder-volume Guru Meditation Report
+====================================
+
+Skipping as cinder-volume does not appear to be running
