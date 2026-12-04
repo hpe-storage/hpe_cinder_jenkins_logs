@@ -1,0 +1,1725 @@
+2026-12-04 06:18:09.954 | +[38;5;242m./stack.sh:main:491                      (B[m exec
+2026-12-04 06:18:09.955 | +[38;5;242m./stack.sh:main:499                      (B[m echo_summary 'stack.sh log /opt/stack/logs/stack.sh.log.2026-12-04-061809'
+2026-12-04 06:18:09.955 | ++[38;5;242m./stack.sh:main:491                      (B[m /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-04-061809.summary.2026-12-04-061809
+2026-12-04 06:18:09.955 | +[38;5;242m./stack.sh:echo_summary:444              (B[m [[ -t 3 ]]
+2026-12-04 06:18:09.955 | +[38;5;242m./stack.sh:echo_summary:450              (B[m echo -e stack.sh log /opt/stack/logs/stack.sh.log.2026-12-04-061809
+2026-12-04 06:18:09.955 | +[38;5;242m./stack.sh:main:501                      (B[m ln -sf /opt/stack/logs/stack.sh.log.2026-12-04-061809 /opt/stack/logs/stack.sh.log
+2026-12-04 06:18:09.977 | +[38;5;242m./stack.sh:main:502                      (B[m ln -sf /opt/stack/logs/stack.sh.log.2026-12-04-061809.summary.2026-12-04-061809 /opt/stack/logs/stack.sh.log.summary
+2026-12-04 06:18:10.004 | +[38;5;242m./stack.sh:main:517                      (B[m check_path_perm_sanity /opt/stack
+2026-12-04 06:18:10.031 | +[38;5;242mfunctions:check_path_perm_sanity:615     (B[m local real_path
+2026-12-04 06:18:10.057 | ++[38;5;242mfunctions:check_path_perm_sanity:616     (B[m readlink -f /opt/stack
+2026-12-04 06:18:10.085 | +[38;5;242mfunctions:check_path_perm_sanity:616     (B[m real_path=/opt/stack
+2026-12-04 06:18:10.108 | +[38;5;242mfunctions:check_path_perm_sanity:617     (B[m local rebuilt_path=
+2026-12-04 06:18:10.134 | ++[38;5;242mfunctions:check_path_perm_sanity:618     (B[m echo /opt/stack
+2026-12-04 06:18:10.134 | ++[38;5;242mfunctions:check_path_perm_sanity:618     (B[m tr / ' '
+2026-12-04 06:18:10.163 | +[38;5;242mfunctions:check_path_perm_sanity:618     (B[m for i in $(echo ${real_path} | tr "/" " ")
+2026-12-04 06:18:10.186 | +[38;5;242mfunctions:check_path_perm_sanity:619     (B[m rebuilt_path=/opt
+2026-12-04 06:18:10.210 | ++[38;5;242mfunctions:check_path_perm_sanity:621     (B[m stat -c %a /opt
+2026-12-04 06:18:10.236 | +[38;5;242mfunctions:check_path_perm_sanity:621     (B[m [[ 755 = 700 ]]
+2026-12-04 06:18:10.258 | +[38;5;242mfunctions:check_path_perm_sanity:618     (B[m for i in $(echo ${real_path} | tr "/" " ")
+2026-12-04 06:18:10.281 | +[38;5;242mfunctions:check_path_perm_sanity:619     (B[m rebuilt_path=/opt/stack
+2026-12-04 06:18:10.307 | ++[38;5;242mfunctions:check_path_perm_sanity:621     (B[m stat -c %a /opt/stack
+2026-12-04 06:18:10.332 | +[38;5;242mfunctions:check_path_perm_sanity:621     (B[m [[ 751 = 700 ]]
+2026-12-04 06:18:10.355 | +[38;5;242m./stack.sh:main:523                      (B[m trap exit_trap EXIT
+2026-12-04 06:18:10.378 | +[38;5;242m./stack.sh:main:564                      (B[m trap err_trap ERR
+2026-12-04 06:18:10.401 | +[38;5;242m./stack.sh:main:577                      (B[m set -o errexit
+2026-12-04 06:18:10.423 | +[38;5;242m./stack.sh:main:580                      (B[m uname -a
+2026-12-04 06:18:10.427 | Linux ubuntu 6.8.0-151-generic #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+2026-12-04 06:18:10.451 | +[38;5;242m./stack.sh:main:583                      (B[m SSL_BUNDLE_FILE=/opt/stack/data/ca-bundle.pem
+2026-12-04 06:18:10.475 | +[38;5;242m./stack.sh:main:584                      (B[m rm -f /opt/stack/data/ca-bundle.pem
+2026-12-04 06:18:10.501 | +[38;5;242m./stack.sh:main:587                      (B[m source /opt/stack/devstack/lib/database
+2026-12-04 06:18:10.687 | +[38;5;242m./stack.sh:main:588                      (B[m source /opt/stack/devstack/lib/rpc_backend
+2026-12-04 06:18:10.803 | +[38;5;242m./stack.sh:main:591                      (B[m source /opt/stack/devstack/lib/host
+2026-12-04 06:18:10.829 | +++[38;5;242mlib/host:source:12                       (B[m trueorfalse True ENABLE_KSM
+2026-12-04 06:18:10.949 | ++[38;5;242mlib/host:source:12                       (B[m ENABLE_KSM=True
+2026-12-04 06:18:10.974 | +++[38;5;242mlib/host:source:13                       (B[m trueorfalse True ENABLE_KSMTUNED
+2026-12-04 06:18:11.093 | ++[38;5;242mlib/host:source:13                       (B[m ENABLE_KSMTUNED=True
+2026-12-04 06:18:11.119 | +++[38;5;242mlib/host:source:56                       (B[m trueorfalse False ENABLE_ZSWAP
+2026-12-04 06:18:11.240 | ++[38;5;242mlib/host:source:56                       (B[m ENABLE_ZSWAP=False
+2026-12-04 06:18:11.262 | ++[38;5;242mlib/host:source:59                       (B[m ZSWAP_COMPRESSOR=lz4
+2026-12-04 06:18:11.283 | ++[38;5;242mlib/host:source:60                       (B[m ZSWAP_ZPOOL=zsmalloc
+2026-12-04 06:18:11.309 | +++[38;5;242mlib/host:source:82                       (B[m trueorfalse False ENABLE_SYSCTL_MEM_TUNING
+2026-12-04 06:18:11.434 | ++[38;5;242mlib/host:source:82                       (B[m ENABLE_SYSCTL_MEM_TUNING=False
+2026-12-04 06:18:11.459 | +++[38;5;242mlib/host:source:104                      (B[m trueorfalse False ENABLE_SYSCTL_NET_TUNING
+2026-12-04 06:18:11.576 | ++[38;5;242mlib/host:source:104                      (B[m ENABLE_SYSCTL_NET_TUNING=False
+2026-12-04 06:18:11.602 | +[38;5;242m./stack.sh:main:594                      (B[m tune_host
+2026-12-04 06:18:11.624 | +[38;5;242mlib/host:tune_host:125                   (B[m configure_host_mem
+2026-12-04 06:18:11.648 | +[38;5;242mlib/host:configure_host_mem:99           (B[m configure_zswap
+2026-12-04 06:18:11.670 | +[38;5;242mlib/host:configure_zswap:69              (B[m [[ False == \T\r\u\e ]]
+2026-12-04 06:18:11.693 | +[38;5;242mlib/host:configure_host_mem:100          (B[m configure_ksm
+2026-12-04 06:18:11.718 | +[38;5;242mlib/host:configure_ksm:39                (B[m [[ True == \T\r\u\e ]]
+2026-12-04 06:18:11.741 | +[38;5;242mlib/host:configure_ksm:40                (B[m install_package ksmtuned
+2026-12-04 06:18:11.763 | +[38;5;242mfunctions-common:install_package:1438    (B[m update_package_repo
+2026-12-04 06:18:11.785 | +[38;5;242mfunctions-common:update_package_repo:1412 (B[m NO_UPDATE_REPOS=False
+2026-12-04 06:18:11.806 | +[38;5;242mfunctions-common:update_package_repo:1413 (B[m REPOS_UPDATED=False
+2026-12-04 06:18:11.829 | +[38;5;242mfunctions-common:update_package_repo:1414 (B[m RETRY_UPDATE=False
+2026-12-04 06:18:11.851 | +[38;5;242mfunctions-common:update_package_repo:1416 (B[m [[ False = \T\r\u\e ]]
+2026-12-04 06:18:11.872 | +[38;5;242mfunctions-common:update_package_repo:1420 (B[m is_ubuntu
+2026-12-04 06:18:11.894 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-04 06:18:11.914 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-04 06:18:11.935 | +[38;5;242mfunctions-common:update_package_repo:1421 (B[m apt_get_update
+2026-12-04 06:18:11.955 | +[38;5;242mfunctions-common:apt_get_update:1166     (B[m [[ False == \T\r\u\e ]]
+2026-12-04 06:18:11.976 | +[38;5;242mfunctions-common:apt_get_update:1171     (B[m [[ False = \T\r\u\e ]]
+2026-12-04 06:18:11.994 | +[38;5;242mfunctions-common:apt_get_update:1173     (B[m local sudo=sudo
+2026-12-04 06:18:12.018 | ++[38;5;242mfunctions-common:apt_get_update:1174     (B[m id -u
+2026-12-04 06:18:12.042 | +[38;5;242mfunctions-common:apt_get_update:1174     (B[m [[ 1001 = \0 ]]
+2026-12-04 06:18:12.060 | +[38;5;242mfunctions-common:apt_get_update:1177     (B[m time_start apt-get-update
+2026-12-04 06:18:12.082 | +[38;5;242mfunctions-common:time_start:2406         (B[m local name=apt-get-update
+2026-12-04 06:18:12.106 | +[38;5;242mfunctions-common:time_start:2407         (B[m local start_time=
+2026-12-04 06:18:12.129 | +[38;5;242mfunctions-common:time_start:2408         (B[m [[ -n '' ]]
+2026-12-04 06:18:12.152 | ++[38;5;242mfunctions-common:time_start:2411         (B[m date +%s%3N
+2026-12-04 06:18:12.180 | +[38;5;242mfunctions-common:time_start:2411         (B[m _TIME_START[$name]=1796365092156
+2026-12-04 06:18:12.197 | +[38;5;242mfunctions-common:apt_get_update:1179     (B[m local 'proxies=http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 '
+2026-12-04 06:18:12.217 | +[38;5;242mfunctions-common:apt_get_update:1180     (B[m local 'update_cmd=sudo http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208  apt-get update'
+2026-12-04 06:18:12.237 | +[38;5;242mfunctions-common:apt_get_update:1181     (B[m timeout 300 sh -c 'while ! sudo http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208  apt-get update; do sleep 30; done'
+2026-12-04 06:18:13.937 | Hit:1 https://in.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-04 06:18:14.141 | Get:2 https://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-12-04 06:18:14.314 | Get:3 https://in.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-12-04 06:18:15.554 | Hit:4 https://in.archive.ubuntu.com/ubuntu noble-backports InRelease
+2026-12-04 06:18:16.012 | Get:5 https://in.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1,510 kB]
+2026-12-04 06:18:16.515 | Get:6 https://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1,258 kB]
+2026-12-04 06:18:19.689 | Get:7 https://security.ubuntu.com/ubuntu noble-security/universe Translation-en [257 kB]
+2026-12-04 06:18:19.754 | Get:8 https://in.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1,730 kB]
+2026-12-04 06:18:21.464 | Get:9 https://in.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [348 kB]
+2026-12-04 06:18:31.490 | Fetched 5,355 kB in 10s (563 kB/s)
+2026-12-04 06:18:33.627 | Reading package lists...
+2026-12-04 06:18:33.734 | +[38;5;242mfunctions-common:apt_get_update:1185     (B[m REPOS_UPDATED=True
+2026-12-04 06:18:33.758 | +[38;5;242mfunctions-common:apt_get_update:1187     (B[m time_stop apt-get-update
+2026-12-04 06:18:33.783 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:18:33.809 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:18:33.835 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:18:33.858 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:18:33.883 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:18:33.909 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=apt-get-update
+2026-12-04 06:18:33.934 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365092156
+2026-12-04 06:18:33.952 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365092156 ]]
+2026-12-04 06:18:33.976 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:18:34.004 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365113980
+2026-12-04 06:18:34.029 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=21824
+2026-12-04 06:18:34.051 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=0
+2026-12-04 06:18:34.074 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:18:34.097 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=21824
+2026-12-04 06:18:34.123 | +[38;5;242mfunctions-common:install_package:1439    (B[m real_install_package ksmtuned
+2026-12-04 06:18:34.146 | +[38;5;242mfunctions-common:real_install_package:1426 (B[m is_ubuntu
+2026-12-04 06:18:34.166 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-04 06:18:34.190 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-04 06:18:34.217 | +[38;5;242mfunctions-common:real_install_package:1427 (B[m apt_get install ksmtuned
+2026-12-04 06:18:34.357 | +[38;5;242mfunctions-common:apt_get:1207            (B[m sudo DEBIAN_FRONTEND=noninteractive http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 apt-get --option Dpkg::Options::=--force-confold --assume-yes install ksmtuned
+2026-12-04 06:18:34.478 | Reading package lists...
+2026-12-04 06:18:35.025 | Building dependency tree...
+2026-12-04 06:18:35.027 | Reading state information...
+2026-12-04 06:18:35.722 | ksmtuned is already the newest version (4.20150326).
+2026-12-04 06:18:35.723 | The following packages were automatically installed and are no longer required:
+2026-12-04 06:18:35.723 |   libcgi-fast-perl libcgi-pm-perl libclone-perl libencode-locale-perl
+2026-12-04 06:18:35.723 |   libevent-pthreads-2.1-7t64 libfcgi-bin libfcgi-perl libfcgi0t64
+2026-12-04 06:18:35.723 |   libhtml-parser-perl libhtml-tagset-perl libhtml-template-perl
+2026-12-04 06:18:35.723 |   libhttp-date-perl libhttp-message-perl libio-html-perl
+2026-12-04 06:18:35.723 |   liblwp-mediatypes-perl libmecab2 libprotobuf-lite32t64 libtimedate-perl
+2026-12-04 06:18:35.725 |   liburi-perl mecab-ipadic mecab-ipadic-utf8 mecab-utils
+2026-12-04 06:18:35.725 | Use 'sudo apt autoremove' to remove them.
+2026-12-04 06:18:35.860 | 0 upgraded, 0 newly installed, 0 to remove and 87 not upgraded.
+2026-12-04 06:18:35.883 | +[38;5;242mfunctions-common:apt_get:1211            (B[m result=0
+2026-12-04 06:18:35.902 | +[38;5;242mfunctions-common:apt_get:1214            (B[m time_stop apt-get
+2026-12-04 06:18:35.928 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:18:35.952 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:18:35.978 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:18:36.002 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:18:36.028 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:18:36.049 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=apt-get
+2026-12-04 06:18:36.070 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365114331
+2026-12-04 06:18:36.094 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365114331 ]]
+2026-12-04 06:18:36.118 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:18:36.146 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365116122
+2026-12-04 06:18:36.168 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=1791
+2026-12-04 06:18:36.190 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=2343
+2026-12-04 06:18:36.214 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:18:36.239 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=4134
+2026-12-04 06:18:36.261 | +[38;5;242mfunctions-common:apt_get:1215            (B[m return 0
+2026-12-04 06:18:36.288 | ++[38;5;242mlib/host:configure_ksm:42                (B[m bool_to_int ENABLE_KSM
+2026-12-04 06:18:36.421 | +[38;5;242mlib/host:configure_ksm:42                (B[m set_sysfs_parameter ksm 0 /sys/kernel/mm/ksm/run
+2026-12-04 06:18:36.444 | +[38;5;242mlib/host:set_sysfs_parameter:15          (B[m local name=ksm
+2026-12-04 06:18:36.470 | +[38;5;242mlib/host:set_sysfs_parameter:16          (B[m local value=0
+2026-12-04 06:18:36.493 | +[38;5;242mlib/host:set_sysfs_parameter:17          (B[m local param_file=/sys/kernel/mm/ksm/run
+2026-12-04 06:18:36.519 | +[38;5;242mlib/host:set_sysfs_parameter:19          (B[m [[ ! -e /sys/kernel/mm/ksm/run ]]
+2026-12-04 06:18:36.544 | +[38;5;242mlib/host:set_sysfs_parameter:24          (B[m echo 0
+2026-12-04 06:18:36.545 | +[38;5;242mlib/host:set_sysfs_parameter:24          (B[m sudo tee /sys/kernel/mm/ksm/run
+2026-12-04 06:18:36.585 | 0
+2026-12-04 06:18:36.619 | +[38;5;242mlib/host:configure_host_mem:101          (B[m configure_sysctl_mem_parmaters
+2026-12-04 06:18:36.643 | +[38;5;242mlib/host:configure_sysctl_mem_parmaters:84 (B[m [[ False == \T\r\u\e ]]
+2026-12-04 06:18:36.670 | +[38;5;242mlib/host:tune_host:126                   (B[m configure_host_net
+2026-12-04 06:18:36.699 | +[38;5;242mlib/host:configure_host_net:121          (B[m configure_sysctl_net_parmaters
+2026-12-04 06:18:36.723 | +[38;5;242mlib/host:configure_sysctl_net_parmaters:106 (B[m [[ False == \T\r\u\e ]]
+2026-12-04 06:18:36.747 | +[38;5;242m./stack.sh:main:600                      (B[m fetch_plugins
+2026-12-04 06:18:36.776 | +[38;5;242mfunctions-common:fetch_plugins:1766      (B[m local plugins=
+2026-12-04 06:18:36.800 | +[38;5;242mfunctions-common:fetch_plugins:1767      (B[m local plugin
+2026-12-04 06:18:36.823 | +[38;5;242mfunctions-common:fetch_plugins:1770      (B[m [[ -z '' ]]
+2026-12-04 06:18:36.850 | +[38;5;242mfunctions-common:fetch_plugins:1771      (B[m return
+2026-12-04 06:18:36.878 | +[38;5;242m./stack.sh:main:604                      (B[m run_phase override_defaults
+2026-12-04 06:18:36.907 | +[38;5;242mfunctions-common:run_phase:1848          (B[m local mode=override_defaults
+2026-12-04 06:18:36.933 | +[38;5;242mfunctions-common:run_phase:1849          (B[m local phase=
+2026-12-04 06:18:36.958 | +[38;5;242mfunctions-common:run_phase:1850          (B[m [[ -d /opt/stack/devstack/extras.d ]]
+2026-12-04 06:18:36.983 | +[38;5;242mfunctions-common:run_phase:1851          (B[m local extra_plugin_file_name
+2026-12-04 06:18:37.002 | +[38;5;242mfunctions-common:run_phase:1852          (B[m for extra_plugin_file_name in $TOP_DIR/extras.d/*.sh
+2026-12-04 06:18:37.029 | +[38;5;242mfunctions-common:run_phase:1857          (B[m local exceptions=80-tempest.sh
+2026-12-04 06:18:37.056 | +[38;5;242mfunctions-common:run_phase:1858          (B[m local extra
+2026-12-04 06:18:37.084 | ++[38;5;242mfunctions-common:run_phase:1859          (B[m basename /opt/stack/devstack/extras.d/80-tempest.sh
+2026-12-04 06:18:37.114 | +[38;5;242mfunctions-common:run_phase:1859          (B[m extra=80-tempest.sh
+2026-12-04 06:18:37.137 | +[38;5;242mfunctions-common:run_phase:1860          (B[m [[ 80-tempest.sh =~ 80-tempest\.sh ]]
+2026-12-04 06:18:37.162 | +[38;5;242mfunctions-common:run_phase:1864          (B[m [[ -r /opt/stack/devstack/extras.d/80-tempest.sh ]]
+2026-12-04 06:18:37.189 | +[38;5;242mfunctions-common:run_phase:1864          (B[m source /opt/stack/devstack/extras.d/80-tempest.sh override_defaults
+2026-12-04 06:18:37.212 | ++[38;5;242mextras.d/80-tempest.sh:source:3          (B[m is_service_enabled tempest
+2026-12-04 06:18:37.313 | ++[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 0
+2026-12-04 06:18:37.342 | ++[38;5;242mextras.d/80-tempest.sh:source:4          (B[m [[ override_defaults == \s\o\u\r\c\e ]]
+2026-12-04 06:18:37.366 | ++[38;5;242mextras.d/80-tempest.sh:source:7          (B[m [[ override_defaults == \s\t\a\c\k ]]
+2026-12-04 06:18:37.389 | ++[38;5;242mextras.d/80-tempest.sh:source:10         (B[m [[ override_defaults == \s\t\a\c\k ]]
+2026-12-04 06:18:37.415 | ++[38;5;242mextras.d/80-tempest.sh:source:13         (B[m [[ override_defaults == \s\t\a\c\k ]]
+2026-12-04 06:18:37.439 | ++[38;5;242mextras.d/80-tempest.sh:source:16         (B[m [[ override_defaults == \s\t\a\c\k ]]
+2026-12-04 06:18:37.461 | ++[38;5;242mextras.d/80-tempest.sh:source:19         (B[m [[ override_defaults == \s\t\a\c\k ]]
+2026-12-04 06:18:37.484 | ++[38;5;242mextras.d/80-tempest.sh:source:27         (B[m [[ override_defaults == \u\n\s\t\a\c\k ]]
+2026-12-04 06:18:37.509 | ++[38;5;242mextras.d/80-tempest.sh:source:32         (B[m [[ override_defaults == \c\l\e\a\n ]]
+2026-12-04 06:18:37.532 | +[38;5;242mfunctions-common:run_phase:1869          (B[m [[ override_defaults == \s\o\u\r\c\e ]]
+2026-12-04 06:18:37.556 | +[38;5;242mfunctions-common:run_phase:1872          (B[m [[ override_defaults == \o\v\e\r\r\i\d\e\_\d\e\f\a\u\l\t\s ]]
+2026-12-04 06:18:37.574 | +[38;5;242mfunctions-common:run_phase:1873          (B[m plugin_override_defaults
+2026-12-04 06:18:37.593 | +[38;5;242mfunctions-common:plugin_override_defaults:1807 (B[m local plugins=
+2026-12-04 06:18:37.611 | +[38;5;242mfunctions-common:plugin_override_defaults:1808 (B[m local plugin
+2026-12-04 06:18:37.628 | +[38;5;242mfunctions-common:plugin_override_defaults:1811 (B[m [[ -z '' ]]
+2026-12-04 06:18:37.649 | +[38;5;242mfunctions-common:plugin_override_defaults:1812 (B[m return
+2026-12-04 06:18:37.673 | +[38;5;242m./stack.sh:main:607                      (B[m source /opt/stack/devstack/lib/apache
+2026-12-04 06:18:37.785 | +[38;5;242m./stack.sh:main:610                      (B[m source /opt/stack/devstack/lib/tls
+2026-12-04 06:18:37.810 | ++[38;5;242mlib/tls:source:38                        (B[m is_service_enabled tls-proxy
+2026-12-04 06:18:37.936 | ++[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 1
+2026-12-04 06:18:37.958 | +++[38;5;242mlib/tls:source:43                        (B[m hostname -f
+2026-12-04 06:18:37.986 | ++[38;5;242mlib/tls:source:43                        (B[m DEVSTACK_HOSTNAME=localhost
+2026-12-04 06:18:38.008 | ++[38;5;242mlib/tls:source:44                        (B[m DEVSTACK_CERT_NAME=devstack-cert
+2026-12-04 06:18:38.031 | ++[38;5;242mlib/tls:source:45                        (B[m DEVSTACK_CERT=/opt/stack/data/devstack-cert.pem
+2026-12-04 06:18:38.054 | ++[38;5;242mlib/tls:source:48                        (B[m ROOT_CA_DIR=/opt/stack/data/CA/root-ca
+2026-12-04 06:18:38.078 | ++[38;5;242mlib/tls:source:49                        (B[m INT_CA_DIR=/opt/stack/data/CA/int-ca
+2026-12-04 06:18:38.102 | ++[38;5;242mlib/tls:source:51                        (B[m ORG_NAME=OpenStack
+2026-12-04 06:18:38.126 | ++[38;5;242mlib/tls:source:52                        (B[m ORG_UNIT_NAME=DevStack
+2026-12-04 06:18:38.151 | ++[38;5;242mlib/tls:source:55                        (B[m STUD_PROTO=--tls
+2026-12-04 06:18:38.175 | ++[38;5;242mlib/tls:source:56                        (B[m STUD_CIPHERS='TLSv1+HIGH:!DES:!aNULL:!eNULL:@STRENGTH'
+2026-12-04 06:18:38.197 | ++[38;5;242mlib/tls:source:63                        (B[m OPENSSL=/usr/bin/openssl
+2026-12-04 06:18:38.230 | +[38;5;242m./stack.sh:main:613                      (B[m source /opt/stack/devstack/lib/infra
+2026-12-04 06:18:38.335 | +[38;5;242m./stack.sh:main:614                      (B[m source /opt/stack/devstack/lib/libraries
+2026-12-04 06:18:38.457 | +[38;5;242m./stack.sh:main:615                      (B[m source /opt/stack/devstack/lib/lvm
+2026-12-04 06:18:38.576 | +[38;5;242m./stack.sh:main:616                      (B[m source /opt/stack/devstack/lib/horizon
+2026-12-04 06:18:38.695 | +[38;5;242m./stack.sh:main:617                      (B[m source /opt/stack/devstack/lib/keystone
+2026-12-04 06:18:38.906 | +[38;5;242m./stack.sh:main:618                      (B[m source /opt/stack/devstack/lib/glance
+2026-12-04 06:18:39.219 | +[38;5;242m./stack.sh:main:619                      (B[m source /opt/stack/devstack/lib/nova
+2026-12-04 06:18:39.644 | +[38;5;242m./stack.sh:main:620                      (B[m source /opt/stack/devstack/lib/placement
+2026-12-04 06:18:39.825 | +[38;5;242m./stack.sh:main:621                      (B[m source /opt/stack/devstack/lib/cinder
+2026-12-04 06:18:40.085 | +[38;5;242m./stack.sh:main:622                      (B[m source /opt/stack/devstack/lib/swift
+2026-12-04 06:18:40.304 | +[38;5;242m./stack.sh:main:623                      (B[m source /opt/stack/devstack/lib/neutron
+2026-12-04 06:18:40.335 | ++[38;5;242mlib/neutron:source:61                    (B[m is_service_enabled tls-proxy
+2026-12-04 06:18:40.477 | ++[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 1
+2026-12-04 06:18:40.506 | ++[38;5;242mlib/neutron:source:66                    (B[m GITDIR["python-neutronclient"]=/opt/stack/python-neutronclient
+2026-12-04 06:18:40.532 | ++[38;5;242mlib/neutron:source:68                    (B[m NEUTRON_DIR=/opt/stack/neutron
+2026-12-04 06:18:40.554 | ++[38;5;242mlib/neutron:source:69                    (B[m NEUTRON_FWAAS_DIR=/opt/stack/neutron-fwaas
+2026-12-04 06:18:40.580 | ++[38;5;242mlib/neutron:source:72                    (B[m [[ -d /opt/stack/neutron/bin/neutron-server ]]
+2026-12-04 06:18:40.610 | +++[38;5;242mlib/neutron:source:75                    (B[m get_python_exec_prefix
+2026-12-04 06:18:40.730 | +++[38;5;242minc/python:get_python_exec_prefix:80     (B[m [[ True == \T\r\u\e ]]
+2026-12-04 06:18:40.757 | +++[38;5;242minc/python:get_python_exec_prefix:81     (B[m echo /opt/stack/data/venv/bin
+2026-12-04 06:18:40.783 | ++[38;5;242mlib/neutron:source:75                    (B[m NEUTRON_BIN_DIR=/opt/stack/data/venv/bin
+2026-12-04 06:18:40.802 | ++[38;5;242mlib/neutron:source:78                    (B[m NEUTRON_CONF_DIR=/etc/neutron
+2026-12-04 06:18:40.822 | ++[38;5;242mlib/neutron:source:79                    (B[m NEUTRON_CONF=/etc/neutron/neutron.conf
+2026-12-04 06:18:40.843 | ++[38;5;242mlib/neutron:source:80                    (B[m export NEUTRON_TEST_CONFIG_FILE=/etc/neutron/debug.ini
+2026-12-04 06:18:40.862 | ++[38;5;242mlib/neutron:source:80                    (B[m NEUTRON_TEST_CONFIG_FILE=/etc/neutron/debug.ini
+2026-12-04 06:18:40.879 | ++[38;5;242mlib/neutron:source:82                    (B[m NEUTRON_UWSGI=neutron.wsgi.api:application
+2026-12-04 06:18:40.906 | ++[38;5;242mlib/neutron:source:83                    (B[m NEUTRON_UWSGI_CONF=/etc/neutron/neutron-api-uwsgi.ini
+2026-12-04 06:18:40.929 | +++[38;5;242mlib/neutron:source:89                    (B[m trueorfalse True NEUTRON_ENFORCE_NEW_DEFAULTS
+2026-12-04 06:18:41.065 | ++[38;5;242mlib/neutron:source:89                    (B[m NEUTRON_ENFORCE_NEW_DEFAULTS=True
+2026-12-04 06:18:41.089 | ++[38;5;242mlib/neutron:source:90                    (B[m [[ -n '' ]]
+2026-12-04 06:18:41.108 | ++[38;5;242mlib/neutron:source:96                    (B[m AGENT_DHCP_BINARY=/opt/stack/data/venv/bin/neutron-dhcp-agent
+2026-12-04 06:18:41.134 | ++[38;5;242mlib/neutron:source:97                    (B[m AGENT_L3_BINARY=/opt/stack/data/venv/bin/neutron-l3-agent
+2026-12-04 06:18:41.158 | ++[38;5;242mlib/neutron:source:98                    (B[m AGENT_META_BINARY=/opt/stack/data/venv/bin/neutron-metadata-agent
+2026-12-04 06:18:41.184 | ++[38;5;242mlib/neutron:source:102                   (B[m Q_DHCP_CONF_FILE=/etc/neutron/dhcp_agent.ini
+2026-12-04 06:18:41.213 | ++[38;5;242mlib/neutron:source:105                   (B[m NEUTRON_DHCP_CONF=/etc/neutron/dhcp_agent.ini
+2026-12-04 06:18:41.237 | ++[38;5;242mlib/neutron:source:106                   (B[m Q_L3_CONF_FILE=/etc/neutron/l3_agent.ini
+2026-12-04 06:18:41.263 | ++[38;5;242mlib/neutron:source:109                   (B[m NEUTRON_L3_CONF=/etc/neutron/l3_agent.ini
+2026-12-04 06:18:41.285 | ++[38;5;242mlib/neutron:source:110                   (B[m Q_META_CONF_FILE=/etc/neutron/metadata_agent.ini
+2026-12-04 06:18:41.311 | ++[38;5;242mlib/neutron:source:113                   (B[m Q_DB_NAME=neutron
+2026-12-04 06:18:41.340 | ++[38;5;242mlib/neutron:source:115                   (B[m Q_PLUGIN=ml2
+2026-12-04 06:18:41.365 | ++[38;5;242mlib/neutron:source:117                   (B[m Q_HOST=10.132.239.108
+2026-12-04 06:18:41.393 | ++[38;5;242mlib/neutron:source:119                   (B[m Q_PROTOCOL=http
+2026-12-04 06:18:41.420 | +++[38;5;242mlib/neutron:source:121                   (B[m ipv6_unquote 0.0.0.0
+2026-12-04 06:18:41.445 | +++[38;5;242mfunctions-common:ipv6_unquote:2218       (B[m echo 0.0.0.0
+2026-12-04 06:18:41.446 | +++[38;5;242mfunctions-common:ipv6_unquote:2218       (B[m tr -d '[]'
+2026-12-04 06:18:41.480 | ++[38;5;242mlib/neutron:source:121                   (B[m Q_LISTEN_ADDRESS=0.0.0.0
+2026-12-04 06:18:41.509 | ++[38;5;242mlib/neutron:source:123                   (B[m Q_ADMIN_USERNAME=neutron
+2026-12-04 06:18:41.535 | ++[38;5;242mlib/neutron:source:125                   (B[m Q_AUTH_STRATEGY=keystone
+2026-12-04 06:18:41.562 | ++[38;5;242mlib/neutron:source:127                   (B[m Q_OVS_USE_VETH=False
+2026-12-04 06:18:41.587 | ++[38;5;242mlib/neutron:source:128                   (B[m Q_USE_ROOTWRAP=True
+2026-12-04 06:18:41.618 | +++[38;5;242mlib/neutron:source:129                   (B[m trueorfalse True Q_USE_ROOTWRAP_DAEMON
+2026-12-04 06:18:41.753 | ++[38;5;242mlib/neutron:source:129                   (B[m Q_USE_ROOTWRAP_DAEMON=True
+2026-12-04 06:18:41.782 | +++[38;5;242mlib/neutron:source:131                   (B[m ipv6_unquote 10.132.239.108
+2026-12-04 06:18:41.801 | +++[38;5;242mfunctions-common:ipv6_unquote:2218       (B[m tr -d '[]'
+2026-12-04 06:18:41.808 | +++[38;5;242mfunctions-common:ipv6_unquote:2218       (B[m echo 10.132.239.108
+2026-12-04 06:18:41.834 | ++[38;5;242mlib/neutron:source:131                   (B[m Q_META_DATA_IP=10.132.239.108
+2026-12-04 06:18:41.860 | ++[38;5;242mlib/neutron:source:133                   (B[m Q_ALLOW_OVERLAPPING_IP=True
+2026-12-04 06:18:41.886 | ++[38;5;242mlib/neutron:source:134                   (B[m Q_NOTIFY_NOVA_PORT_STATUS_CHANGES=True
+2026-12-04 06:18:41.910 | ++[38;5;242mlib/neutron:source:135                   (B[m Q_NOTIFY_NOVA_PORT_DATA_CHANGES=True
+2026-12-04 06:18:41.935 | ++[38;5;242mlib/neutron:source:136                   (B[m VIF_PLUGGING_IS_FATAL=True
+2026-12-04 06:18:41.961 | ++[38;5;242mlib/neutron:source:137                   (B[m VIF_PLUGGING_TIMEOUT=300
+2026-12-04 06:18:41.985 | ++[38;5;242mlib/neutron:source:140                   (B[m SKIP_STOP_OVN=False
+2026-12-04 06:18:42.008 | ++[38;5;242mlib/neutron:source:144                   (B[m _Q_PLUGIN_EXTRA_CONF_PATH=/etc/neutron
+2026-12-04 06:18:42.033 | ++[38;5;242mlib/neutron:source:147                   (B[m NEUTRON_ENDPOINT_SERVICE_NAME=networking
+2026-12-04 06:18:42.058 | ++[38;5;242mlib/neutron:source:148                   (B[m [[ -z networking ]]
+2026-12-04 06:18:42.081 | ++[38;5;242mlib/neutron:source:153                   (B[m ALEMBIC_REPO=https://github.com/sqlalchemy/alembic.git
+2026-12-04 06:18:42.100 | ++[38;5;242mlib/neutron:source:154                   (B[m ALEMBIC_DIR=/opt/stack/alembic
+2026-12-04 06:18:42.125 | ++[38;5;242mlib/neutron:source:155                   (B[m ALEMBIC_BRANCH=main
+2026-12-04 06:18:42.151 | ++[38;5;242mlib/neutron:source:156                   (B[m SQLALCHEMY_REPO=https://github.com/sqlalchemy/sqlalchemy.git
+2026-12-04 06:18:42.176 | ++[38;5;242mlib/neutron:source:157                   (B[m SQLALCHEMY_DIR=/opt/stack/sqlalchemy
+2026-12-04 06:18:42.201 | ++[38;5;242mlib/neutron:source:158                   (B[m SQLALCHEMY_BRANCH=main
+2026-12-04 06:18:42.228 | ++[38;5;242mlib/neutron:source:169                   (B[m declare -a -g Q_PLUGIN_EXTRA_CONF_FILES
+2026-12-04 06:18:42.254 | ++[38;5;242mlib/neutron:source:172                   (B[m declare -a -g _Q_PLUGIN_EXTRA_CONF_FILES_ABS
+2026-12-04 06:18:42.283 | ++[38;5;242mlib/neutron:source:175                   (B[m Q_RR_CONF_FILE=/etc/neutron/rootwrap.conf
+2026-12-04 06:18:42.311 | ++[38;5;242mlib/neutron:source:176                   (B[m [[ True == \F\a\l\s\e ]]
+2026-12-04 06:18:42.339 | +++[38;5;242mlib/neutron:source:179                   (B[m get_rootwrap_location neutron
+2026-12-04 06:18:42.372 | +++[38;5;242mfunctions:get_rootwrap_location:601      (B[m local module=neutron
+2026-12-04 06:18:42.405 | ++++[38;5;242mfunctions:get_rootwrap_location:603      (B[m get_python_exec_prefix
+2026-12-04 06:18:42.543 | ++++[38;5;242minc/python:get_python_exec_prefix:80     (B[m [[ True == \T\r\u\e ]]
+2026-12-04 06:18:42.568 | ++++[38;5;242minc/python:get_python_exec_prefix:81     (B[m echo /opt/stack/data/venv/bin
+2026-12-04 06:18:42.595 | +++[38;5;242mfunctions:get_rootwrap_location:603      (B[m echo /opt/stack/data/venv/bin/neutron-rootwrap
+2026-12-04 06:18:42.619 | ++[38;5;242mlib/neutron:source:179                   (B[m NEUTRON_ROOTWRAP=/opt/stack/data/venv/bin/neutron-rootwrap
+2026-12-04 06:18:42.639 | ++[38;5;242mlib/neutron:source:180                   (B[m Q_RR_COMMAND='sudo /opt/stack/data/venv/bin/neutron-rootwrap /etc/neutron/rootwrap.conf'
+2026-12-04 06:18:42.660 | ++[38;5;242mlib/neutron:source:181                   (B[m [[ True == \T\r\u\e ]]
+2026-12-04 06:18:42.682 | ++[38;5;242mlib/neutron:source:182                   (B[m Q_RR_DAEMON_COMMAND='sudo /opt/stack/data/venv/bin/neutron-rootwrap-daemon /etc/neutron/rootwrap.conf'
+2026-12-04 06:18:42.706 | ++[38;5;242mlib/neutron:source:194                   (B[m Q_DVR_MODE=legacy
+2026-12-04 06:18:42.735 | ++[38;5;242mlib/neutron:source:195                   (B[m [[ legacy != \l\e\g\a\c\y ]]
+2026-12-04 06:18:42.760 | ++[38;5;242mlib/neutron:source:211                   (B[m ENABLE_TENANT_TUNNELS=True
+2026-12-04 06:18:42.785 | ++[38;5;242mlib/neutron:source:216                   (B[m TENANT_TUNNEL_RANGES=1:1000
+2026-12-04 06:18:42.807 | ++[38;5;242mlib/neutron:source:221                   (B[m ENABLE_TENANT_VLANS=False
+2026-12-04 06:18:42.831 | ++[38;5;242mlib/neutron:source:229                   (B[m TENANT_VLAN_RANGE=
+2026-12-04 06:18:42.855 | ++[38;5;242mlib/neutron:source:237                   (B[m PHYSICAL_NETWORK=public
+2026-12-04 06:18:42.876 | ++[38;5;242mlib/neutron:source:247                   (B[m OVS_PHYSICAL_BRIDGE=br-ex
+2026-12-04 06:18:42.895 | ++[38;5;242mlib/neutron:source:253                   (B[m OVS_ENABLE_TUNNELING=True
+2026-12-04 06:18:42.919 | ++[38;5;242mlib/neutron:source:257                   (B[m ENABLE_ISOLATED_METADATA=False
+2026-12-04 06:18:42.939 | ++[38;5;242mlib/neutron:source:262                   (B[m ENABLE_METADATA_NETWORK=False
+2026-12-04 06:18:42.959 | ++[38;5;242mlib/neutron:source:267                   (B[m '[' -f /opt/stack/devstack/lib/neutron_plugins/ml2 ']'
+2026-12-04 06:18:42.985 | ++[38;5;242mlib/neutron:source:268                   (B[m source /opt/stack/devstack/lib/neutron_plugins/ml2
+2026-12-04 06:18:43.406 | ++[38;5;242mlib/neutron:source:275                   (B[m source /opt/stack/devstack/lib/neutron_plugins/services/metering
+2026-12-04 06:18:43.528 | ++[38;5;242mlib/neutron:source:278                   (B[m source /opt/stack/devstack/lib/neutron_plugins/services/l3
+2026-12-04 06:18:43.551 | +++[38;5;242mlib/neutron_plugins/services/l3:source:3 (B[m IP_VERSION=4
+2026-12-04 06:18:43.579 | +++[38;5;242mlib/neutron_plugins/services/l3:source:5 (B[m [[ 4 != \4 ]]
+2026-12-04 06:18:43.606 | +++[38;5;242mlib/neutron_plugins/services/l3:source:9 (B[m NEUTRON_CREATE_INITIAL_NETWORKS=True
+2026-12-04 06:18:43.630 | +++[38;5;242mlib/neutron_plugins/services/l3:source:12 (B[m PROVIDER_SUBNET_NAME=provider_net
+2026-12-04 06:18:43.651 | +++[38;5;242mlib/neutron_plugins/services/l3:source:13 (B[m IPV6_PROVIDER_SUBNET_NAME=provider_net_v6
+2026-12-04 06:18:43.675 | +++[38;5;242mlib/neutron_plugins/services/l3:source:14 (B[m IPV6_PROVIDER_FIXED_RANGE=
+2026-12-04 06:18:43.702 | +++[38;5;242mlib/neutron_plugins/services/l3:source:15 (B[m IPV6_PROVIDER_NETWORK_GATEWAY=
+2026-12-04 06:18:43.728 | +++[38;5;242mlib/neutron_plugins/services/l3:source:17 (B[m PUBLIC_BRIDGE=br-ex
+2026-12-04 06:18:43.754 | +++[38;5;242mlib/neutron_plugins/services/l3:source:18 (B[m PUBLIC_BRIDGE_MTU=1500
+2026-12-04 06:18:43.775 | +++[38;5;242mlib/neutron_plugins/services/l3:source:23 (B[m Q_ASSIGN_GATEWAY_TO_PUBLIC_BRIDGE=True
+2026-12-04 06:18:43.801 | +++[38;5;242mlib/neutron_plugins/services/l3:source:26 (B[m Q_ROUTER_NAME=router1
+2026-12-04 06:18:43.827 | +++[38;5;242mlib/neutron_plugins/services/l3:source:31 (B[m Q_USE_PUBLIC_VETH=False
+2026-12-04 06:18:43.851 | +++[38;5;242mlib/neutron_plugins/services/l3:source:32 (B[m Q_PUBLIC_VETH_EX=veth-pub-ex
+2026-12-04 06:18:43.872 | +++[38;5;242mlib/neutron_plugins/services/l3:source:33 (B[m Q_PUBLIC_VETH_INT=veth-pub-int
+2026-12-04 06:18:43.902 | +++[38;5;242mlib/neutron_plugins/services/l3:source:39 (B[m Q_L3_ROUTER_PER_TENANT=True
+2026-12-04 06:18:43.934 | +++[38;5;242mlib/neutron_plugins/services/l3:source:72 (B[m Q_USE_PROVIDERNET_FOR_PUBLIC=True
+2026-12-04 06:18:43.962 | +++[38;5;242mlib/neutron_plugins/services/l3:source:73 (B[m PUBLIC_PHYSICAL_NETWORK=public
+2026-12-04 06:18:43.991 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:76 (B[m uuidgen
+2026-12-04 06:18:43.994 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:76 (B[m cut -c 23-
+2026-12-04 06:18:44.000 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:76 (B[m sed s/-//g
+2026-12-04 06:18:44.005 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:76 (B[m sed -e 's/\(..\)\(....\)\(....\)/\1:\2:\3/'
+2026-12-04 06:18:44.033 | +++[38;5;242mlib/neutron_plugins/services/l3:source:76 (B[m IPV6_GLOBAL_ID=e5:e447:2b0d
+2026-12-04 06:18:44.057 | +++[38;5;242mlib/neutron_plugins/services/l3:source:79 (B[m IPV6_RA_MODE=slaac
+2026-12-04 06:18:44.083 | +++[38;5;242mlib/neutron_plugins/services/l3:source:80 (B[m IPV6_ADDRESS_MODE=slaac
+2026-12-04 06:18:44.106 | +++[38;5;242mlib/neutron_plugins/services/l3:source:81 (B[m IPV6_PUBLIC_SUBNET_NAME=ipv6-public-subnet
+2026-12-04 06:18:44.139 | +++[38;5;242mlib/neutron_plugins/services/l3:source:82 (B[m IPV6_PRIVATE_SUBNET_NAME=ipv6-private-subnet
+2026-12-04 06:18:44.166 | +++[38;5;242mlib/neutron_plugins/services/l3:source:83 (B[m IPV6_ADDRS_SAFE_TO_USE=fde5:e447:2b0d::/56
+2026-12-04 06:18:44.197 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:86 (B[m awk -F / '{ print $1"/"($2>63 ? $2 : 64) }'
+2026-12-04 06:18:44.198 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:86 (B[m echo fde5:e447:2b0d::/56
+2026-12-04 06:18:44.240 | +++[38;5;242mlib/neutron_plugins/services/l3:source:86 (B[m FIXED_RANGE_V6=fde5:e447:2b0d::/64
+2026-12-04 06:18:44.263 | +++[38;5;242mlib/neutron_plugins/services/l3:source:87 (B[m IPV6_PRIVATE_NETWORK_GATEWAY=
+2026-12-04 06:18:44.293 | +++[38;5;242mlib/neutron_plugins/services/l3:source:88 (B[m IPV6_PUBLIC_RANGE=2001:db8::/64
+2026-12-04 06:18:44.321 | +++[38;5;242mlib/neutron_plugins/services/l3:source:89 (B[m IPV6_PUBLIC_NETWORK_GATEWAY=2001:db8::2
+2026-12-04 06:18:44.349 | +++[38;5;242mlib/neutron_plugins/services/l3:source:90 (B[m IPV6_ROUTER_GW_IP=2001:db8::1
+2026-12-04 06:18:44.377 | +++[38;5;242mlib/neutron_plugins/services/l3:source:93 (B[m NETWORK_GATEWAY=
+2026-12-04 06:18:44.406 | +++[38;5;242mlib/neutron_plugins/services/l3:source:94 (B[m PUBLIC_NETWORK_GATEWAY=
+2026-12-04 06:18:44.438 | +++[38;5;242mlib/neutron_plugins/services/l3:source:95 (B[m PRIVATE_SUBNET_NAME=private-subnet
+2026-12-04 06:18:44.464 | +++[38;5;242mlib/neutron_plugins/services/l3:source:96 (B[m PUBLIC_SUBNET_NAME=public-subnet
+2026-12-04 06:18:44.492 | +++[38;5;242mlib/neutron_plugins/services/l3:source:97 (B[m PUBLIC_SUBNET_ENABLE_DHCP=False
+2026-12-04 06:18:44.521 | +++[38;5;242mlib/neutron_plugins/services/l3:source:100 (B[m USE_SUBNETPOOL=False
+2026-12-04 06:18:44.553 | +++[38;5;242mlib/neutron_plugins/services/l3:source:101 (B[m SUBNETPOOL_NAME_V4=shared-default-subnetpool-v4
+2026-12-04 06:18:44.581 | +++[38;5;242mlib/neutron_plugins/services/l3:source:102 (B[m SUBNETPOOL_NAME_V6=shared-default-subnetpool-v6
+2026-12-04 06:18:44.611 | +++[38;5;242mlib/neutron_plugins/services/l3:source:104 (B[m SUBNETPOOL_PREFIX_V4=10.0.0.0/22
+2026-12-04 06:18:44.642 | +++[38;5;242mlib/neutron_plugins/services/l3:source:105 (B[m SUBNETPOOL_PREFIX_V6=fde5:e447:2b0d::/56
+2026-12-04 06:18:44.671 | +++[38;5;242mlib/neutron_plugins/services/l3:source:107 (B[m SUBNETPOOL_SIZE_V4=26
+2026-12-04 06:18:44.697 | +++[38;5;242mlib/neutron_plugins/services/l3:source:108 (B[m SUBNETPOOL_SIZE_V6=64
+2026-12-04 06:18:44.726 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:110 (B[m awk '{print $5}'
+2026-12-04 06:18:44.729 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:110 (B[m ip -4 route
+2026-12-04 06:18:44.733 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:110 (B[m grep '^default'
+2026-12-04 06:18:44.765 | +++[38;5;242mlib/neutron_plugins/services/l3:source:110 (B[m default_v4_route_devs=ens192
+2026-12-04 06:18:44.789 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:112 (B[m awk '{print $5}'
+2026-12-04 06:18:44.792 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:112 (B[m ip -6 route list match default table all
+2026-12-04 06:18:44.792 | ++++[38;5;242mlib/neutron_plugins/services/l3:source:112 (B[m grep via
+2026-12-04 06:18:44.830 | +++[38;5;242mlib/neutron_plugins/services/l3:source:112 (B[m default_v6_route_devs=
+2026-12-04 06:18:44.868 | ++[38;5;242mlib/neutron:source:281                   (B[m source /opt/stack/devstack/lib/neutron_plugins/services/placement
+2026-12-04 06:18:44.895 | ++[38;5;242mlib/neutron:source:282                   (B[m source /opt/stack/devstack/lib/neutron_plugins/services/trunk
+2026-12-04 06:18:44.924 | ++[38;5;242mlib/neutron:source:283                   (B[m source /opt/stack/devstack/lib/neutron_plugins/services/qos
+2026-12-04 06:18:44.953 | ++[38;5;242mlib/neutron:source:284                   (B[m source /opt/stack/devstack/lib/neutron_plugins/services/segments
+2026-12-04 06:18:44.973 | ++[38;5;242mlib/neutron:source:285                   (B[m source /opt/stack/devstack/lib/neutron_plugins/services/ovn-bgp
+2026-12-04 06:18:44.988 | ++[38;5;242mlib/neutron:source:286                   (B[m source /opt/stack/devstack/lib/neutron_plugins/services/evpn
+2026-12-04 06:18:45.008 | ++[38;5;242mlib/neutron:source:289                   (B[m has_neutron_plugin_security_group
+2026-12-04 06:18:45.030 | ++[38;5;242mlib/neutron_plugins/ml2:has_neutron_plugin_security_group:146 (B[m return 0
+2026-12-04 06:18:45.057 | ++[38;5;242mlib/neutron:source:290                   (B[m Q_USE_SECGROUP=True
+2026-12-04 06:18:45.083 | ++[38;5;242mlib/neutron:source:298                   (B[m OVN_BRIDGE_MAPPINGS=public:br-ex
+2026-12-04 06:18:45.204 | +[38;5;242m./stack.sh:main:624                      (B[m source /opt/stack/devstack/lib/ldap
+2026-12-04 06:18:45.312 | +[38;5;242m./stack.sh:main:625                      (B[m source /opt/stack/devstack/lib/dstat
+2026-12-04 06:18:45.417 | +[38;5;242m./stack.sh:main:626                      (B[m source /opt/stack/devstack/lib/atop
+2026-12-04 06:18:45.540 | +[38;5;242m./stack.sh:main:627                      (B[m source /opt/stack/devstack/lib/tcpdump
+2026-12-04 06:18:45.661 | +[38;5;242m./stack.sh:main:628                      (B[m source /opt/stack/devstack/lib/etcd3
+2026-12-04 06:18:45.815 | +[38;5;242m./stack.sh:main:629                      (B[m source /opt/stack/devstack/lib/os-vif
+2026-12-04 06:18:45.846 | +++[38;5;242mlib/os-vif:source:12                     (B[m is_ml2_ovs
+2026-12-04 06:18:45.871 | +++[38;5;242mlib/os-vif:is_ml2_ovs:4                  (B[m [[ ovn == \o\p\e\n\v\s\w\i\t\c\h ]]
+2026-12-04 06:18:45.896 | +++[38;5;242mlib/os-vif:is_ml2_ovs:7                  (B[m echo False
+2026-12-04 06:18:45.928 | ++[38;5;242mlib/os-vif:source:12                     (B[m OS_VIF_OVS_ISOLATE_VIF=False
+2026-12-04 06:18:45.958 | +++[38;5;242mlib/os-vif:source:13                     (B[m trueorfalse False OS_VIF_OVS_ISOLATE_VIF
+2026-12-04 06:18:46.124 | ++[38;5;242mlib/os-vif:source:13                     (B[m OS_VIF_OVS_ISOLATE_VIF=False
+2026-12-04 06:18:46.154 | +[38;5;242m./stack.sh:main:635                      (B[m run_phase source
+2026-12-04 06:18:46.180 | +[38;5;242mfunctions-common:run_phase:1848          (B[m local mode=source
+2026-12-04 06:18:46.207 | +[38;5;242mfunctions-common:run_phase:1849          (B[m local phase=
+2026-12-04 06:18:46.232 | +[38;5;242mfunctions-common:run_phase:1850          (B[m [[ -d /opt/stack/devstack/extras.d ]]
+2026-12-04 06:18:46.256 | +[38;5;242mfunctions-common:run_phase:1851          (B[m local extra_plugin_file_name
+2026-12-04 06:18:46.284 | +[38;5;242mfunctions-common:run_phase:1852          (B[m for extra_plugin_file_name in $TOP_DIR/extras.d/*.sh
+2026-12-04 06:18:46.313 | +[38;5;242mfunctions-common:run_phase:1857          (B[m local exceptions=80-tempest.sh
+2026-12-04 06:18:46.339 | +[38;5;242mfunctions-common:run_phase:1858          (B[m local extra
+2026-12-04 06:18:46.369 | ++[38;5;242mfunctions-common:run_phase:1859          (B[m basename /opt/stack/devstack/extras.d/80-tempest.sh
+2026-12-04 06:18:46.401 | +[38;5;242mfunctions-common:run_phase:1859          (B[m extra=80-tempest.sh
+2026-12-04 06:18:46.428 | +[38;5;242mfunctions-common:run_phase:1860          (B[m [[ 80-tempest.sh =~ 80-tempest\.sh ]]
+2026-12-04 06:18:46.458 | +[38;5;242mfunctions-common:run_phase:1864          (B[m [[ -r /opt/stack/devstack/extras.d/80-tempest.sh ]]
+2026-12-04 06:18:46.491 | +[38;5;242mfunctions-common:run_phase:1864          (B[m source /opt/stack/devstack/extras.d/80-tempest.sh source
+2026-12-04 06:18:46.522 | ++[38;5;242mextras.d/80-tempest.sh:source:3          (B[m is_service_enabled tempest
+2026-12-04 06:18:46.671 | ++[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 0
+2026-12-04 06:18:46.699 | ++[38;5;242mextras.d/80-tempest.sh:source:4          (B[m [[ source == \s\o\u\r\c\e ]]
+2026-12-04 06:18:46.728 | ++[38;5;242mextras.d/80-tempest.sh:source:6          (B[m source /opt/stack/devstack/lib/tempest
+2026-12-04 06:18:46.967 | ++[38;5;242mextras.d/80-tempest.sh:source:27         (B[m [[ source == \u\n\s\t\a\c\k ]]
+2026-12-04 06:18:46.995 | ++[38;5;242mextras.d/80-tempest.sh:source:32         (B[m [[ source == \c\l\e\a\n ]]
+2026-12-04 06:18:47.025 | +[38;5;242mfunctions-common:run_phase:1869          (B[m [[ source == \s\o\u\r\c\e ]]
+2026-12-04 06:18:47.052 | +[38;5;242mfunctions-common:run_phase:1870          (B[m load_plugin_settings
+2026-12-04 06:18:47.081 | +[38;5;242mfunctions-common:load_plugin_settings:1784 (B[m local plugins=
+2026-12-04 06:18:47.108 | +[38;5;242mfunctions-common:load_plugin_settings:1785 (B[m local plugin
+2026-12-04 06:18:47.136 | +[38;5;242mfunctions-common:load_plugin_settings:1788 (B[m [[ -z '' ]]
+2026-12-04 06:18:47.164 | +[38;5;242mfunctions-common:load_plugin_settings:1789 (B[m return
+2026-12-04 06:18:47.194 | +[38;5;242mfunctions-common:run_phase:1871          (B[m verify_disabled_services
+2026-12-04 06:18:47.225 | +[38;5;242mfunctions-common:verify_disabled_services:2131 (B[m local service
+2026-12-04 06:18:47.254 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.284 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,key, ]]
+2026-12-04 06:18:47.314 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.341 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,n-api, ]]
+2026-12-04 06:18:47.370 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.398 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,n-cpu, ]]
+2026-12-04 06:18:47.426 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.453 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,n-cond, ]]
+2026-12-04 06:18:47.480 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.507 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,n-sch, ]]
+2026-12-04 06:18:47.534 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.560 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,n-novnc, ]]
+2026-12-04 06:18:47.590 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.618 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,n-api-meta, ]]
+2026-12-04 06:18:47.645 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.672 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,placement-api, ]]
+2026-12-04 06:18:47.699 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.728 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,placement-client, ]]
+2026-12-04 06:18:47.755 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.783 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,g-api, ]]
+2026-12-04 06:18:47.810 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.836 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,c-sch, ]]
+2026-12-04 06:18:47.863 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.891 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,c-api, ]]
+2026-12-04 06:18:47.917 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:47.944 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,c-vol, ]]
+2026-12-04 06:18:47.971 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.000 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,ovn-controller, ]]
+2026-12-04 06:18:48.028 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.057 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,ovn-northd, ]]
+2026-12-04 06:18:48.084 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.112 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,ovs-vswitchd, ]]
+2026-12-04 06:18:48.140 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.168 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,ovsdb-server, ]]
+2026-12-04 06:18:48.198 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.224 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,q-svc, ]]
+2026-12-04 06:18:48.253 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.283 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,q-ovn-agent, ]]
+2026-12-04 06:18:48.313 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.342 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,rabbit, ]]
+2026-12-04 06:18:48.371 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.402 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,tempest, ]]
+2026-12-04 06:18:48.431 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.462 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,mysql, ]]
+2026-12-04 06:18:48.492 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.522 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,etcd3, ]]
+2026-12-04 06:18:48.554 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.583 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,dstat, ]]
+2026-12-04 06:18:48.617 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.645 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,cinder, ]]
+2026-12-04 06:18:48.674 | +[38;5;242mfunctions-common:verify_disabled_services:2132 (B[m for service in ${ENABLED_SERVICES//,/ }
+2026-12-04 06:18:48.703 | +[38;5;242mfunctions-common:verify_disabled_services:2133 (B[m [[ ,n-net,horizon,heat,h-api,h-api-cfn,h-api-cw, =~ ,c-bak, ]]
+2026-12-04 06:18:48.736 | +[38;5;242m./stack.sh:main:706                      (B[m initialize_database_backends
+2026-12-04 06:18:48.764 | +[38;5;242mlib/database:initialize_database_backends:65 (B[m for backend in $DATABASE_BACKENDS
+2026-12-04 06:18:48.792 | +[38;5;242mlib/database:initialize_database_backends:66 (B[m is_service_enabled mysql
+2026-12-04 06:18:48.946 | +[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 0
+2026-12-04 06:18:48.978 | +[38;5;242mlib/database:initialize_database_backends:66 (B[m DATABASE_TYPE=mysql
+2026-12-04 06:18:49.008 | +[38;5;242mlib/database:initialize_database_backends:65 (B[m for backend in $DATABASE_BACKENDS
+2026-12-04 06:18:49.039 | +[38;5;242mlib/database:initialize_database_backends:66 (B[m is_service_enabled postgresql
+2026-12-04 06:18:49.190 | +[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 1
+2026-12-04 06:18:49.219 | +[38;5;242mlib/database:initialize_database_backends:69 (B[m '[' -z mysql ']'
+2026-12-04 06:18:49.251 | +[38;5;242mlib/database:initialize_database_backends:73 (B[m MYSQL_HOST=127.0.0.1
+2026-12-04 06:18:49.281 | +[38;5;242mlib/database:initialize_database_backends:74 (B[m MYSQL_USER=root
+2026-12-04 06:18:49.312 | +[38;5;242mlib/database:initialize_database_backends:80 (B[m [[ 4 == 6 ]]
+2026-12-04 06:18:49.345 | +[38;5;242mlib/database:initialize_database_backends:83 (B[m DATABASE_HOST=127.0.0.1
+2026-12-04 06:18:49.365 | +[38;5;242mlib/database:initialize_database_backends:86 (B[m DATABASE_USER=root
+2026-12-04 06:18:49.391 | +[38;5;242mlib/database:initialize_database_backends:88 (B[m '[' -n '' ']'
+2026-12-04 06:18:49.420 | +[38;5;242mlib/database:initialize_database_backends:92 (B[m return 0
+2026-12-04 06:18:49.454 | +[38;5;242m./stack.sh:main:707                      (B[m echo 'Using mysql database backend'
+2026-12-04 06:18:49.454 | Using mysql database backend
+2026-12-04 06:18:49.489 | +[38;5;242m./stack.sh:main:710                      (B[m read_password DATABASE_PASSWORD 'ENTER A PASSWORD TO USE FOR THE DATABASE.'
+2026-12-04 06:18:49.660 | +[38;5;242m./stack.sh:main:712                      (B[m define_database_baseurl
+2026-12-04 06:18:49.695 | ++[38;5;242mlib/database:define_database_baseurl:106 (B[m get_database_type_mysql
+2026-12-04 06:18:49.730 | ++[38;5;242mlib/databases/mysql:get_database_type_mysql:32 (B[m [[ PyMySQL == \P\y\M\y\S\Q\L ]]
+2026-12-04 06:18:49.762 | ++[38;5;242mlib/databases/mysql:get_database_type_mysql:33 (B[m echo mysql+pymysql
+2026-12-04 06:18:49.796 | +[38;5;242mlib/database:define_database_baseurl:106 (B[m BASE_SQL_CONN=mysql+pymysql://root:******@127.0.0.1
+2026-12-04 06:18:49.825 | +[38;5;242m./stack.sh:main:724                      (B[m is_service_enabled rabbit
+2026-12-04 06:18:49.996 | +[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 0
+2026-12-04 06:18:50.028 | +[38;5;242m./stack.sh:main:725                      (B[m read_password RABBIT_PASSWORD 'ENTER A PASSWORD TO USE FOR RABBIT.'
+2026-12-04 06:18:50.203 | +[38;5;242m./stack.sh:main:732                      (B[m is_service_enabled keystone
+2026-12-04 06:18:50.367 | +[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 0
+2026-12-04 06:18:50.398 | +[38;5;242m./stack.sh:main:734                      (B[m read_password SERVICE_PASSWORD 'ENTER A SERVICE_PASSWORD TO USE FOR THE SERVICE AUTHENTICATION.'
+2026-12-04 06:18:50.552 | +[38;5;242m./stack.sh:main:736                      (B[m read_password ADMIN_PASSWORD 'ENTER A PASSWORD TO USE FOR HORIZON AND KEYSTONE (20 CHARS OR LESS).'
+2026-12-04 06:18:50.714 | +[38;5;242m./stack.sh:main:747                      (B[m is_service_enabled ldap
+2026-12-04 06:18:50.876 | +[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 1
+2026-12-04 06:18:50.906 | +[38;5;242m./stack.sh:main:756                      (B[m is_service_enabled s-proxy
+2026-12-04 06:18:51.076 | +[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 1
+2026-12-04 06:18:51.109 | +[38;5;242m./stack.sh:main:768                      (B[m save_stackenv 768
+2026-12-04 06:18:51.138 | +[38;5;242mfunctions-common:save_stackenv:65        (B[m local tag=768
+2026-12-04 06:18:51.161 | ++[38;5;242mfunctions-common:save_stackenv:67        (B[m date +%F-%H%M%S
+2026-12-04 06:18:51.196 | +[38;5;242mfunctions-common:save_stackenv:67        (B[m time_stamp=2026-12-04-061851
+2026-12-04 06:18:51.226 | +[38;5;242mfunctions-common:save_stackenv:68        (B[m echo '# 2026-12-04-061851 768'
+2026-12-04 06:18:51.260 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:51.291 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo BASE_SQL_CONN=mysql+pymysql://root:******@127.0.0.1
+2026-12-04 06:18:51.327 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:51.359 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo DATA_DIR=/opt/stack/data
+2026-12-04 06:18:51.390 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:51.420 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo DEST=/opt/stack
+2026-12-04 06:18:51.452 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:51.488 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo ENABLED_SERVICES=key,n-api,n-cpu,n-cond,n-sch,n-novnc,n-api-meta,placement-api,placement-client,g-api,c-sch,c-api,c-vol,ovn-controller,ovn-northd,ovs-vswitchd,ovsdb-server,q-svc,q-ovn-agent,rabbit,tempest,mysql,etcd3,dstat,cinder,c-bak
+2026-12-04 06:18:51.519 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:51.553 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo HOST_IP=10.132.239.108
+2026-12-04 06:18:51.586 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:51.618 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo KEYSTONE_SERVICE_URI=http://10.132.239.108/identity
+2026-12-04 06:18:51.649 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:51.679 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo LOGFILE=/opt/stack/logs/stack.sh.log.2026-12-04-061809
+2026-12-04 06:18:51.711 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:51.744 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo OS_CACERT=
+2026-12-04 06:18:51.777 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:51.809 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo SERVICE_HOST=10.132.239.108
+2026-12-04 06:18:51.842 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:51.876 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo STACK_USER=stack
+2026-12-04 06:18:51.908 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:51.940 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo TLS_IP=
+2026-12-04 06:18:51.971 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:52.005 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo HOST_IPV6=::1
+2026-12-04 06:18:52.038 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:52.074 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo SERVICE_IP_VERSION=4
+2026-12-04 06:18:52.108 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:52.143 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo TUNNEL_ENDPOINT_IP=10.132.239.108
+2026-12-04 06:18:52.170 | +[38;5;242mfunctions-common:save_stackenv:69        (B[m for i in $STACK_ENV_VARS
+2026-12-04 06:18:52.193 | +[38;5;242mfunctions-common:save_stackenv:70        (B[m echo TUNNEL_IP_VERSION=4
+2026-12-04 06:18:52.223 | +[38;5;242m./stack.sh:main:781                      (B[m GIT_DEPTH=0
+2026-12-04 06:18:52.246 | +[38;5;242m./stack.sh:main:781                      (B[m git_clone http://github.com/openstack/requirements.git /opt/stack/requirements master
+2026-12-04 06:18:52.275 | +[38;5;242mfunctions-common:git_clone:589           (B[m local git_remote=http://github.com/openstack/requirements.git
+2026-12-04 06:18:52.303 | +[38;5;242mfunctions-common:git_clone:590           (B[m local git_dest=/opt/stack/requirements
+2026-12-04 06:18:52.332 | +[38;5;242mfunctions-common:git_clone:591           (B[m local git_ref=master
+2026-12-04 06:18:52.363 | +[38;5;242mfunctions-common:git_clone:592           (B[m local orig_dir
+2026-12-04 06:18:52.396 | ++[38;5;242mfunctions-common:git_clone:593           (B[m pwd
+2026-12-04 06:18:52.426 | +[38;5;242mfunctions-common:git_clone:593           (B[m orig_dir=/opt/stack/devstack
+2026-12-04 06:18:52.453 | +[38;5;242mfunctions-common:git_clone:594           (B[m local git_clone_flags=
+2026-12-04 06:18:52.485 | ++[38;5;242mfunctions-common:git_clone:596           (B[m trueorfalse False RECLONE
+2026-12-04 06:18:52.617 | +[38;5;242mfunctions-common:git_clone:596           (B[m RECLONE=False
+2026-12-04 06:18:52.644 | +[38;5;242mfunctions-common:git_clone:597           (B[m [[ 0 -gt 0 ]]
+2026-12-04 06:18:52.671 | +[38;5;242mfunctions-common:git_clone:601           (B[m [[ False = \T\r\u\e ]]
+2026-12-04 06:18:52.698 | +[38;5;242mfunctions-common:git_clone:610           (B[m echo master
+2026-12-04 06:18:52.699 | +[38;5;242mfunctions-common:git_clone:610           (B[m egrep -q '^refs'
+2026-12-04 06:18:52.742 | +[38;5;242mfunctions-common:git_clone:624           (B[m [[ ! -d /opt/stack/requirements ]]
+2026-12-04 06:18:52.770 | +[38;5;242mfunctions-common:git_clone:625           (B[m [[ False = \T\r\u\e ]]
+2026-12-04 06:18:52.796 | +[38;5;242mfunctions-common:git_clone:630           (B[m git_timed clone --no-checkout http://github.com/openstack/requirements.git /opt/stack/requirements
+2026-12-04 06:18:52.822 | +[38;5;242mfunctions-common:git_timed:697           (B[m local count=0
+2026-12-04 06:18:52.845 | +[38;5;242mfunctions-common:git_timed:698           (B[m local timeout=0
+2026-12-04 06:18:52.870 | +[38;5;242mfunctions-common:git_timed:700           (B[m [[ -n 0 ]]
+2026-12-04 06:18:52.900 | +[38;5;242mfunctions-common:git_timed:701           (B[m timeout=0
+2026-12-04 06:18:52.926 | +[38;5;242mfunctions-common:git_timed:704           (B[m time_start git_timed
+2026-12-04 06:18:52.952 | +[38;5;242mfunctions-common:time_start:2406         (B[m local name=git_timed
+2026-12-04 06:18:52.979 | +[38;5;242mfunctions-common:time_start:2407         (B[m local start_time=
+2026-12-04 06:18:53.007 | +[38;5;242mfunctions-common:time_start:2408         (B[m [[ -n '' ]]
+2026-12-04 06:18:53.036 | ++[38;5;242mfunctions-common:time_start:2411         (B[m date +%s%3N
+2026-12-04 06:18:53.069 | +[38;5;242mfunctions-common:time_start:2411         (B[m _TIME_START[$name]=1796365133041
+2026-12-04 06:18:53.096 | +[38;5;242mfunctions-common:git_timed:705           (B[m timeout -s SIGINT 0 git clone --no-checkout http://github.com/openstack/requirements.git /opt/stack/requirements
+2026-12-04 06:18:53.107 | Cloning into '/opt/stack/requirements'...
+2026-12-04 06:18:54.111 | warning: redirecting to https://github.com/openstack/requirements.git/
+2026-12-04 06:19:02.944 | +[38;5;242mfunctions-common:git_timed:719           (B[m time_stop git_timed
+2026-12-04 06:19:02.971 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:19:02.997 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:19:03.024 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:19:03.051 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:19:03.078 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:19:03.104 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=git_timed
+2026-12-04 06:19:03.131 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365133041
+2026-12-04 06:19:03.158 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365133041 ]]
+2026-12-04 06:19:03.185 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:19:03.216 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365143190
+2026-12-04 06:19:03.242 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=10149
+2026-12-04 06:19:03.267 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=0
+2026-12-04 06:19:03.297 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:19:03.326 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=10149
+2026-12-04 06:19:03.357 | +[38;5;242mfunctions-common:git_clone:631           (B[m cd /opt/stack/requirements
+2026-12-04 06:19:03.385 | +[38;5;242mfunctions-common:git_clone:632           (B[m git_timed fetch origin master
+2026-12-04 06:19:03.414 | +[38;5;242mfunctions-common:git_timed:697           (B[m local count=0
+2026-12-04 06:19:03.442 | +[38;5;242mfunctions-common:git_timed:698           (B[m local timeout=0
+2026-12-04 06:19:03.470 | +[38;5;242mfunctions-common:git_timed:700           (B[m [[ -n 0 ]]
+2026-12-04 06:19:03.498 | +[38;5;242mfunctions-common:git_timed:701           (B[m timeout=0
+2026-12-04 06:19:03.527 | +[38;5;242mfunctions-common:git_timed:704           (B[m time_start git_timed
+2026-12-04 06:19:03.554 | +[38;5;242mfunctions-common:time_start:2406         (B[m local name=git_timed
+2026-12-04 06:19:03.584 | +[38;5;242mfunctions-common:time_start:2407         (B[m local start_time=
+2026-12-04 06:19:03.611 | +[38;5;242mfunctions-common:time_start:2408         (B[m [[ -n '' ]]
+2026-12-04 06:19:03.639 | ++[38;5;242mfunctions-common:time_start:2411         (B[m date +%s%3N
+2026-12-04 06:19:03.673 | +[38;5;242mfunctions-common:time_start:2411         (B[m _TIME_START[$name]=1796365143645
+2026-12-04 06:19:03.699 | +[38;5;242mfunctions-common:git_timed:705           (B[m timeout -s SIGINT 0 git fetch origin master
+2026-12-04 06:19:04.626 | warning: redirecting to https://github.com/openstack/requirements.git/
+2026-12-04 06:19:05.061 | From http://github.com/openstack/requirements
+2026-12-04 06:19:05.061 |  * branch              master     -> FETCH_HEAD
+2026-12-04 06:19:05.110 | +[38;5;242mfunctions-common:git_timed:719           (B[m time_stop git_timed
+2026-12-04 06:19:05.136 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:19:05.162 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:19:05.189 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:19:05.215 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:19:05.241 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:19:05.268 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=git_timed
+2026-12-04 06:19:05.298 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365143645
+2026-12-04 06:19:05.330 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365143645 ]]
+2026-12-04 06:19:05.360 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:19:05.394 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365145368
+2026-12-04 06:19:05.420 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=1723
+2026-12-04 06:19:05.450 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=10149
+2026-12-04 06:19:05.477 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:19:05.503 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=11872
+2026-12-04 06:19:05.530 | +[38;5;242mfunctions-common:git_clone:633           (B[m git_timed checkout FETCH_HEAD
+2026-12-04 06:19:05.558 | +[38;5;242mfunctions-common:git_timed:697           (B[m local count=0
+2026-12-04 06:19:05.586 | +[38;5;242mfunctions-common:git_timed:698           (B[m local timeout=0
+2026-12-04 06:19:05.612 | +[38;5;242mfunctions-common:git_timed:700           (B[m [[ -n 0 ]]
+2026-12-04 06:19:05.641 | +[38;5;242mfunctions-common:git_timed:701           (B[m timeout=0
+2026-12-04 06:19:05.670 | +[38;5;242mfunctions-common:git_timed:704           (B[m time_start git_timed
+2026-12-04 06:19:05.698 | +[38;5;242mfunctions-common:time_start:2406         (B[m local name=git_timed
+2026-12-04 06:19:05.724 | +[38;5;242mfunctions-common:time_start:2407         (B[m local start_time=
+2026-12-04 06:19:05.752 | +[38;5;242mfunctions-common:time_start:2408         (B[m [[ -n '' ]]
+2026-12-04 06:19:05.783 | ++[38;5;242mfunctions-common:time_start:2411         (B[m date +%s%3N
+2026-12-04 06:19:05.818 | +[38;5;242mfunctions-common:time_start:2411         (B[m _TIME_START[$name]=1796365145788
+2026-12-04 06:19:05.844 | +[38;5;242mfunctions-common:git_timed:705           (B[m timeout -s SIGINT 0 git checkout FETCH_HEAD
+2026-12-04 06:19:05.883 | Note: switching to 'FETCH_HEAD'.
+2026-12-04 06:19:05.883 | 
+2026-12-04 06:19:05.883 | You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-04 06:19:05.883 | changes and commit them, and you can discard any commits you make in this
+2026-12-04 06:19:05.883 | state without impacting any branches by switching back to a branch.
+2026-12-04 06:19:05.883 | 
+2026-12-04 06:19:05.884 | If you want to create a new branch to retain commits you create, you may
+2026-12-04 06:19:05.884 | do so (now or later) by using -c with the switch command. Example:
+2026-12-04 06:19:05.884 | 
+2026-12-04 06:19:05.884 |   git switch -c <new-branch-name>
+2026-12-04 06:19:05.884 | 
+2026-12-04 06:19:05.884 | Or undo this operation with:
+2026-12-04 06:19:05.884 | 
+2026-12-04 06:19:05.885 |   git switch -
+2026-12-04 06:19:05.885 | 
+2026-12-04 06:19:05.885 | Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-04 06:19:05.886 | 
+2026-12-04 06:19:05.886 | HEAD is now at 5f6b132b update constraint for python-observabilityclient to new release 1.5.0
+2026-12-04 06:19:05.915 | +[38;5;242mfunctions-common:git_timed:719           (B[m time_stop git_timed
+2026-12-04 06:19:05.942 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:19:05.968 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:19:05.994 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:19:06.022 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:19:06.047 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:19:06.073 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=git_timed
+2026-12-04 06:19:06.100 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365145788
+2026-12-04 06:19:06.126 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365145788 ]]
+2026-12-04 06:19:06.158 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:19:06.195 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365146163
+2026-12-04 06:19:06.222 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=375
+2026-12-04 06:19:06.251 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=11872
+2026-12-04 06:19:06.282 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:19:06.312 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=12247
+2026-12-04 06:19:06.340 | +[38;5;242mfunctions-common:git_clone:669           (B[m sudo git config --system --add safe.directory /opt/stack/requirements
+2026-12-04 06:19:06.416 | +[38;5;242mfunctions-common:git_clone:672           (B[m cd /opt/stack/requirements
+2026-12-04 06:19:06.444 | +[38;5;242mfunctions-common:git_clone:673           (B[m git show --oneline
+2026-12-04 06:19:06.444 | +[38;5;242mfunctions-common:git_clone:673           (B[m head -1
+2026-12-04 06:19:06.454 | 5f6b132b update constraint for python-observabilityclient to new release 1.5.0
+2026-12-04 06:19:06.486 | +[38;5;242mfunctions-common:git_clone:674           (B[m cd /opt/stack/devstack
+2026-12-04 06:19:06.515 | +[38;5;242m./stack.sh:main:785                      (B[m echo_summary 'Installing package prerequisites'
+2026-12-04 06:19:06.545 | +[38;5;242m./stack.sh:echo_summary:444              (B[m [[ -t 3 ]]
+2026-12-04 06:19:06.574 | +[38;5;242m./stack.sh:echo_summary:450              (B[m echo -e Installing package prerequisites
+2026-12-04 06:19:06.603 | +[38;5;242m./stack.sh:main:786                      (B[m source /opt/stack/devstack/tools/install_prereqs.sh
+2026-12-04 06:19:06.633 | ++[38;5;242mtools/install_prereqs.sh:source:11       (B[m FORCE_PREREQ=0
+2026-12-04 06:19:06.662 | ++[38;5;242mtools/install_prereqs.sh:source:13       (B[m getopts :f opt
+2026-12-04 06:19:06.695 | ++[38;5;242mtools/install_prereqs.sh:source:23       (B[m [[ -z /opt/stack/devstack ]]
+2026-12-04 06:19:06.723 | ++[38;5;242mtools/install_prereqs.sh:source:43       (B[m PREREQ_RERUN_MARKER=/opt/stack/devstack/.prereqs
+2026-12-04 06:19:06.753 | ++[38;5;242mtools/install_prereqs.sh:source:44       (B[m PREREQ_RERUN_HOURS=2
+2026-12-04 06:19:06.786 | ++[38;5;242mtools/install_prereqs.sh:source:45       (B[m PREREQ_RERUN_SECONDS=7200
+2026-12-04 06:19:06.819 | +++[38;5;242mtools/install_prereqs.sh:source:47       (B[m date +%s
+2026-12-04 06:19:06.857 | ++[38;5;242mtools/install_prereqs.sh:source:47       (B[m NOW=1796365146
+2026-12-04 06:19:06.890 | +++[38;5;242mtools/install_prereqs.sh:source:48       (B[m head -1 /opt/stack/devstack/.prereqs
+2026-12-04 06:19:06.928 | +++[38;5;242mtools/install_prereqs.sh:source:48       (B[m echo 0
+2026-12-04 06:19:06.965 | ++[38;5;242mtools/install_prereqs.sh:source:48       (B[m LAST_RUN=0
+2026-12-04 06:19:06.994 | ++[38;5;242mtools/install_prereqs.sh:source:49       (B[m DELTA=1796365146
+2026-12-04 06:19:07.024 | ++[38;5;242mtools/install_prereqs.sh:source:50       (B[m [[ 1796365146 -lt 7200 ]]
+2026-12-04 06:19:07.057 | ++[38;5;242mtools/install_prereqs.sh:source:57       (B[m export_proxy_variables
+2026-12-04 06:19:07.086 | ++[38;5;242mfunctions-common:export_proxy_variables:2238 (B[m isset http_proxy
+2026-12-04 06:19:07.116 | ++[38;5;242mfunctions-common:isset:266               (B[m [[ -v http_proxy ]]
+2026-12-04 06:19:07.148 | ++[38;5;242mfunctions-common:export_proxy_variables:2239 (B[m export http_proxy=http://10.120.61.146:80
+2026-12-04 06:19:07.177 | ++[38;5;242mfunctions-common:export_proxy_variables:2239 (B[m http_proxy=http://10.120.61.146:80
+2026-12-04 06:19:07.206 | ++[38;5;242mfunctions-common:export_proxy_variables:2241 (B[m isset https_proxy
+2026-12-04 06:19:07.234 | ++[38;5;242mfunctions-common:isset:266               (B[m [[ -v https_proxy ]]
+2026-12-04 06:19:07.263 | ++[38;5;242mfunctions-common:export_proxy_variables:2242 (B[m export https_proxy=http://10.120.61.146:443
+2026-12-04 06:19:07.291 | ++[38;5;242mfunctions-common:export_proxy_variables:2242 (B[m https_proxy=http://10.120.61.146:443
+2026-12-04 06:19:07.320 | ++[38;5;242mfunctions-common:export_proxy_variables:2244 (B[m isset no_proxy
+2026-12-04 06:19:07.350 | ++[38;5;242mfunctions-common:isset:266               (B[m [[ -v no_proxy ]]
+2026-12-04 06:19:07.380 | ++[38;5;242mfunctions-common:export_proxy_variables:2245 (B[m export no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208
+2026-12-04 06:19:07.409 | ++[38;5;242mfunctions-common:export_proxy_variables:2245 (B[m no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208
+2026-12-04 06:19:07.441 | +++[38;5;242mtools/install_prereqs.sh:source:64       (B[m get_packages general,key,n-api,n-cpu,n-cond,n-sch,n-novnc,n-api-meta,placement-api,placement-client,g-api,c-sch,c-api,c-vol,ovn-controller,ovn-northd,ovs-vswitchd,ovsdb-server,q-svc,q-ovn-agent,rabbit,tempest,mysql,etcd3,dstat,cinder,c-bak
+2026-12-04 06:19:07.619 | ++[38;5;242mtools/install_prereqs.sh:source:64       (B[m PACKAGES='apache2
+2026-12-04 06:19:07.619 | apache2-dev
+2026-12-04 06:19:07.619 | bc
+2026-12-04 06:19:07.619 | bsdmainutils
+2026-12-04 06:19:07.619 | curl
+2026-12-04 06:19:07.619 | g++
+2026-12-04 06:19:07.619 | gawk
+2026-12-04 06:19:07.619 | gcc
+2026-12-04 06:19:07.619 | gettext  
+2026-12-04 06:19:07.619 | git
+2026-12-04 06:19:07.619 | graphviz 
+2026-12-04 06:19:07.619 | iputils-ping
+2026-12-04 06:19:07.619 | libffi-dev 
+2026-12-04 06:19:07.619 | libjpeg-dev 
+2026-12-04 06:19:07.619 | libpq-dev  
+2026-12-04 06:19:07.619 | libssl-dev 
+2026-12-04 06:19:07.619 | libsystemd-dev 
+2026-12-04 06:19:07.619 | libxml2-dev  
+2026-12-04 06:19:07.619 | libxslt1-dev  
+2026-12-04 06:19:07.619 | libyaml-dev
+2026-12-04 06:19:07.619 | lsof 
+2026-12-04 06:19:07.619 | openssh-server
+2026-12-04 06:19:07.619 | openssl
+2026-12-04 06:19:07.620 | pkg-config
+2026-12-04 06:19:07.620 | psmisc
+2026-12-04 06:19:07.620 | python3-dev
+2026-12-04 06:19:07.620 | python3-pip
+2026-12-04 06:19:07.620 | python3-systemd
+2026-12-04 06:19:07.620 | python3-venv
+2026-12-04 06:19:07.620 | tar
+2026-12-04 06:19:07.620 | tcpdump
+2026-12-04 06:19:07.620 | unzip
+2026-12-04 06:19:07.620 | uuid-runtime
+2026-12-04 06:19:07.620 | wget
+2026-12-04 06:19:07.620 | zlib1g-dev
+2026-12-04 06:19:07.620 | libkrb5-dev
+2026-12-04 06:19:07.620 | libldap2-dev
+2026-12-04 06:19:07.620 | libsasl2-dev
+2026-12-04 06:19:07.620 | memcached
+2026-12-04 06:19:07.620 | python3-mysqldb
+2026-12-04 06:19:07.620 | sqlite3
+2026-12-04 06:19:07.620 | conntrack
+2026-12-04 06:19:07.620 | curl
+2026-12-04 06:19:07.620 | ebtables
+2026-12-04 06:19:07.620 | genisoimage 
+2026-12-04 06:19:07.620 | iptables
+2026-12-04 06:19:07.620 | iputils-arping
+2026-12-04 06:19:07.620 | kpartx
+2026-12-04 06:19:07.620 | libjs-jquery-tablesorter 
+2026-12-04 06:19:07.620 | parted
+2026-12-04 06:19:07.620 | pm-utils
+2026-12-04 06:19:07.621 | python3-mysqldb
+2026-12-04 06:19:07.621 | socat 
+2026-12-04 06:19:07.621 | sqlite3
+2026-12-04 06:19:07.621 | sudo
+2026-12-04 06:19:07.621 | vlan
+2026-12-04 06:19:07.621 | lsscsi
+2026-12-04 06:19:07.621 | open-iscsi
+2026-12-04 06:19:07.621 | cryptsetup
+2026-12-04 06:19:07.621 | dosfstools
+2026-12-04 06:19:07.621 | genisoimage
+2026-12-04 06:19:07.621 | gir1.2-libosinfo-1.0
+2026-12-04 06:19:07.621 | netcat-openbsd
+2026-12-04 06:19:07.621 | open-iscsi
+2026-12-04 06:19:07.621 | qemu-utils
+2026-12-04 06:19:07.621 | sg3-utils
+2026-12-04 06:19:07.621 | sysfsutils
+2026-12-04 06:19:07.621 | lvm2
+2026-12-04 06:19:07.621 | qemu-utils
+2026-12-04 06:19:07.621 | thin-provisioning-tools
+2026-12-04 06:19:07.621 | acl
+2026-12-04 06:19:07.621 | dnsmasq-base
+2026-12-04 06:19:07.621 | dnsmasq-utils 
+2026-12-04 06:19:07.621 | ebtables
+2026-12-04 06:19:07.621 | haproxy 
+2026-12-04 06:19:07.621 | iptables
+2026-12-04 06:19:07.621 | iputils-arping
+2026-12-04 06:19:07.621 | iputils-ping
+2026-12-04 06:19:07.621 | postgresql-server-dev-all
+2026-12-04 06:19:07.622 | python3-mysqldb
+2026-12-04 06:19:07.622 | sqlite3
+2026-12-04 06:19:07.622 | sudo
+2026-12-04 06:19:07.622 | vlan
+2026-12-04 06:19:07.622 | pcp
+2026-12-04 06:19:07.622 | lvm2
+2026-12-04 06:19:07.622 | qemu-utils
+2026-12-04 06:19:07.622 | thin-provisioning-tools'
+2026-12-04 06:19:07.645 | +++[38;5;242mtools/install_prereqs.sh:source:65       (B[m get_plugin_packages
+2026-12-04 06:19:07.815 | ++[38;5;242mtools/install_prereqs.sh:source:65       (B[m PACKAGES='apache2
+2026-12-04 06:19:07.816 | apache2-dev
+2026-12-04 06:19:07.816 | bc
+2026-12-04 06:19:07.816 | bsdmainutils
+2026-12-04 06:19:07.816 | curl
+2026-12-04 06:19:07.816 | g++
+2026-12-04 06:19:07.816 | gawk
+2026-12-04 06:19:07.816 | gcc
+2026-12-04 06:19:07.816 | gettext  
+2026-12-04 06:19:07.816 | git
+2026-12-04 06:19:07.816 | graphviz 
+2026-12-04 06:19:07.816 | iputils-ping
+2026-12-04 06:19:07.816 | libffi-dev 
+2026-12-04 06:19:07.816 | libjpeg-dev 
+2026-12-04 06:19:07.816 | libpq-dev  
+2026-12-04 06:19:07.816 | libssl-dev 
+2026-12-04 06:19:07.816 | libsystemd-dev 
+2026-12-04 06:19:07.816 | libxml2-dev  
+2026-12-04 06:19:07.816 | libxslt1-dev  
+2026-12-04 06:19:07.816 | libyaml-dev
+2026-12-04 06:19:07.816 | lsof 
+2026-12-04 06:19:07.816 | openssh-server
+2026-12-04 06:19:07.817 | openssl
+2026-12-04 06:19:07.817 | pkg-config
+2026-12-04 06:19:07.817 | psmisc
+2026-12-04 06:19:07.817 | python3-dev
+2026-12-04 06:19:07.817 | python3-pip
+2026-12-04 06:19:07.817 | python3-systemd
+2026-12-04 06:19:07.817 | python3-venv
+2026-12-04 06:19:07.817 | tar
+2026-12-04 06:19:07.817 | tcpdump
+2026-12-04 06:19:07.817 | unzip
+2026-12-04 06:19:07.817 | uuid-runtime
+2026-12-04 06:19:07.817 | wget
+2026-12-04 06:19:07.817 | zlib1g-dev
+2026-12-04 06:19:07.817 | libkrb5-dev
+2026-12-04 06:19:07.817 | libldap2-dev
+2026-12-04 06:19:07.817 | libsasl2-dev
+2026-12-04 06:19:07.817 | memcached
+2026-12-04 06:19:07.817 | python3-mysqldb
+2026-12-04 06:19:07.817 | sqlite3
+2026-12-04 06:19:07.817 | conntrack
+2026-12-04 06:19:07.817 | curl
+2026-12-04 06:19:07.817 | ebtables
+2026-12-04 06:19:07.817 | genisoimage 
+2026-12-04 06:19:07.817 | iptables
+2026-12-04 06:19:07.817 | iputils-arping
+2026-12-04 06:19:07.817 | kpartx
+2026-12-04 06:19:07.817 | libjs-jquery-tablesorter 
+2026-12-04 06:19:07.817 | parted
+2026-12-04 06:19:07.818 | pm-utils
+2026-12-04 06:19:07.818 | python3-mysqldb
+2026-12-04 06:19:07.818 | socat 
+2026-12-04 06:19:07.818 | sqlite3
+2026-12-04 06:19:07.818 | sudo
+2026-12-04 06:19:07.818 | vlan
+2026-12-04 06:19:07.818 | lsscsi
+2026-12-04 06:19:07.818 | open-iscsi
+2026-12-04 06:19:07.818 | cryptsetup
+2026-12-04 06:19:07.818 | dosfstools
+2026-12-04 06:19:07.818 | genisoimage
+2026-12-04 06:19:07.818 | gir1.2-libosinfo-1.0
+2026-12-04 06:19:07.818 | netcat-openbsd
+2026-12-04 06:19:07.818 | open-iscsi
+2026-12-04 06:19:07.818 | qemu-utils
+2026-12-04 06:19:07.818 | sg3-utils
+2026-12-04 06:19:07.818 | sysfsutils
+2026-12-04 06:19:07.818 | lvm2
+2026-12-04 06:19:07.818 | qemu-utils
+2026-12-04 06:19:07.818 | thin-provisioning-tools
+2026-12-04 06:19:07.818 | acl
+2026-12-04 06:19:07.818 | dnsmasq-base
+2026-12-04 06:19:07.818 | dnsmasq-utils 
+2026-12-04 06:19:07.818 | ebtables
+2026-12-04 06:19:07.818 | haproxy 
+2026-12-04 06:19:07.818 | iptables
+2026-12-04 06:19:07.818 | iputils-arping
+2026-12-04 06:19:07.818 | iputils-ping
+2026-12-04 06:19:07.819 | postgresql-server-dev-all
+2026-12-04 06:19:07.819 | python3-mysqldb
+2026-12-04 06:19:07.819 | sqlite3
+2026-12-04 06:19:07.819 | sudo
+2026-12-04 06:19:07.819 | vlan
+2026-12-04 06:19:07.819 | pcp
+2026-12-04 06:19:07.819 | lvm2
+2026-12-04 06:19:07.819 | qemu-utils
+2026-12-04 06:19:07.819 | thin-provisioning-tools '
+2026-12-04 06:19:07.849 | ++[38;5;242mtools/install_prereqs.sh:source:67       (B[m is_ubuntu
+2026-12-04 06:19:07.881 | ++[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-04 06:19:07.909 | ++[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-04 06:19:07.937 | ++[38;5;242mtools/install_prereqs.sh:source:67       (B[m echo apache2 apache2-dev bc bsdmainutils curl g++ gawk gcc gettext git graphviz iputils-ping libffi-dev libjpeg-dev libpq-dev libssl-dev libsystemd-dev libxml2-dev libxslt1-dev libyaml-dev lsof openssh-server openssl pkg-config psmisc python3-dev python3-pip python3-systemd python3-venv tar tcpdump unzip uuid-runtime wget zlib1g-dev libkrb5-dev libldap2-dev libsasl2-dev memcached python3-mysqldb sqlite3 conntrack curl ebtables genisoimage iptables iputils-arping kpartx libjs-jquery-tablesorter parted pm-utils python3-mysqldb socat sqlite3 sudo vlan lsscsi open-iscsi cryptsetup dosfstools genisoimage gir1.2-libosinfo-1.0 netcat-openbsd open-iscsi qemu-utils sg3-utils sysfsutils lvm2 qemu-utils thin-provisioning-tools acl dnsmasq-base dnsmasq-utils ebtables haproxy iptables iputils-arping iputils-ping postgresql-server-dev-all python3-mysqldb sqlite3 sudo vlan pcp lvm2 qemu-utils thin-provisioning-tools
+2026-12-04 06:19:07.937 | ++[38;5;242mtools/install_prereqs.sh:source:67       (B[m grep -q dkms
+2026-12-04 06:19:07.979 | ++[38;5;242mtools/install_prereqs.sh:source:72       (B[m install_package apache2 apache2-dev bc bsdmainutils curl g++ gawk gcc gettext git graphviz iputils-ping libffi-dev libjpeg-dev libpq-dev libssl-dev libsystemd-dev libxml2-dev libxslt1-dev libyaml-dev lsof openssh-server openssl pkg-config psmisc python3-dev python3-pip python3-systemd python3-venv tar tcpdump unzip uuid-runtime wget zlib1g-dev libkrb5-dev libldap2-dev libsasl2-dev memcached python3-mysqldb sqlite3 conntrack curl ebtables genisoimage iptables iputils-arping kpartx libjs-jquery-tablesorter parted pm-utils python3-mysqldb socat sqlite3 sudo vlan lsscsi open-iscsi cryptsetup dosfstools genisoimage gir1.2-libosinfo-1.0 netcat-openbsd open-iscsi qemu-utils sg3-utils sysfsutils lvm2 qemu-utils thin-provisioning-tools acl dnsmasq-base dnsmasq-utils ebtables haproxy iptables iputils-arping iputils-ping postgresql-server-dev-all python3-mysqldb sqlite3 sudo vlan pcp lvm2 qemu-utils thin-provisioning-tools
+2026-12-04 06:19:08.008 | ++[38;5;242mfunctions-common:install_package:1438    (B[m update_package_repo
+2026-12-04 06:19:08.037 | ++[38;5;242mfunctions-common:update_package_repo:1412 (B[m NO_UPDATE_REPOS=False
+2026-12-04 06:19:08.063 | ++[38;5;242mfunctions-common:update_package_repo:1413 (B[m REPOS_UPDATED=True
+2026-12-04 06:19:08.091 | ++[38;5;242mfunctions-common:update_package_repo:1414 (B[m RETRY_UPDATE=False
+2026-12-04 06:19:08.119 | ++[38;5;242mfunctions-common:update_package_repo:1416 (B[m [[ False = \T\r\u\e ]]
+2026-12-04 06:19:08.143 | ++[38;5;242mfunctions-common:update_package_repo:1420 (B[m is_ubuntu
+2026-12-04 06:19:08.167 | ++[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-04 06:19:08.194 | ++[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-04 06:19:08.220 | ++[38;5;242mfunctions-common:update_package_repo:1421 (B[m apt_get_update
+2026-12-04 06:19:08.247 | ++[38;5;242mfunctions-common:apt_get_update:1166     (B[m [[ True == \T\r\u\e ]]
+2026-12-04 06:19:08.274 | ++[38;5;242mfunctions-common:apt_get_update:1166     (B[m [[ False != \T\r\u\e ]]
+2026-12-04 06:19:08.304 | ++[38;5;242mfunctions-common:apt_get_update:1167     (B[m return
+2026-12-04 06:19:08.328 | ++[38;5;242mfunctions-common:install_package:1439    (B[m real_install_package apache2 apache2-dev bc bsdmainutils curl g++ gawk gcc gettext git graphviz iputils-ping libffi-dev libjpeg-dev libpq-dev libssl-dev libsystemd-dev libxml2-dev libxslt1-dev libyaml-dev lsof openssh-server openssl pkg-config psmisc python3-dev python3-pip python3-systemd python3-venv tar tcpdump unzip uuid-runtime wget zlib1g-dev libkrb5-dev libldap2-dev libsasl2-dev memcached python3-mysqldb sqlite3 conntrack curl ebtables genisoimage iptables iputils-arping kpartx libjs-jquery-tablesorter parted pm-utils python3-mysqldb socat sqlite3 sudo vlan lsscsi open-iscsi cryptsetup dosfstools genisoimage gir1.2-libosinfo-1.0 netcat-openbsd open-iscsi qemu-utils sg3-utils sysfsutils lvm2 qemu-utils thin-provisioning-tools acl dnsmasq-base dnsmasq-utils ebtables haproxy iptables iputils-arping iputils-ping postgresql-server-dev-all python3-mysqldb sqlite3 sudo vlan pcp lvm2 qemu-utils thin-provisioning-tools
+2026-12-04 06:19:08.357 | ++[38;5;242mfunctions-common:real_install_package:1426 (B[m is_ubuntu
+2026-12-04 06:19:08.385 | ++[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-04 06:19:08.412 | ++[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-04 06:19:08.441 | ++[38;5;242mfunctions-common:real_install_package:1427 (B[m apt_get install apache2 apache2-dev bc bsdmainutils curl g++ gawk gcc gettext git graphviz iputils-ping libffi-dev libjpeg-dev libpq-dev libssl-dev libsystemd-dev libxml2-dev libxslt1-dev libyaml-dev lsof openssh-server openssl pkg-config psmisc python3-dev python3-pip python3-systemd python3-venv tar tcpdump unzip uuid-runtime wget zlib1g-dev libkrb5-dev libldap2-dev libsasl2-dev memcached python3-mysqldb sqlite3 conntrack curl ebtables genisoimage iptables iputils-arping kpartx libjs-jquery-tablesorter parted pm-utils python3-mysqldb socat sqlite3 sudo vlan lsscsi open-iscsi cryptsetup dosfstools genisoimage gir1.2-libosinfo-1.0 netcat-openbsd open-iscsi qemu-utils sg3-utils sysfsutils lvm2 qemu-utils thin-provisioning-tools acl dnsmasq-base dnsmasq-utils ebtables haproxy iptables iputils-arping iputils-ping postgresql-server-dev-all python3-mysqldb sqlite3 sudo vlan pcp lvm2 qemu-utils thin-provisioning-tools
+2026-12-04 06:19:08.613 | ++[38;5;242mfunctions-common:apt_get:1207            (B[m sudo DEBIAN_FRONTEND=noninteractive http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 apt-get --option Dpkg::Options::=--force-confold --assume-yes install apache2 apache2-dev bc bsdmainutils curl g++ gawk gcc gettext git graphviz iputils-ping libffi-dev libjpeg-dev libpq-dev libssl-dev libsystemd-dev libxml2-dev libxslt1-dev libyaml-dev lsof openssh-server openssl pkg-config psmisc python3-dev python3-pip python3-systemd python3-venv tar tcpdump unzip uuid-runtime wget zlib1g-dev libkrb5-dev libldap2-dev libsasl2-dev memcached python3-mysqldb sqlite3 conntrack curl ebtables genisoimage iptables iputils-arping kpartx libjs-jquery-tablesorter parted pm-utils python3-mysqldb socat sqlite3 sudo vlan lsscsi open-iscsi cryptsetup dosfstools genisoimage gir1.2-libosinfo-1.0 netcat-openbsd open-iscsi qemu-utils sg3-utils sysfsutils lvm2 qemu-utils thin-provisioning-tools acl dnsmasq-base dnsmasq-utils ebtables haproxy iptables iputils-arping iputils-ping postgresql-server-dev-all python3-mysqldb sqlite3 sudo vlan pcp lvm2 qemu-utils thin-provisioning-tools
+2026-12-04 06:19:08.733 | Reading package lists...
+2026-12-04 06:19:09.239 | Building dependency tree...
+2026-12-04 06:19:09.241 | Reading state information...
+2026-12-04 06:19:09.283 | apache2 is already the newest version (2.4.58-1ubuntu8.20).
+2026-12-04 06:19:09.283 | apache2-dev is already the newest version (2.4.58-1ubuntu8.20).
+2026-12-04 06:19:09.283 | bc is already the newest version (1.07.1-3ubuntu4).
+2026-12-04 06:19:09.283 | bsdmainutils is already the newest version (12.1.8).
+2026-12-04 06:19:09.283 | curl is already the newest version (8.5.0-2ubuntu10.16).
+2026-12-04 06:19:09.283 | g++ is already the newest version (4:13.2.0-7ubuntu1).
+2026-12-04 06:19:09.283 | gawk is already the newest version (1:5.2.1-2ubuntu0.1).
+2026-12-04 06:19:09.283 | gcc is already the newest version (4:13.2.0-7ubuntu1).
+2026-12-04 06:19:09.283 | gettext is already the newest version (0.21-14ubuntu2).
+2026-12-04 06:19:09.283 | git is already the newest version (1:2.43.0-1ubuntu7.5).
+2026-12-04 06:19:09.283 | graphviz is already the newest version (2.42.2-9ubuntu0.1).
+2026-12-04 06:19:09.283 | iputils-ping is already the newest version (3:20240117-1ubuntu0.1).
+2026-12-04 06:19:09.283 | libffi-dev is already the newest version (3.4.6-1build1).
+2026-12-04 06:19:09.283 | libjpeg-dev is already the newest version (8c-2ubuntu11).
+2026-12-04 06:19:09.284 | libpq-dev is already the newest version (16.15-0ubuntu0.24.04.1).
+2026-12-04 06:19:09.284 | libssl-dev is already the newest version (3.0.13-0ubuntu3.18).
+2026-12-04 06:19:09.284 | libsystemd-dev is already the newest version (255.4-1ubuntu8.19).
+2026-12-04 06:19:09.284 | libxml2-dev is already the newest version (2.9.14+dfsg-1.3ubuntu3.10).
+2026-12-04 06:19:09.284 | libxslt1-dev is already the newest version (1.1.39-0exp1ubuntu0.24.04.3).
+2026-12-04 06:19:09.284 | libyaml-dev is already the newest version (0.2.5-1build1).
+2026-12-04 06:19:09.284 | lsof is already the newest version (4.95.0-1build3).
+2026-12-04 06:19:09.284 | openssh-server is already the newest version (1:9.6p1-3ubuntu13.20).
+2026-12-04 06:19:09.284 | openssl is already the newest version (3.0.13-0ubuntu3.18).
+2026-12-04 06:19:09.284 | pkg-config is already the newest version (1.8.1-2build1).
+2026-12-04 06:19:09.284 | psmisc is already the newest version (23.7-1build1).
+2026-12-04 06:19:09.284 | python3-dev is already the newest version (3.12.3-0ubuntu2.1).
+2026-12-04 06:19:09.284 | python3-pip is already the newest version (24.0+dfsg-1ubuntu1.3).
+2026-12-04 06:19:09.284 | python3-systemd is already the newest version (235-1build4).
+2026-12-04 06:19:09.284 | python3-venv is already the newest version (3.12.3-0ubuntu2.1).
+2026-12-04 06:19:09.284 | tar is already the newest version (1.35+dfsg-3ubuntu0.4).
+2026-12-04 06:19:09.284 | tcpdump is already the newest version (4.99.4-3ubuntu4.24.04.1).
+2026-12-04 06:19:09.284 | unzip is already the newest version (6.0-28ubuntu4.1).
+2026-12-04 06:19:09.284 | uuid-runtime is already the newest version (2.39.3-9ubuntu6.7).
+2026-12-04 06:19:09.284 | wget is already the newest version (1.21.4-1ubuntu4.5).
+2026-12-04 06:19:09.284 | zlib1g-dev is already the newest version (1:1.3.dfsg-3.1ubuntu2.3).
+2026-12-04 06:19:09.284 | libkrb5-dev is already the newest version (1.20.1-6ubuntu2.12).
+2026-12-04 06:19:09.284 | libldap2-dev is already the newest version (2.6.10+dfsg-0ubuntu0.24.04.1).
+2026-12-04 06:19:09.284 | libsasl2-dev is already the newest version (2.1.28+dfsg1-5ubuntu3.2).
+2026-12-04 06:19:09.285 | memcached is already the newest version (1.6.24-1ubuntu0.3).
+2026-12-04 06:19:09.285 | sqlite3 is already the newest version (3.45.1-1ubuntu2.12).
+2026-12-04 06:19:09.285 | conntrack is already the newest version (1:1.4.8-1ubuntu1).
+2026-12-04 06:19:09.285 | ebtables is already the newest version (2.0.11-6build1).
+2026-12-04 06:19:09.285 | genisoimage is already the newest version (9:1.1.11-3.5).
+2026-12-04 06:19:09.285 | iptables is already the newest version (1.8.10-3ubuntu2).
+2026-12-04 06:19:09.285 | iputils-arping is already the newest version (3:20240117-1ubuntu0.1).
+2026-12-04 06:19:09.285 | kpartx is already the newest version (0.9.4-5ubuntu8.2).
+2026-12-04 06:19:09.285 | libjs-jquery-tablesorter is already the newest version (1:2.31.3+dfsg1-3).
+2026-12-04 06:19:09.285 | parted is already the newest version (3.6-4build1).
+2026-12-04 06:19:09.285 | pm-utils is already the newest version (1.4.1-21).
+2026-12-04 06:19:09.285 | socat is already the newest version (1.8.0.0-4ubuntu0.1).
+2026-12-04 06:19:09.285 | sudo is already the newest version (1.9.15p5-3ubuntu5.24.04.4).
+2026-12-04 06:19:09.285 | vlan is already the newest version (2.0.5ubuntu5).
+2026-12-04 06:19:09.285 | lsscsi is already the newest version (0.32-1build1).
+2026-12-04 06:19:09.285 | open-iscsi is already the newest version (2.1.9-3ubuntu5.5).
+2026-12-04 06:19:09.285 | cryptsetup is already the newest version (2:2.7.0-1ubuntu4.2).
+2026-12-04 06:19:09.285 | dosfstools is already the newest version (4.2-1.1build1).
+2026-12-04 06:19:09.285 | gir1.2-libosinfo-1.0 is already the newest version (1.11.0-2build3).
+2026-12-04 06:19:09.285 | netcat-openbsd is already the newest version (1.226-1ubuntu2).
+2026-12-04 06:19:09.285 | qemu-utils is already the newest version (1:8.2.2+ds-0ubuntu1.20).
+2026-12-04 06:19:09.285 | sg3-utils is already the newest version (1.46-3ubuntu4.1).
+2026-12-04 06:19:09.285 | sysfsutils is already the newest version (2.1.1-6build1).
+2026-12-04 06:19:09.285 | lvm2 is already the newest version (2.03.16-3ubuntu3.2).
+2026-12-04 06:19:09.286 | thin-provisioning-tools is already the newest version (0.9.0-2ubuntu5.1).
+2026-12-04 06:19:09.286 | acl is already the newest version (2.3.2-1build1.1).
+2026-12-04 06:19:09.286 | dnsmasq-base is already the newest version (2.91-0ubuntu0.24.04.2).
+2026-12-04 06:19:09.286 | dnsmasq-utils is already the newest version (2.91-0ubuntu0.24.04.2).
+2026-12-04 06:19:09.787 | haproxy is already the newest version (2.8.30-0ubuntu0.24.04.2).
+2026-12-04 06:19:09.787 | postgresql-server-dev-all is already the newest version (257build1.1).
+2026-12-04 06:19:09.787 | pcp is already the newest version (6.2.0-1.1build4).
+2026-12-04 06:19:09.787 | The following packages were automatically installed and are no longer required:
+2026-12-04 06:19:09.787 |   libcgi-fast-perl libcgi-pm-perl libclone-perl libencode-locale-perl
+2026-12-04 06:19:09.787 |   libevent-pthreads-2.1-7t64 libfcgi-bin libfcgi-perl libfcgi0t64
+2026-12-04 06:19:09.787 |   libhtml-parser-perl libhtml-tagset-perl libhtml-template-perl
+2026-12-04 06:19:09.787 |   libhttp-date-perl libhttp-message-perl libio-html-perl
+2026-12-04 06:19:09.788 |   liblwp-mediatypes-perl libmecab2 libprotobuf-lite32t64 libtimedate-perl
+2026-12-04 06:19:09.789 |   liburi-perl mecab-ipadic mecab-ipadic-utf8 mecab-utils
+2026-12-04 06:19:09.789 | Use 'sudo apt autoremove' to remove them.
+2026-12-04 06:19:09.791 | The following additional packages will be installed:
+2026-12-04 06:19:09.793 |   libmysqlclient21 mysql-common
+2026-12-04 06:19:09.795 | Suggested packages:
+2026-12-04 06:19:09.795 |   default-mysql-server | virtual-mysql-server
+2026-12-04 06:19:09.863 | The following NEW packages will be installed:
+2026-12-04 06:19:09.865 |   libmysqlclient21 mysql-common python3-mysqldb
+2026-12-04 06:19:11.628 | 0 upgraded, 3 newly installed, 0 to remove and 87 not upgraded.
+2026-12-04 06:19:11.628 | Need to get 0 B/1,309 kB of archives.
+2026-12-04 06:19:11.628 | After this operation, 7,056 kB of additional disk space will be used.
+2026-12-04 06:19:11.981 | Selecting previously unselected package mysql-common.
+2026-12-04 06:19:15.936 | (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 165030 files and directories currently installed.)
+2026-12-04 06:19:15.951 | Preparing to unpack .../mysql-common_5.8+1.1.0build1_all.deb ...
+2026-12-04 06:19:16.029 | Unpacking mysql-common (5.8+1.1.0build1) ...
+2026-12-04 06:19:16.166 | Selecting previously unselected package libmysqlclient21:amd64.
+2026-12-04 06:19:16.226 | Preparing to unpack .../libmysqlclient21_8.0.46-0ubuntu0.24.04.5_amd64.deb ...
+2026-12-04 06:19:16.240 | Unpacking libmysqlclient21:amd64 (8.0.46-0ubuntu0.24.04.5) ...
+2026-12-04 06:19:16.459 | Selecting previously unselected package python3-mysqldb.
+2026-12-04 06:19:16.520 | Preparing to unpack .../python3-mysqldb_1.4.6-2build3_amd64.deb ...
+2026-12-04 06:19:16.522 | Unpacking python3-mysqldb (1.4.6-2build3) ...
+2026-12-04 06:19:16.724 | Setting up mysql-common (5.8+1.1.0build1) ...
+2026-12-04 06:19:17.055 | update-alternatives: using /etc/mysql/my.cnf.fallback to provide /etc/mysql/my.cnf (my.cnf) in auto mode
+2026-12-04 06:19:17.070 | Setting up libmysqlclient21:amd64 (8.0.46-0ubuntu0.24.04.5) ...
+2026-12-04 06:19:17.076 | Setting up python3-mysqldb (1.4.6-2build3) ...
+2026-12-04 06:19:17.594 | Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+2026-12-04 06:19:21.007 | Disabling Ubuntu mode, explicit restart mode configured
+2026-12-04 06:19:21.007 | Running kernel seems to be up-to-date.
+2026-12-04 06:19:21.007 | 
+2026-12-04 06:19:21.008 | Restarting services...
+2026-12-04 06:19:21.290 | 
+2026-12-04 06:19:21.290 | Service restarts being deferred:
+2026-12-04 06:19:21.298 |  /etc/needrestart/restart.d/dbus.service
+2026-12-04 06:19:21.298 |  systemctl restart getty@tty1.service
+2026-12-04 06:19:21.298 |  systemctl restart systemd-logind.service
+2026-12-04 06:19:21.298 |  systemctl restart unattended-upgrades.service
+2026-12-04 06:19:21.298 |  systemctl restart virtlockd.service
+2026-12-04 06:19:21.298 | 
+2026-12-04 06:19:21.298 | No containers need to be restarted.
+2026-12-04 06:19:21.298 | 
+2026-12-04 06:19:21.298 | User sessions running outdated binaries:
+2026-12-04 06:19:21.299 |  root @ session #1: sshd[3207]
+2026-12-04 06:19:21.373 |  root @ user manager service: systemd[3226]
+2026-12-04 06:19:21.410 | 
+2026-12-04 06:19:21.410 | No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-04 06:19:24.050 | ++[38;5;242mfunctions-common:apt_get:1211            (B[m result=0
+2026-12-04 06:19:24.067 | ++[38;5;242mfunctions-common:apt_get:1214            (B[m time_stop apt-get
+2026-12-04 06:19:24.089 | ++[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:19:24.113 | ++[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:19:24.135 | ++[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:19:24.163 | ++[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:19:24.190 | ++[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:19:24.215 | ++[38;5;242mfunctions-common:time_stop:2426          (B[m name=apt-get
+2026-12-04 06:19:24.243 | ++[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365148583
+2026-12-04 06:19:24.270 | ++[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365148583 ]]
+2026-12-04 06:19:24.300 | +++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:19:24.331 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365164304
+2026-12-04 06:19:24.358 | ++[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=15721
+2026-12-04 06:19:24.384 | ++[38;5;242mfunctions-common:time_stop:2434          (B[m total=4134
+2026-12-04 06:19:24.412 | ++[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:19:24.438 | ++[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=19855
+2026-12-04 06:19:24.465 | ++[38;5;242mfunctions-common:apt_get:1215            (B[m return 0
+2026-12-04 06:19:24.497 | ++[38;5;242mtools/install_prereqs.sh:source:74       (B[m [[ -n False ]]
+2026-12-04 06:19:24.528 | ++[38;5;242mtools/install_prereqs.sh:source:74       (B[m [[ False != \F\a\l\s\e ]]
+2026-12-04 06:19:24.560 | +++[38;5;242mtools/install_prereqs.sh:source:83       (B[m which python3.12
+2026-12-04 06:19:24.599 | ++[38;5;242mtools/install_prereqs.sh:source:83       (B[m export PYTHON=/usr/bin/python3.12
+2026-12-04 06:19:24.629 | ++[38;5;242mtools/install_prereqs.sh:source:83       (B[m PYTHON=/usr/bin/python3.12
+2026-12-04 06:19:24.658 | ++[38;5;242mtools/install_prereqs.sh:source:88       (B[m date +%s
+2026-12-04 06:19:24.692 | ++[38;5;242mtools/install_prereqs.sh:source:89       (B[m date
+2026-12-04 06:19:24.727 | +[38;5;242m./stack.sh:main:801                      (B[m [[ False != \T\r\u\e ]]
+2026-12-04 06:19:24.755 | +[38;5;242m./stack.sh:main:802                      (B[m PYPI_ALTERNATIVE_URL=
+2026-12-04 06:19:24.784 | +[38;5;242m./stack.sh:main:802                      (B[m /opt/stack/devstack/tools/install_pip.sh
+2026-12-04 06:19:25.874 | +[38;5;242mtools/install_pip.sh:main:25             (B[m FILES=/opt/stack/devstack/files
+2026-12-04 06:19:25.898 | +[38;5;242mtools/install_pip.sh:main:40             (B[m PIP_GET_PIP_URL=https://bootstrap.pypa.io/get-pip.py
+2026-12-04 06:19:25.920 | +[38;5;242mtools/install_pip.sh:main:42             (B[m GetDistro
+2026-12-04 06:19:25.941 | +[38;5;242mfunctions-common:GetDistro:472           (B[m GetOSVersion
+2026-12-04 06:19:25.962 | +[38;5;242mfunctions-common:GetOSVersion:442        (B[m source /etc/os-release
+2026-12-04 06:19:25.982 | ++[38;5;242m/etc/os-release:source:1                 (B[m PRETTY_NAME='Ubuntu 24.04.2 LTS'
+2026-12-04 06:19:26.003 | ++[38;5;242m/etc/os-release:source:2                 (B[m NAME=Ubuntu
+2026-12-04 06:19:26.023 | ++[38;5;242m/etc/os-release:source:3                 (B[m VERSION_ID=24.04
+2026-12-04 06:19:26.044 | ++[38;5;242m/etc/os-release:source:4                 (B[m VERSION='24.04.2 LTS (Noble Numbat)'
+2026-12-04 06:19:26.064 | ++[38;5;242m/etc/os-release:source:5                 (B[m VERSION_CODENAME=noble
+2026-12-04 06:19:26.085 | ++[38;5;242m/etc/os-release:source:6                 (B[m ID=ubuntu
+2026-12-04 06:19:26.107 | ++[38;5;242m/etc/os-release:source:7                 (B[m ID_LIKE=debian
+2026-12-04 06:19:26.127 | ++[38;5;242m/etc/os-release:source:8                 (B[m HOME_URL=https://www.ubuntu.com/
+2026-12-04 06:19:26.148 | ++[38;5;242m/etc/os-release:source:9                 (B[m SUPPORT_URL=https://help.ubuntu.com/
+2026-12-04 06:19:26.170 | ++[38;5;242m/etc/os-release:source:10                (B[m BUG_REPORT_URL=https://bugs.launchpad.net/ubuntu/
+2026-12-04 06:19:26.191 | ++[38;5;242m/etc/os-release:source:11                (B[m PRIVACY_POLICY_URL=https://www.ubuntu.com/legal/terms-and-policies/privacy-policy
+2026-12-04 06:19:26.211 | ++[38;5;242m/etc/os-release:source:12                (B[m UBUNTU_CODENAME=noble
+2026-12-04 06:19:26.232 | ++[38;5;242m/etc/os-release:source:13                (B[m LOGO=ubuntu-logo
+2026-12-04 06:19:26.253 | +[38;5;242mfunctions-common:GetOSVersion:443        (B[m [[ ubuntu =~ (almalinux|centos|rocky|rhel) ]]
+2026-12-04 06:19:26.277 | +[38;5;242mfunctions-common:GetOSVersion:448        (B[m _ensure_lsb_release
+2026-12-04 06:19:26.300 | ++[38;5;242mfunctions-common:_ensure_lsb_release:419 (B[m command -v lsb_release
+2026-12-04 06:19:26.323 | +[38;5;242mfunctions-common:_ensure_lsb_release:419 (B[m [[ -x /usr/bin/lsb_release ]]
+2026-12-04 06:19:26.343 | +[38;5;242mfunctions-common:_ensure_lsb_release:420 (B[m return
+2026-12-04 06:19:26.365 | ++[38;5;242mfunctions-common:GetOSVersion:450        (B[m lsb_release -r -s
+2026-12-04 06:19:26.426 | +[38;5;242mfunctions-common:GetOSVersion:450        (B[m os_RELEASE=24.04
+2026-12-04 06:19:26.449 | ++[38;5;242mfunctions-common:GetOSVersion:451        (B[m lsb_release -c -s
+2026-12-04 06:19:26.503 | +[38;5;242mfunctions-common:GetOSVersion:451        (B[m os_CODENAME=noble
+2026-12-04 06:19:26.523 | ++[38;5;242mfunctions-common:GetOSVersion:452        (B[m lsb_release -i -s
+2026-12-04 06:19:26.584 | +[38;5;242mfunctions-common:GetOSVersion:452        (B[m os_VENDOR=Ubuntu
+2026-12-04 06:19:26.605 | +[38;5;242mfunctions-common:GetOSVersion:455        (B[m [[ Ubuntu =~ (Debian|Ubuntu) ]]
+2026-12-04 06:19:26.626 | +[38;5;242mfunctions-common:GetOSVersion:456        (B[m os_PACKAGE=deb
+2026-12-04 06:19:26.648 | +[38;5;242mfunctions-common:GetOSVersion:461        (B[m typeset -xr os_VENDOR
+2026-12-04 06:19:26.669 | +[38;5;242mfunctions-common:GetOSVersion:462        (B[m typeset -xr os_RELEASE
+2026-12-04 06:19:26.691 | +[38;5;242mfunctions-common:GetOSVersion:463        (B[m typeset -xr os_PACKAGE
+2026-12-04 06:19:26.712 | +[38;5;242mfunctions-common:GetOSVersion:464        (B[m typeset -xr os_CODENAME
+2026-12-04 06:19:26.734 | +[38;5;242mfunctions-common:GetDistro:473           (B[m [[ Ubuntu =~ (Ubuntu) ]]
+2026-12-04 06:19:26.756 | +[38;5;242mfunctions-common:GetDistro:476           (B[m DISTRO=noble
+2026-12-04 06:19:26.778 | +[38;5;242mfunctions-common:GetDistro:513           (B[m typeset -xr DISTRO
+2026-12-04 06:19:26.801 | +[38;5;242mtools/install_pip.sh:main:43             (B[m echo 'Distro: noble'
+2026-12-04 06:19:26.801 | Distro: noble
+2026-12-04 06:19:26.822 | +[38;5;242mtools/install_pip.sh:main:117            (B[m get_versions
+2026-12-04 06:19:26.845 | ++[38;5;242mtools/install_pip.sh:get_versions:48     (B[m which pip
+2026-12-04 06:19:26.873 | +[38;5;242mtools/install_pip.sh:get_versions:48     (B[m PIP=/usr/bin/pip
+2026-12-04 06:19:26.897 | +[38;5;242mtools/install_pip.sh:get_versions:49     (B[m [[ -n /usr/bin/pip ]]
+2026-12-04 06:19:26.920 | ++[38;5;242mtools/install_pip.sh:get_versions:50     (B[m /usr/bin/pip --version
+2026-12-04 06:19:26.921 | ++[38;5;242mtools/install_pip.sh:get_versions:50     (B[m awk '{ print $2}'
+2026-12-04 06:19:27.661 | +[38;5;242mtools/install_pip.sh:get_versions:50     (B[m PIP_VERSION=24.0
+2026-12-04 06:19:27.680 | +[38;5;242mtools/install_pip.sh:get_versions:51     (B[m echo 'pip: 24.0'
+2026-12-04 06:19:27.680 | pip: 24.0
+2026-12-04 06:19:27.702 | +[38;5;242mtools/install_pip.sh:main:119            (B[m [[ -n '' ]]
+2026-12-04 06:19:27.719 | +[38;5;242mtools/install_pip.sh:main:123            (B[m is_fedora
+2026-12-04 06:19:27.738 | +[38;5;242mfunctions-common:is_fedora:526           (B[m [[ -z Ubuntu ]]
+2026-12-04 06:19:27.753 | +[38;5;242mfunctions-common:is_fedora:530           (B[m '[' Ubuntu = Fedora ']'
+2026-12-04 06:19:27.773 | +[38;5;242mfunctions-common:is_fedora:530           (B[m '[' Ubuntu = 'Red Hat' ']'
+2026-12-04 06:19:27.793 | +[38;5;242mfunctions-common:is_fedora:531           (B[m '[' Ubuntu = openEuler ']'
+2026-12-04 06:19:27.813 | +[38;5;242mfunctions-common:is_fedora:532           (B[m '[' Ubuntu = RedHatEnterpriseServer ']'
+2026-12-04 06:19:27.833 | +[38;5;242mfunctions-common:is_fedora:533           (B[m '[' Ubuntu = RedHatEnterprise ']'
+2026-12-04 06:19:27.853 | +[38;5;242mfunctions-common:is_fedora:534           (B[m '[' Ubuntu = RedHatEnterpriseLinux ']'
+2026-12-04 06:19:27.873 | +[38;5;242mfunctions-common:is_fedora:535           (B[m '[' Ubuntu = RockyLinux ']'
+2026-12-04 06:19:27.894 | +[38;5;242mfunctions-common:is_fedora:536           (B[m '[' Ubuntu = CentOS ']'
+2026-12-04 06:19:27.915 | +[38;5;242mfunctions-common:is_fedora:536           (B[m '[' Ubuntu = CentOSStream ']'
+2026-12-04 06:19:27.932 | +[38;5;242mfunctions-common:is_fedora:537           (B[m '[' Ubuntu = AlmaLinux ']'
+2026-12-04 06:19:27.953 | +[38;5;242mfunctions-common:is_fedora:538           (B[m '[' Ubuntu = OracleServer ']'
+2026-12-04 06:19:27.974 | +[38;5;242mfunctions-common:is_fedora:538           (B[m '[' Ubuntu = Virtuozzo ']'
+2026-12-04 06:19:27.998 | +[38;5;242mtools/install_pip.sh:main:134            (B[m is_ubuntu
+2026-12-04 06:19:28.019 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-04 06:19:28.040 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-04 06:19:28.061 | +[38;5;242mtools/install_pip.sh:main:137            (B[m sed -i -e /setuptools/d /opt/stack/requirements/upper-constraints.txt
+2026-12-04 06:19:28.085 | +[38;5;242mtools/install_pip.sh:main:146            (B[m set -x
+2026-12-04 06:19:28.106 | +[38;5;242mtools/install_pip.sh:main:149            (B[m get_versions
+2026-12-04 06:19:28.127 | ++[38;5;242mtools/install_pip.sh:get_versions:48     (B[m which pip
+2026-12-04 06:19:28.155 | +[38;5;242mtools/install_pip.sh:get_versions:48     (B[m PIP=/usr/bin/pip
+2026-12-04 06:19:28.177 | +[38;5;242mtools/install_pip.sh:get_versions:49     (B[m [[ -n /usr/bin/pip ]]
+2026-12-04 06:19:28.199 | ++[38;5;242mtools/install_pip.sh:get_versions:50     (B[m /usr/bin/pip --version
+2026-12-04 06:19:28.200 | ++[38;5;242mtools/install_pip.sh:get_versions:50     (B[m awk '{ print $2}'
+2026-12-04 06:19:28.827 | +[38;5;242mtools/install_pip.sh:get_versions:50     (B[m PIP_VERSION=24.0
+2026-12-04 06:19:28.843 | +[38;5;242mtools/install_pip.sh:get_versions:51     (B[m echo 'pip: 24.0'
+2026-12-04 06:19:28.843 | pip: 24.0
+2026-12-04 06:19:28.872 | +[38;5;242m./stack.sh:main:806                      (B[m source /opt/stack/devstack/tools/fixup_stuff.sh
+2026-12-04 06:19:28.898 | ++[38;5;242mtools/fixup_stuff.sh:source:12           (B[m [[ -z /opt/stack/devstack ]]
+2026-12-04 06:19:28.927 | +[38;5;242m./stack.sh:main:807                      (B[m fixup_all
+2026-12-04 06:19:28.954 | +[38;5;242mtools/fixup_stuff.sh:fixup_all:111       (B[m fixup_ubuntu
+2026-12-04 06:19:28.981 | +[38;5;242mtools/fixup_stuff.sh:fixup_ubuntu:95     (B[m is_ubuntu
+2026-12-04 06:19:29.006 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-04 06:19:29.032 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-04 06:19:29.059 | +[38;5;242mtools/fixup_stuff.sh:fixup_ubuntu:105    (B[m sudo rm -rf '/usr/lib/python3/dist-packages/PyYAML-*.egg-info'
+2026-12-04 06:19:29.127 | +[38;5;242mtools/fixup_stuff.sh:fixup_ubuntu:106    (B[m sudo rm -rf '/usr/lib/python3/dist-packages/pyasn1_modules-*.egg-info'
+2026-12-04 06:19:29.200 | +[38;5;242mtools/fixup_stuff.sh:fixup_ubuntu:107    (B[m sudo rm -rf '/usr/lib/python3/dist-packages/simplejson-*.egg-info'
+2026-12-04 06:19:29.268 | +[38;5;242mtools/fixup_stuff.sh:fixup_all:112       (B[m fixup_fedora
+2026-12-04 06:19:29.296 | +[38;5;242mtools/fixup_stuff.sh:fixup_fedora:33     (B[m is_fedora
+2026-12-04 06:19:29.322 | +[38;5;242mfunctions-common:is_fedora:526           (B[m [[ -z Ubuntu ]]
+2026-12-04 06:19:29.347 | +[38;5;242mfunctions-common:is_fedora:530           (B[m '[' Ubuntu = Fedora ']'
+2026-12-04 06:19:29.374 | +[38;5;242mfunctions-common:is_fedora:530           (B[m '[' Ubuntu = 'Red Hat' ']'
+2026-12-04 06:19:29.403 | +[38;5;242mfunctions-common:is_fedora:531           (B[m '[' Ubuntu = openEuler ']'
+2026-12-04 06:19:29.428 | +[38;5;242mfunctions-common:is_fedora:532           (B[m '[' Ubuntu = RedHatEnterpriseServer ']'
+2026-12-04 06:19:29.454 | +[38;5;242mfunctions-common:is_fedora:533           (B[m '[' Ubuntu = RedHatEnterprise ']'
+2026-12-04 06:19:29.482 | +[38;5;242mfunctions-common:is_fedora:534           (B[m '[' Ubuntu = RedHatEnterpriseLinux ']'
+2026-12-04 06:19:29.508 | +[38;5;242mfunctions-common:is_fedora:535           (B[m '[' Ubuntu = RockyLinux ']'
+2026-12-04 06:19:29.535 | +[38;5;242mfunctions-common:is_fedora:536           (B[m '[' Ubuntu = CentOS ']'
+2026-12-04 06:19:29.560 | +[38;5;242mfunctions-common:is_fedora:536           (B[m '[' Ubuntu = CentOSStream ']'
+2026-12-04 06:19:29.587 | +[38;5;242mfunctions-common:is_fedora:537           (B[m '[' Ubuntu = AlmaLinux ']'
+2026-12-04 06:19:29.613 | +[38;5;242mfunctions-common:is_fedora:538           (B[m '[' Ubuntu = OracleServer ']'
+2026-12-04 06:19:29.639 | +[38;5;242mfunctions-common:is_fedora:538           (B[m '[' Ubuntu = Virtuozzo ']'
+2026-12-04 06:19:29.669 | +[38;5;242mtools/fixup_stuff.sh:fixup_fedora:34     (B[m return
+2026-12-04 06:19:29.699 | +[38;5;242m./stack.sh:main:809                      (B[m [[ True == \T\r\u\e ]]
+2026-12-04 06:19:29.731 | +[38;5;242m./stack.sh:main:811                      (B[m for _script in cinder-manage cinder-rtstool glance nova-manage openstack privsep-helper rally tox
+2026-12-04 06:19:29.761 | +[38;5;242m./stack.sh:main:813                      (B[m sudo ln -sf /opt/stack/data/venv/bin/cinder-manage /usr/local/bin
+2026-12-04 06:19:29.833 | +[38;5;242m./stack.sh:main:811                      (B[m for _script in cinder-manage cinder-rtstool glance nova-manage openstack privsep-helper rally tox
+2026-12-04 06:19:29.865 | +[38;5;242m./stack.sh:main:813                      (B[m sudo ln -sf /opt/stack/data/venv/bin/cinder-rtstool /usr/local/bin
+2026-12-04 06:19:29.942 | +[38;5;242m./stack.sh:main:811                      (B[m for _script in cinder-manage cinder-rtstool glance nova-manage openstack privsep-helper rally tox
+2026-12-04 06:19:29.979 | +[38;5;242m./stack.sh:main:813                      (B[m sudo ln -sf /opt/stack/data/venv/bin/glance /usr/local/bin
+2026-12-04 06:19:30.052 | +[38;5;242m./stack.sh:main:811                      (B[m for _script in cinder-manage cinder-rtstool glance nova-manage openstack privsep-helper rally tox
+2026-12-04 06:19:30.082 | +[38;5;242m./stack.sh:main:813                      (B[m sudo ln -sf /opt/stack/data/venv/bin/nova-manage /usr/local/bin
+2026-12-04 06:19:30.150 | +[38;5;242m./stack.sh:main:811                      (B[m for _script in cinder-manage cinder-rtstool glance nova-manage openstack privsep-helper rally tox
+2026-12-04 06:19:30.179 | +[38;5;242m./stack.sh:main:813                      (B[m sudo ln -sf /opt/stack/data/venv/bin/openstack /usr/local/bin
+2026-12-04 06:19:30.246 | +[38;5;242m./stack.sh:main:811                      (B[m for _script in cinder-manage cinder-rtstool glance nova-manage openstack privsep-helper rally tox
+2026-12-04 06:19:30.273 | +[38;5;242m./stack.sh:main:813                      (B[m sudo ln -sf /opt/stack/data/venv/bin/privsep-helper /usr/local/bin
+2026-12-04 06:19:30.340 | +[38;5;242m./stack.sh:main:811                      (B[m for _script in cinder-manage cinder-rtstool glance nova-manage openstack privsep-helper rally tox
+2026-12-04 06:19:30.370 | +[38;5;242m./stack.sh:main:813                      (B[m sudo ln -sf /opt/stack/data/venv/bin/rally /usr/local/bin
+2026-12-04 06:19:30.440 | +[38;5;242m./stack.sh:main:811                      (B[m for _script in cinder-manage cinder-rtstool glance nova-manage openstack privsep-helper rally tox
+2026-12-04 06:19:30.473 | +[38;5;242m./stack.sh:main:813                      (B[m sudo ln -sf /opt/stack/data/venv/bin/tox /usr/local/bin
+2026-12-04 06:19:30.546 | +[38;5;242m./stack.sh:main:815                      (B[m unset _script
+2026-12-04 06:19:30.578 | +[38;5;242m./stack.sh:main:817                      (B[m setup_devstack_virtualenv
+2026-12-04 06:19:30.607 | +[38;5;242minc/python:setup_devstack_virtualenv:39  (B[m [[ ! -d /opt/stack/data/venv ]]
+2026-12-04 06:19:30.638 | +[38;5;242minc/python:setup_devstack_virtualenv:43  (B[m /usr/bin/python3.12 -m venv --system-site-packages /opt/stack/data/venv
+2026-12-04 06:19:36.767 | +[38;5;242minc/python:setup_devstack_virtualenv:44  (B[m pip_install -U pip 'setuptools[core]'
+2026-12-04 06:19:36.913 | Using python 3.12 to install setuptools
+2026-12-04 06:19:36.939 | +[38;5;242minc/python:pip_install:210               (B[m env http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 PIP_FIND_LINKS= /opt/stack/data/venv/bin/pip install -c /opt/stack/requirements/upper-constraints.txt -U pip 'setuptools[core]'
+2026-12-04 06:19:38.525 | Requirement already satisfied: pip in /opt/stack/data/venv/lib/python3.12/site-packages (24.0)
+2026-12-04 06:19:39.168 | Collecting pip
+2026-12-04 06:19:39.792 |   Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+2026-12-04 06:19:39.806 | Requirement already satisfied: setuptools[core] in /usr/lib/python3/dist-packages (68.1.2)
+2026-12-04 06:19:40.357 | Collecting setuptools[core]
+2026-12-04 06:19:40.465 |   Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+2026-12-04 06:19:40.706 | Collecting packaging>=26.3 (from setuptools[core])
+2026-12-04 06:19:40.823 |   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-04 06:19:40.960 | Collecting more_itertools>=8.8 (from setuptools[core])
+2026-12-04 06:19:41.070 |   Downloading more_itertools-11.2.1-py3-none-any.whl.metadata (42 kB)
+2026-12-04 06:19:41.145 |      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.7/42.7 kB 509.0 kB/s eta 0:00:00
+2026-12-04 06:19:41.275 | Collecting jaraco.text>=3.7 (from setuptools[core])
+2026-12-04 06:19:41.396 |   Downloading jaraco_text-4.3.0-py3-none-any.whl.metadata (3.8 kB)
+2026-12-04 06:19:41.595 | Collecting wheel>=0.43.0 (from setuptools[core])
+2026-12-04 06:19:41.711 |   Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+2026-12-04 06:19:41.854 | Collecting jaraco.functools>=4 (from setuptools[core])
+2026-12-04 06:19:41.963 |   Downloading jaraco_functools-4.6.0-py3-none-any.whl.metadata (2.9 kB)
+2026-12-04 06:19:42.153 | Collecting jaraco.context>=4.1 (from jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:42.261 |   Downloading jaraco_context-6.1.2-py3-none-any.whl.metadata (4.2 kB)
+2026-12-04 06:19:42.393 | Collecting typer-slim (from jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:42.508 |   Downloading typer_slim-0.24.0-py3-none-any.whl.metadata (4.2 kB)
+2026-12-04 06:19:42.848 | Collecting typer>=0.24.0 (from typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:42.957 |   Downloading typer-0.29.3-py3-none-any.whl.metadata (16 kB)
+2026-12-04 06:19:44.173 | Collecting pydantic>=2.5.3 (from typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:44.285 |   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+2026-12-04 06:19:44.434 |      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 144.0/144.0 kB 960.1 kB/s eta 0:00:00
+2026-12-04 06:19:44.628 | Collecting shellingham>=1.3.0 (from typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:44.737 |   Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+2026-12-04 06:19:45.047 | Collecting rich>=13.8.0 (from typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:45.154 |   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+2026-12-04 06:19:45.264 | Collecting annotated-doc>=0.0.2 (from typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:45.375 |   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+2026-12-04 06:19:45.525 | Collecting annotated-types>=0.6.0 (from pydantic>=2.5.3->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:45.633 |   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+2026-12-04 06:19:49.831 | Collecting pydantic-core==2.50.5 (from pydantic>=2.5.3->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:49.938 |   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+2026-12-04 06:19:50.082 | Collecting typing-extensions>=4.16.0 (from pydantic>=2.5.3->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:50.200 |   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-04 06:19:50.322 | Collecting typing-inspection>=0.4.4 (from pydantic>=2.5.3->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:50.432 |   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+2026-12-04 06:19:50.597 | Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:50.705 |   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-04 06:19:50.820 | Collecting pygments<3.0.0,>=2.13.0 (from rich>=13.8.0->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:19:50.927 |   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-04 06:19:51.016 | Requirement already satisfied: mdurl~=0.1 in /usr/lib/python3/dist-packages (from markdown-it-py>=2.2.0->rich>=13.8.0->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core]) (0.1.2)
+2026-12-04 06:19:51.297 | Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+2026-12-04 06:19:51.900 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 3.3 MB/s eta 0:00:00
+2026-12-04 06:19:52.011 | Downloading jaraco_functools-4.6.0-py3-none-any.whl (11 kB)
+2026-12-04 06:19:52.135 | Downloading jaraco_text-4.3.0-py3-none-any.whl (14 kB)
+2026-12-04 06:19:52.250 | Downloading more_itertools-11.2.1-py3-none-any.whl (74 kB)
+2026-12-04 06:19:52.266 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 74.4/74.4 kB 7.0 MB/s eta 0:00:00
+2026-12-04 06:19:52.383 | Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-04 06:19:52.404 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 140.0/140.0 kB 9.4 MB/s eta 0:00:00
+2026-12-04 06:19:52.513 | Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+2026-12-04 06:19:52.637 | Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+2026-12-04 06:19:53.235 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 1.5 MB/s eta 0:00:00
+2026-12-04 06:19:53.350 | Downloading jaraco_context-6.1.2-py3-none-any.whl (7.9 kB)
+2026-12-04 06:19:53.466 | Downloading typer_slim-0.24.0-py3-none-any.whl (3.4 kB)
+2026-12-04 06:19:53.584 | Downloading typer-0.29.3-py3-none-any.whl (121 kB)
+2026-12-04 06:19:53.639 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 121.1/121.1 kB 2.3 MB/s eta 0:00:00
+2026-12-04 06:19:53.755 | Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+2026-12-04 06:19:53.872 | Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+2026-12-04 06:19:53.981 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 494.9/494.9 kB 4.8 MB/s eta 0:00:00
+2026-12-04 06:19:54.090 | Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+2026-12-04 06:19:54.781 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 3.3 MB/s eta 0:00:00
+2026-12-04 06:19:54.895 | Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+2026-12-04 06:19:55.177 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 310.7/310.7 kB 1.6 MB/s eta 0:00:00
+2026-12-04 06:19:55.291 | Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+2026-12-04 06:19:55.406 | Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+2026-12-04 06:19:55.524 | Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+2026-12-04 06:19:55.538 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 97.0/97.0 kB 9.1 MB/s eta 0:00:00
+2026-12-04 06:19:55.646 | Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-04 06:19:56.220 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 2.2 MB/s eta 0:00:00
+2026-12-04 06:19:56.330 | Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-04 06:19:56.519 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 705.2 kB/s eta 0:00:00
+2026-12-04 06:19:56.631 | Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+2026-12-04 06:19:57.614 | Installing collected packages: typing-extensions, shellingham, setuptools, pygments, pip, packaging, more_itertools, markdown-it-py, jaraco.context, annotated-types, annotated-doc, wheel, typing-inspection, rich, pydantic-core, jaraco.functools, pydantic, typer, typer-slim, jaraco.text
+2026-12-04 06:19:57.615 |   Attempting uninstall: typing-extensions
+2026-12-04 06:19:57.660 |     Found existing installation: typing_extensions 4.10.0
+2026-12-04 06:19:57.660 |     Not uninstalling typing-extensions at /usr/lib/python3/dist-packages, outside environment /opt/stack/data/venv
+2026-12-04 06:19:57.661 |     Can't uninstall 'typing_extensions'. No files were found to uninstall.
+2026-12-04 06:19:57.730 |   Attempting uninstall: setuptools
+2026-12-04 06:19:57.787 |     Found existing installation: setuptools 68.1.2
+2026-12-04 06:19:57.788 |     Not uninstalling setuptools at /usr/lib/python3/dist-packages, outside environment /opt/stack/data/venv
+2026-12-04 06:19:57.788 |     Can't uninstall 'setuptools'. No files were found to uninstall.
+2026-12-04 06:19:58.649 |   Attempting uninstall: pygments
+2026-12-04 06:19:58.672 |     Found existing installation: Pygments 2.17.2
+2026-12-04 06:19:58.672 |     Not uninstalling pygments at /usr/lib/python3/dist-packages, outside environment /opt/stack/data/venv
+2026-12-04 06:19:58.673 |     Can't uninstall 'Pygments'. No files were found to uninstall.
+2026-12-04 06:19:59.874 |   Attempting uninstall: pip
+2026-12-04 06:19:59.880 |     Found existing installation: pip 24.0
+2026-12-04 06:19:59.961 |     Uninstalling pip-24.0:
+2026-12-04 06:19:59.977 |       Successfully uninstalled pip-24.0
+2026-12-04 06:20:01.728 |   Attempting uninstall: packaging
+2026-12-04 06:20:01.798 |     Found existing installation: packaging 24.0
+2026-12-04 06:20:01.798 |     Not uninstalling packaging at /usr/lib/python3/dist-packages, outside environment /opt/stack/data/venv
+2026-12-04 06:20:01.798 |     Can't uninstall 'packaging'. No files were found to uninstall.
+2026-12-04 06:20:01.968 |   Attempting uninstall: more_itertools
+2026-12-04 06:20:02.011 |     Found existing installation: more-itertools 10.2.0
+2026-12-04 06:20:02.012 |     Not uninstalling more-itertools at /usr/lib/python3/dist-packages, outside environment /opt/stack/data/venv
+2026-12-04 06:20:02.012 |     Can't uninstall 'more-itertools'. No files were found to uninstall.
+2026-12-04 06:20:02.116 |   Attempting uninstall: markdown-it-py
+2026-12-04 06:20:02.168 |     Found existing installation: markdown-it-py 3.0.0
+2026-12-04 06:20:02.168 |     Not uninstalling markdown-it-py at /usr/lib/python3/dist-packages, outside environment /opt/stack/data/venv
+2026-12-04 06:20:02.169 |     Can't uninstall 'markdown-it-py'. No files were found to uninstall.
+2026-12-04 06:20:02.317 |   Attempting uninstall: wheel
+2026-12-04 06:20:02.338 |     Found existing installation: wheel 0.42.0
+2026-12-04 06:20:02.339 |     Not uninstalling wheel at /usr/lib/python3/dist-packages, outside environment /opt/stack/data/venv
+2026-12-04 06:20:02.339 |     Can't uninstall 'wheel'. No files were found to uninstall.
+2026-12-04 06:20:02.398 |   Attempting uninstall: rich
+2026-12-04 06:20:02.427 |     Found existing installation: rich 13.7.1
+2026-12-04 06:20:02.427 |     Not uninstalling rich at /usr/lib/python3/dist-packages, outside environment /opt/stack/data/venv
+2026-12-04 06:20:02.428 |     Can't uninstall 'rich'. No files were found to uninstall.
+2026-12-04 06:20:04.039 | Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 jaraco.context-6.1.2 jaraco.functools-4.6.0 jaraco.text-4.3.0 markdown-it-py-4.3.0 more_itertools-11.2.1 packaging-26.4 pip-26.3 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 rich-15.0.0 setuptools-84.2.1 shellingham-1.5.4 typer-0.29.3 typer-slim-0.24.0 typing-extensions-4.16.0 typing-inspection-0.4.5 wheel-0.48.0
+2026-12-04 06:20:04.763 | +[38;5;242minc/python:pip_install:216               (B[m result=0
+2026-12-04 06:20:04.782 | +[38;5;242minc/python:pip_install:218               (B[m time_stop pip_install
+2026-12-04 06:20:04.814 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:20:04.835 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:20:04.867 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:20:04.894 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:20:04.916 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:20:04.933 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=pip_install
+2026-12-04 06:20:04.958 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365176895
+2026-12-04 06:20:04.987 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365176895 ]]
+2026-12-04 06:20:05.020 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:20:05.051 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365205025
+2026-12-04 06:20:05.081 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=28130
+2026-12-04 06:20:05.116 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=0
+2026-12-04 06:20:05.148 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:20:05.177 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=28130
+2026-12-04 06:20:05.199 | +[38;5;242minc/python:pip_install:219               (B[m return 0
+2026-12-04 06:20:05.221 | +[38;5;242minc/python:setup_devstack_virtualenv:46  (B[m [[ :/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin:/usr/local/bin:/usr/local/sbin:/usr/sbin:/sbin: != *\:\/\o\p\t\/\s\t\a\c\k\/\d\a\t\a\/\v\e\n\v\/\b\i\n\:* ]]
+2026-12-04 06:20:05.252 | +[38;5;242minc/python:setup_devstack_virtualenv:47  (B[m export PATH=/opt/stack/data/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin:/usr/local/bin:/usr/local/sbin:/usr/sbin:/sbin
+2026-12-04 06:20:05.287 | +[38;5;242minc/python:setup_devstack_virtualenv:47  (B[m PATH=/opt/stack/data/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin:/usr/local/bin:/usr/local/sbin:/usr/sbin:/sbin
+2026-12-04 06:20:05.319 | +[38;5;242minc/python:setup_devstack_virtualenv:48  (B[m export PYTHON=/opt/stack/data/venv/bin/python3
+2026-12-04 06:20:05.346 | +[38;5;242minc/python:setup_devstack_virtualenv:48  (B[m PYTHON=/opt/stack/data/venv/bin/python3
+2026-12-04 06:20:05.375 | +[38;5;242m./stack.sh:main:821                      (B[m pip_install -U os-testr
+2026-12-04 06:20:05.529 | Using python 3.12 to install os-testr
+2026-12-04 06:20:05.558 | +[38;5;242minc/python:pip_install:210               (B[m env http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 PIP_FIND_LINKS= /opt/stack/data/venv/bin/pip install -c /opt/stack/requirements/upper-constraints.txt -U os-testr
+2026-12-04 06:20:07.752 | Collecting os-testr
+2026-12-04 06:20:08.417 |   Downloading os_testr-3.0.0-py3-none-any.whl.metadata (1.8 kB)
+2026-12-04 06:20:08.560 | Collecting pbr!=2.1.0,>=2.0.0 (from os-testr)
+2026-12-04 06:20:08.671 |   Downloading pbr-7.1.3-py2.py3-none-any.whl.metadata (4.1 kB)
+2026-12-04 06:20:08.762 | Collecting python-subunit>=1.0.0 (from os-testr)
+2026-12-04 06:20:08.876 |   Downloading python_subunit-1.4.6-py3-none-any.whl.metadata (22 kB)
+2026-12-04 06:20:08.978 | Collecting testtools>=2.2.0 (from os-testr)
+2026-12-04 06:20:09.088 |   Downloading testtools-2.9.2-py3-none-any.whl.metadata (5.4 kB)
+2026-12-04 06:20:09.099 | Requirement already satisfied: setuptools in /opt/stack/data/venv/lib/python3.12/site-packages (from pbr!=2.1.0,>=2.0.0->os-testr) (84.2.1)
+2026-12-04 06:20:09.169 | Collecting iso8601 (from python-subunit>=1.0.0->os-testr)
+2026-12-04 06:20:09.280 |   Downloading iso8601-2.1.0-py3-none-any.whl.metadata (3.7 kB)
+2026-12-04 06:20:09.476 | Collecting PyYAML (from python-subunit>=1.0.0->os-testr)
+2026-12-04 06:20:09.588 |   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+2026-12-04 06:20:09.747 | Downloading os_testr-3.0.0-py3-none-any.whl (32 kB)
+2026-12-04 06:20:09.892 | Downloading pbr-7.1.3-py2.py3-none-any.whl (136 kB)
+2026-12-04 06:20:10.147 | Downloading python_subunit-1.4.6-py3-none-any.whl (77 kB)
+2026-12-04 06:20:10.281 | Downloading testtools-2.9.2-py3-none-any.whl (112 kB)
+2026-12-04 06:20:10.468 | Downloading iso8601-2.1.0-py3-none-any.whl (7.5 kB)
+2026-12-04 06:20:10.581 | Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+2026-12-04 06:20:10.974 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 2.3 MB/s  0:00:00
+2026-12-04 06:20:11.652 | Installing collected packages: testtools, PyYAML, pbr, iso8601, python-subunit, os-testr
+2026-12-04 06:20:11.871 |   Attempting uninstall: PyYAML
+2026-12-04 06:20:11.878 |     Found existing installation: PyYAML 6.0.1
+2026-12-04 06:20:11.879 |     Not uninstalling pyyaml at /usr/lib/python3/dist-packages, outside environment /opt/stack/data/venv
+2026-12-04 06:20:11.879 |     Can't uninstall 'PyYAML'. No files were found to uninstall.
+2026-12-04 06:20:12.017 |   Attempting uninstall: pbr
+2026-12-04 06:20:12.025 |     Found existing installation: pbr 5.11.1
+2026-12-04 06:20:12.026 |     Not uninstalling pbr at /usr/lib/python3/dist-packages, outside environment /opt/stack/data/venv
+2026-12-04 06:20:12.026 |     Can't uninstall 'pbr'. No files were found to uninstall.
+2026-12-04 06:20:12.161 |   Attempting uninstall: iso8601
+2026-12-04 06:20:12.166 |     Found existing installation: iso8601 1.0.2
+2026-12-04 06:20:12.167 |     Not uninstalling iso8601 at /usr/lib/python3/dist-packages, outside environment /opt/stack/data/venv
+2026-12-04 06:20:12.167 |     Can't uninstall 'iso8601'. No files were found to uninstall.
+2026-12-04 06:20:12.329 | 
+2026-12-04 06:20:12.336 | Successfully installed PyYAML-6.0.4 iso8601-2.1.0 os-testr-3.0.0 pbr-7.1.3 python-subunit-1.4.6 testtools-2.9.2
+2026-12-04 06:20:12.534 | +[38;5;242minc/python:pip_install:216               (B[m result=0
+2026-12-04 06:20:12.562 | +[38;5;242minc/python:pip_install:218               (B[m time_stop pip_install
+2026-12-04 06:20:12.588 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:20:12.609 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:20:12.629 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:20:12.651 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:20:12.681 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:20:12.710 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=pip_install
+2026-12-04 06:20:12.739 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365205507
+2026-12-04 06:20:12.768 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365205507 ]]
+2026-12-04 06:20:12.791 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:20:12.826 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365212796
+2026-12-04 06:20:12.852 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=7289
+2026-12-04 06:20:12.880 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=28130
+2026-12-04 06:20:12.908 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:20:12.935 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=35419
+2026-12-04 06:20:12.966 | +[38;5;242minc/python:pip_install:219               (B[m return 0
+2026-12-04 06:20:13.003 | +[38;5;242m./stack.sh:main:825                      (B[m iniset -sudo /etc/systemd/journald.conf Journal RateLimitBurst 0
+2026-12-04 06:20:13.335 | +[38;5;242m./stack.sh:main:826                      (B[m sudo systemctl restart systemd-journald
+2026-12-04 06:20:14.010 | +[38;5;242m./stack.sh:main:832                      (B[m install_infra
+2026-12-04 06:20:14.037 | +[38;5;242mlib/infra:install_infra:31               (B[m local PIP_VIRTUAL_ENV=/opt/stack/requirements/.venv
+2026-12-04 06:20:14.070 | +[38;5;242mlib/infra:install_infra:32               (B[m '[' '!' -d /opt/stack/requirements/.venv ']'
+2026-12-04 06:20:14.105 | +[38;5;242mlib/infra:install_infra:32               (B[m python3.12 -m venv /opt/stack/requirements/.venv
+2026-12-04 06:20:20.620 | +[38;5;242mlib/infra:install_infra:34               (B[m PIP_VIRTUAL_ENV=/opt/stack/requirements/.venv
+2026-12-04 06:20:20.649 | +[38;5;242mlib/infra:install_infra:34               (B[m pip_install -U pbr 'setuptools[core]'
+2026-12-04 06:20:20.834 | +[38;5;242minc/python:pip_install:210               (B[m env http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 PIP_FIND_LINKS= /opt/stack/requirements/.venv/bin/pip install -c /opt/stack/requirements/upper-constraints.txt -U pbr 'setuptools[core]'
+2026-12-04 06:20:22.774 | Collecting pbr
+2026-12-04 06:20:22.779 |   Using cached pbr-7.1.3-py2.py3-none-any.whl.metadata (4.1 kB)
+2026-12-04 06:20:23.286 | Collecting setuptools[core]
+2026-12-04 06:20:23.289 |   Using cached setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+2026-12-04 06:20:23.487 | Collecting packaging>=26.3 (from setuptools[core])
+2026-12-04 06:20:23.491 |   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-04 06:20:23.627 | Collecting more_itertools>=8.8 (from setuptools[core])
+2026-12-04 06:20:23.632 |   Using cached more_itertools-11.2.1-py3-none-any.whl.metadata (42 kB)
+2026-12-04 06:20:23.750 | Collecting jaraco.text>=3.7 (from setuptools[core])
+2026-12-04 06:20:23.754 |   Using cached jaraco_text-4.3.0-py3-none-any.whl.metadata (3.8 kB)
+2026-12-04 06:20:23.925 | Collecting wheel>=0.43.0 (from setuptools[core])
+2026-12-04 06:20:23.929 |   Using cached wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+2026-12-04 06:20:24.070 | Collecting jaraco.functools>=4 (from setuptools[core])
+2026-12-04 06:20:24.073 |   Using cached jaraco_functools-4.6.0-py3-none-any.whl.metadata (2.9 kB)
+2026-12-04 06:20:24.246 | Collecting jaraco.context>=4.1 (from jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:24.250 |   Using cached jaraco_context-6.1.2-py3-none-any.whl.metadata (4.2 kB)
+2026-12-04 06:20:24.407 | Collecting typer-slim (from jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:24.410 |   Using cached typer_slim-0.24.0-py3-none-any.whl.metadata (4.2 kB)
+2026-12-04 06:20:24.782 | Collecting typer>=0.24.0 (from typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:24.783 |   Using cached typer-0.29.3-py3-none-any.whl.metadata (16 kB)
+2026-12-04 06:20:25.168 | Collecting pydantic>=2.5.3 (from typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:25.169 |   Using cached pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+2026-12-04 06:20:25.268 | Collecting shellingham>=1.3.0 (from typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:25.272 |   Using cached shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+2026-12-04 06:20:25.545 | Collecting rich>=13.8.0 (from typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:25.548 |   Using cached rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+2026-12-04 06:20:25.633 | Collecting annotated-doc>=0.0.2 (from typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:25.637 |   Using cached annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+2026-12-04 06:20:25.766 | Collecting annotated-types>=0.6.0 (from pydantic>=2.5.3->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:25.769 |   Using cached annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+2026-12-04 06:20:27.643 | Collecting pydantic-core==2.50.5 (from pydantic>=2.5.3->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:27.647 |   Using cached pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+2026-12-04 06:20:27.761 | Collecting typing-extensions>=4.16.0 (from pydantic>=2.5.3->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:27.765 |   Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-04 06:20:27.882 | Collecting typing-inspection>=0.4.4 (from pydantic>=2.5.3->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:27.887 |   Using cached typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+2026-12-04 06:20:28.037 | Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:28.042 |   Using cached markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-04 06:20:28.185 | Collecting pygments<3.0.0,>=2.13.0 (from rich>=13.8.0->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:28.189 |   Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-04 06:20:28.376 | Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8.0->typer>=0.24.0->typer-slim->jaraco.text>=3.7->setuptools[core])
+2026-12-04 06:20:28.965 |   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+2026-12-04 06:20:29.044 | Using cached pbr-7.1.3-py2.py3-none-any.whl (136 kB)
+2026-12-04 06:20:29.050 | Using cached jaraco_functools-4.6.0-py3-none-any.whl (11 kB)
+2026-12-04 06:20:29.054 | Using cached jaraco_text-4.3.0-py3-none-any.whl (14 kB)
+2026-12-04 06:20:29.059 | Using cached more_itertools-11.2.1-py3-none-any.whl (74 kB)
+2026-12-04 06:20:29.068 | Using cached packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-04 06:20:29.073 | Using cached wheel-0.48.0-py3-none-any.whl (33 kB)
+2026-12-04 06:20:29.076 | Using cached setuptools-84.2.1-py3-none-any.whl (876 kB)
+2026-12-04 06:20:29.086 | Using cached jaraco_context-6.1.2-py3-none-any.whl (7.9 kB)
+2026-12-04 06:20:29.090 | Using cached typer_slim-0.24.0-py3-none-any.whl (3.4 kB)
+2026-12-04 06:20:29.093 | Using cached typer-0.29.3-py3-none-any.whl (121 kB)
+2026-12-04 06:20:29.097 | Using cached annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+2026-12-04 06:20:29.101 | Using cached pydantic-2.14.4-py3-none-any.whl (494 kB)
+2026-12-04 06:20:29.108 | Using cached pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+2026-12-04 06:20:29.129 | Using cached rich-15.0.0-py3-none-any.whl (310 kB)
+2026-12-04 06:20:29.139 | Using cached shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+2026-12-04 06:20:29.143 | Using cached annotated_types-0.8.0-py3-none-any.whl (13 kB)
+2026-12-04 06:20:29.149 | Using cached markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+2026-12-04 06:20:29.154 | Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-04 06:20:29.174 | Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-04 06:20:29.180 | Using cached typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+2026-12-04 06:20:29.296 | Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+2026-12-04 06:20:29.755 | Installing collected packages: typing-extensions, shellingham, setuptools, pygments, packaging, more_itertools, mdurl, jaraco.context, annotated-types, annotated-doc, wheel, typing-inspection, pydantic-core, pbr, markdown-it-py, jaraco.functools, rich, pydantic, typer, typer-slim, jaraco.text
+2026-12-04 06:20:34.690 | Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 jaraco.context-6.1.2 jaraco.functools-4.6.0 jaraco.text-4.3.0 markdown-it-py-4.3.0 mdurl-0.1.2 more_itertools-11.2.1 packaging-26.4 pbr-7.1.3 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 rich-15.0.0 setuptools-84.2.1 shellingham-1.5.4 typer-0.29.3 typer-slim-0.24.0 typing-extensions-4.16.0 typing-inspection-0.4.5 wheel-0.48.0
+2026-12-04 06:20:35.376 | +[38;5;242minc/python:pip_install:216               (B[m result=0
+2026-12-04 06:20:35.399 | +[38;5;242minc/python:pip_install:218               (B[m time_stop pip_install
+2026-12-04 06:20:35.422 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:20:35.448 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:20:35.462 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:20:35.485 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:20:35.506 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:20:35.537 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=pip_install
+2026-12-04 06:20:35.564 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365220783
+2026-12-04 06:20:35.590 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365220783 ]]
+2026-12-04 06:20:35.621 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:20:35.654 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365235625
+2026-12-04 06:20:35.684 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=14842
+2026-12-04 06:20:35.710 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=35419
+2026-12-04 06:20:35.740 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:20:35.770 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=50261
+2026-12-04 06:20:35.799 | +[38;5;242minc/python:pip_install:219               (B[m return 0
+2026-12-04 06:20:35.832 | +[38;5;242mlib/infra:install_infra:35               (B[m PIP_VIRTUAL_ENV=/opt/stack/requirements/.venv
+2026-12-04 06:20:35.864 | +[38;5;242mlib/infra:install_infra:35               (B[m pip_install /opt/stack/requirements
+2026-12-04 06:20:36.047 | +[38;5;242minc/python:pip_install:210               (B[m env http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 PIP_FIND_LINKS= /opt/stack/requirements/.venv/bin/pip install -c /opt/stack/requirements/upper-constraints.txt /opt/stack/requirements
+2026-12-04 06:20:37.664 | Processing /opt/stack/requirements
+2026-12-04 06:20:37.667 |   Installing build dependencies: started
+2026-12-04 06:20:41.249 |   Installing build dependencies: finished with status 'done'
+2026-12-04 06:20:41.255 |   Getting requirements to build wheel: started
+2026-12-04 06:20:41.686 |   Getting requirements to build wheel: finished with status 'done'
+2026-12-04 06:20:41.694 |   Preparing metadata (pyproject.toml): started
+2026-12-04 06:20:44.540 |   Preparing metadata (pyproject.toml): finished with status 'done'
+2026-12-04 06:20:45.071 | Collecting fixtures>=3.0.0 (from openstack_requirements==1.2.1.dev8918)
+2026-12-04 06:20:45.721 |   Downloading fixtures-4.3.2-py3-none-any.whl.metadata (22 kB)
+2026-12-04 06:20:45.782 | Requirement already satisfied: packaging!=20.5,!=20.6,!=20.7,>=16.5 in /opt/stack/requirements/.venv/lib/python3.12/site-packages (from openstack_requirements==1.2.1.dev8918) (26.4)
+2026-12-04 06:20:45.976 | Collecting requests>=2.14.2 (from openstack_requirements==1.2.1.dev8918)
+2026-12-04 06:20:46.086 |   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+2026-12-04 06:20:46.375 | Collecting PyYAML>=3.12 (from openstack_requirements==1.2.1.dev8918)
+2026-12-04 06:20:46.378 |   Using cached pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+2026-12-04 06:20:46.470 | Collecting beagle>=0.2.1 (from openstack_requirements==1.2.1.dev8918)
+2026-12-04 06:20:46.583 |   Downloading beagle-0.5.0-py3-none-any.whl.metadata (1.1 kB)
+2026-12-04 06:20:46.601 | Requirement already satisfied: setuptools!=24.0.0,!=34.0.0,!=34.0.1,!=34.0.2,!=34.0.3,!=34.1.0,!=34.1.1,!=34.2.0,!=34.3.0,!=34.3.1,!=34.3.2,!=36.2.0,>=21.0.0 in /opt/stack/requirements/.venv/lib/python3.12/site-packages (from openstack_requirements==1.2.1.dev8918) (84.2.1)
+2026-12-04 06:20:47.360 | Collecting charset_normalizer<4,>=2 (from requests>=2.14.2->openstack_requirements==1.2.1.dev8918)
+2026-12-04 06:20:47.472 |   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+2026-12-04 06:20:47.518 |      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43.3/43.3 kB 1.1 MB/s eta 0:00:00
+2026-12-04 06:20:47.650 | Collecting idna<4,>=2.5 (from requests>=2.14.2->openstack_requirements==1.2.1.dev8918)
+2026-12-04 06:20:47.762 |   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+2026-12-04 06:20:47.955 | Collecting urllib3<3,>=1.26 (from requests>=2.14.2->openstack_requirements==1.2.1.dev8918)
+2026-12-04 06:20:48.069 |   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+2026-12-04 06:20:48.204 | Collecting certifi>=2023.5.7 (from requests>=2.14.2->openstack_requirements==1.2.1.dev8918)
+2026-12-04 06:20:48.317 |   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-12-04 06:20:48.609 | Downloading beagle-0.5.0-py3-none-any.whl (10 kB)
+2026-12-04 06:20:48.730 | Downloading fixtures-4.3.2-py3-none-any.whl (41 kB)
+2026-12-04 06:20:48.764 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 41.6/41.6 kB 1.5 MB/s eta 0:00:00
+2026-12-04 06:20:48.767 | Using cached pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+2026-12-04 06:20:48.892 | Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+2026-12-04 06:20:48.973 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.1/73.1 kB 848.8 kB/s eta 0:00:00
+2026-12-04 06:20:49.092 | Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-12-04 06:20:49.165 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 1.7 MB/s eta 0:00:00
+2026-12-04 06:20:49.279 | Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+2026-12-04 06:20:49.373 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 257.1/257.1 kB 2.9 MB/s eta 0:00:00
+2026-12-04 06:20:49.485 | Downloading idna-3.20-py3-none-any.whl (69 kB)
+2026-12-04 06:20:49.500 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.6/69.6 kB 6.6 MB/s eta 0:00:00
+2026-12-04 06:20:49.612 | Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+2026-12-04 06:20:49.640 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.7/135.7 kB 7.1 MB/s eta 0:00:00
+2026-12-04 06:20:49.709 | Building wheels for collected packages: openstack_requirements
+2026-12-04 06:20:49.711 |   Building wheel for openstack_requirements (pyproject.toml): started
+2026-12-04 06:20:54.618 |   Building wheel for openstack_requirements (pyproject.toml): finished with status 'done'
+2026-12-04 06:20:54.623 |   Created wheel for openstack_requirements: filename=openstack_requirements-1.2.1.dev8918-py3-none-any.whl size=53281 sha256=fe5fc9ff35305d9a290ba9abe3182572ca667a4da2dc41d5eb2a2cbee362f0b1
+2026-12-04 06:20:54.625 |   Stored in directory: /tmp/pip-ephem-wheel-cache-nbgdw9k6/wheels/09/5d/92/4cd2c84803dbd4129257ae3d0359353f58d376e96c4633bda7
+2026-12-04 06:20:54.641 | Successfully built openstack_requirements
+2026-12-04 06:20:55.014 | Installing collected packages: urllib3, PyYAML, idna, fixtures, charset_normalizer, certifi, beagle, requests, openstack_requirements
+2026-12-04 06:20:55.967 | Successfully installed PyYAML-6.0.4 beagle-0.5.0 certifi-2026.11.20 charset_normalizer-3.5.3 fixtures-4.3.2 idna-3.20 openstack_requirements-1.2.1.dev8918 requests-2.34.2 urllib3-2.8.0
+2026-12-04 06:20:56.322 | +[38;5;242minc/python:pip_install:216               (B[m result=0
+2026-12-04 06:20:56.350 | +[38;5;242minc/python:pip_install:218               (B[m time_stop pip_install
+2026-12-04 06:20:56.377 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:20:56.394 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:20:56.422 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:20:56.444 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:20:56.470 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:20:56.499 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=pip_install
+2026-12-04 06:20:56.529 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365235995
+2026-12-04 06:20:56.564 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365235995 ]]
+2026-12-04 06:20:56.595 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:20:56.629 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365256599
+2026-12-04 06:20:56.658 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=20604
+2026-12-04 06:20:56.687 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=50261
+2026-12-04 06:20:56.715 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:20:56.745 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=70865
+2026-12-04 06:20:56.773 | +[38;5;242minc/python:pip_install:219               (B[m return 0
+2026-12-04 06:20:56.807 | +[38;5;242mlib/infra:install_infra:39               (B[m unset PIP_VIRTUAL_ENV
+2026-12-04 06:20:56.838 | +[38;5;242mlib/infra:install_infra:42               (B[m use_library_from_git pbr
+2026-12-04 06:20:56.868 | +[38;5;242minc/python:use_library_from_git:266      (B[m local name=pbr
+2026-12-04 06:20:56.901 | +[38;5;242minc/python:use_library_from_git:267      (B[m local enabled=1
+2026-12-04 06:20:56.932 | +[38;5;242minc/python:use_library_from_git:268      (B[m [[ '' = \A\L\L ]]
+2026-12-04 06:20:56.962 | +[38;5;242minc/python:use_library_from_git:268      (B[m [[ ,, =~ ,pbr, ]]
+2026-12-04 06:20:56.992 | +[38;5;242minc/python:use_library_from_git:269      (B[m return 1
+2026-12-04 06:20:57.024 | +[38;5;242mlib/infra:install_infra:48               (B[m pip_install -U pbr
+2026-12-04 06:20:57.169 | Using python 3.12 to install pbr
+2026-12-04 06:20:57.201 | +[38;5;242minc/python:pip_install:210               (B[m env http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 PIP_FIND_LINKS= /opt/stack/data/venv/bin/pip install -c /opt/stack/requirements/upper-constraints.txt -U pbr
+2026-12-04 06:20:58.422 | Requirement already satisfied: pbr in /opt/stack/data/venv/lib/python3.12/site-packages (7.1.3)
+2026-12-04 06:20:58.444 | Requirement already satisfied: setuptools in /opt/stack/data/venv/lib/python3.12/site-packages (from pbr) (84.2.1)
+2026-12-04 06:20:58.786 | +[38;5;242minc/python:pip_install:216               (B[m result=0
+2026-12-04 06:20:58.813 | +[38;5;242minc/python:pip_install:218               (B[m time_stop pip_install
+2026-12-04 06:20:58.839 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:20:58.860 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:20:58.884 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:20:58.913 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:20:58.941 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:20:58.965 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=pip_install
+2026-12-04 06:20:58.987 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365257145
+2026-12-04 06:20:59.008 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365257145 ]]
+2026-12-04 06:20:59.038 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:20:59.070 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365259042
+2026-12-04 06:20:59.097 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=1897
+2026-12-04 06:20:59.120 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=70865
+2026-12-04 06:20:59.147 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:20:59.175 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=72762
+2026-12-04 06:20:59.205 | +[38;5;242minc/python:pip_install:219               (B[m return 0
+2026-12-04 06:20:59.235 | +[38;5;242m./stack.sh:main:835                      (B[m python3.12 -m venv /opt/stack/bindep-venv
+2026-12-04 06:21:06.944 | +[38;5;242m./stack.sh:main:837                      (B[m /opt/stack/bindep-venv/bin/pip install bindep
+2026-12-04 06:21:08.140 | Collecting bindep
+2026-12-04 06:21:08.765 |   Downloading bindep-2.14.0-py3-none-any.whl.metadata (11 kB)
+2026-12-04 06:21:08.986 | Collecting distro>=1.7 (from bindep)
+2026-12-04 06:21:09.096 |   Downloading distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+2026-12-04 06:21:09.255 | Collecting packaging (from bindep)
+2026-12-04 06:21:09.260 |   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-04 06:21:09.352 | Collecting Parsley (from bindep)
+2026-12-04 06:21:09.468 |   Downloading Parsley-1.3-py2.py3-none-any.whl.metadata (4.1 kB)
+2026-12-04 06:21:09.654 | Collecting pbr>=2 (from bindep)
+2026-12-04 06:21:09.658 |   Using cached pbr-7.1.3-py2.py3-none-any.whl.metadata (4.1 kB)
+2026-12-04 06:21:10.143 | Collecting setuptools (from pbr>=2->bindep)
+2026-12-04 06:21:10.146 |   Using cached setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+2026-12-04 06:21:10.325 | Downloading bindep-2.14.0-py3-none-any.whl (35 kB)
+2026-12-04 06:21:10.473 | Downloading distro-1.9.0-py3-none-any.whl (20 kB)
+2026-12-04 06:21:10.490 | Using cached pbr-7.1.3-py2.py3-none-any.whl (136 kB)
+2026-12-04 06:21:10.495 | Using cached packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-04 06:21:10.609 | Downloading Parsley-1.3-py2.py3-none-any.whl (88 kB)
+2026-12-04 06:21:10.693 |    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 88.9/88.9 kB 1.0 MB/s eta 0:00:00
+2026-12-04 06:21:10.697 | Using cached setuptools-84.2.1-py3-none-any.whl (876 kB)
+2026-12-04 06:21:10.908 | Installing collected packages: Parsley, setuptools, packaging, distro, pbr, bindep
+2026-12-04 06:21:12.621 | Successfully installed Parsley-1.3 bindep-2.14.0 distro-1.9.0 packaging-26.4 pbr-7.1.3 setuptools-84.2.1
+2026-12-04 06:21:12.849 | +[38;5;242m./stack.sh:main:838                      (B[m export BINDEP_CMD=/opt/stack/bindep-venv/bin/bindep
+2026-12-04 06:21:12.869 | +[38;5;242m./stack.sh:main:838                      (B[m BINDEP_CMD=/opt/stack/bindep-venv/bin/bindep
+2026-12-04 06:21:12.902 | ++[38;5;242m./stack.sh:main:841                      (B[m _get_plugin_bindep_packages
+2026-12-04 06:21:13.054 | +[38;5;242m./stack.sh:main:841                      (B[m pkgs=
+2026-12-04 06:21:13.082 | +[38;5;242m./stack.sh:main:842                      (B[m [[ -n '' ]]
+2026-12-04 06:21:13.107 | +[38;5;242m./stack.sh:main:849                      (B[m run_phase stack pre-install
+2026-12-04 06:21:13.135 | +[38;5;242mfunctions-common:run_phase:1848          (B[m local mode=stack
+2026-12-04 06:21:13.166 | +[38;5;242mfunctions-common:run_phase:1849          (B[m local phase=pre-install
+2026-12-04 06:21:13.192 | +[38;5;242mfunctions-common:run_phase:1850          (B[m [[ -d /opt/stack/devstack/extras.d ]]
+2026-12-04 06:21:13.223 | +[38;5;242mfunctions-common:run_phase:1851          (B[m local extra_plugin_file_name
+2026-12-04 06:21:13.256 | +[38;5;242mfunctions-common:run_phase:1852          (B[m for extra_plugin_file_name in $TOP_DIR/extras.d/*.sh
+2026-12-04 06:21:13.287 | +[38;5;242mfunctions-common:run_phase:1857          (B[m local exceptions=80-tempest.sh
+2026-12-04 06:21:13.313 | +[38;5;242mfunctions-common:run_phase:1858          (B[m local extra
+2026-12-04 06:21:13.344 | ++[38;5;242mfunctions-common:run_phase:1859          (B[m basename /opt/stack/devstack/extras.d/80-tempest.sh
+2026-12-04 06:21:13.383 | +[38;5;242mfunctions-common:run_phase:1859          (B[m extra=80-tempest.sh
+2026-12-04 06:21:13.412 | +[38;5;242mfunctions-common:run_phase:1860          (B[m [[ 80-tempest.sh =~ 80-tempest\.sh ]]
+2026-12-04 06:21:13.442 | +[38;5;242mfunctions-common:run_phase:1864          (B[m [[ -r /opt/stack/devstack/extras.d/80-tempest.sh ]]
+2026-12-04 06:21:13.472 | +[38;5;242mfunctions-common:run_phase:1864          (B[m source /opt/stack/devstack/extras.d/80-tempest.sh stack pre-install
+2026-12-04 06:21:13.502 | ++[38;5;242mextras.d/80-tempest.sh:source:3          (B[m is_service_enabled tempest
+2026-12-04 06:21:13.633 | ++[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 0
+2026-12-04 06:21:13.663 | ++[38;5;242mextras.d/80-tempest.sh:source:4          (B[m [[ stack == \s\o\u\r\c\e ]]
+2026-12-04 06:21:13.693 | ++[38;5;242mextras.d/80-tempest.sh:source:7          (B[m [[ stack == \s\t\a\c\k ]]
+2026-12-04 06:21:13.727 | ++[38;5;242mextras.d/80-tempest.sh:source:7          (B[m [[ pre-install == \i\n\s\t\a\l\l ]]
+2026-12-04 06:21:13.756 | ++[38;5;242mextras.d/80-tempest.sh:source:10         (B[m [[ stack == \s\t\a\c\k ]]
+2026-12-04 06:21:13.780 | ++[38;5;242mextras.d/80-tempest.sh:source:10         (B[m [[ pre-install == \p\o\s\t\-\c\o\n\f\i\g ]]
+2026-12-04 06:21:13.809 | ++[38;5;242mextras.d/80-tempest.sh:source:13         (B[m [[ stack == \s\t\a\c\k ]]
+2026-12-04 06:21:13.834 | ++[38;5;242mextras.d/80-tempest.sh:source:13         (B[m [[ pre-install == \e\x\t\r\a ]]
+2026-12-04 06:21:13.861 | ++[38;5;242mextras.d/80-tempest.sh:source:16         (B[m [[ stack == \s\t\a\c\k ]]
+2026-12-04 06:21:13.885 | ++[38;5;242mextras.d/80-tempest.sh:source:16         (B[m [[ pre-install == \p\o\s\t\-\e\x\t\r\a ]]
+2026-12-04 06:21:13.914 | ++[38;5;242mextras.d/80-tempest.sh:source:19         (B[m [[ stack == \s\t\a\c\k ]]
+2026-12-04 06:21:13.942 | ++[38;5;242mextras.d/80-tempest.sh:source:19         (B[m [[ pre-install == \t\e\s\t\-\c\o\n\f\i\g ]]
+2026-12-04 06:21:13.970 | ++[38;5;242mextras.d/80-tempest.sh:source:27         (B[m [[ stack == \u\n\s\t\a\c\k ]]
+2026-12-04 06:21:13.997 | ++[38;5;242mextras.d/80-tempest.sh:source:32         (B[m [[ stack == \c\l\e\a\n ]]
+2026-12-04 06:21:14.027 | +[38;5;242mfunctions-common:run_phase:1869          (B[m [[ stack == \s\o\u\r\c\e ]]
+2026-12-04 06:21:14.053 | +[38;5;242mfunctions-common:run_phase:1872          (B[m [[ stack == \o\v\e\r\r\i\d\e\_\d\e\f\a\u\l\t\s ]]
+2026-12-04 06:21:14.082 | +[38;5;242mfunctions-common:run_phase:1875          (B[m run_plugins stack pre-install
+2026-12-04 06:21:14.110 | +[38;5;242mfunctions-common:run_plugins:1834        (B[m local mode=stack
+2026-12-04 06:21:14.141 | +[38;5;242mfunctions-common:run_plugins:1835        (B[m local phase=pre-install
+2026-12-04 06:21:14.174 | +[38;5;242mfunctions-common:run_plugins:1837        (B[m local plugins=
+2026-12-04 06:21:14.206 | +[38;5;242mfunctions-common:run_plugins:1838        (B[m local plugin
+2026-12-04 06:21:14.241 | +[38;5;242m./stack.sh:main:852                      (B[m set_systemd_override DefaultLimitNOFILE 2048
+2026-12-04 06:21:14.272 | +[38;5;242mfunctions:set_systemd_override:844       (B[m local key=DefaultLimitNOFILE
+2026-12-04 06:21:14.305 | +[38;5;242mfunctions:set_systemd_override:845       (B[m local value=2048
+2026-12-04 06:21:14.338 | +[38;5;242mfunctions:set_systemd_override:847       (B[m local sysconf=/etc/systemd/system.conf
+2026-12-04 06:21:14.369 | +[38;5;242mfunctions:set_systemd_override:848       (B[m iniset -sudo /etc/systemd/system.conf Manager DefaultLimitNOFILE 2048
+2026-12-04 06:21:14.700 | +[38;5;242mfunctions:set_systemd_override:849       (B[m echo 'Set systemd system override for DefaultLimitNOFILE=2048'
+2026-12-04 06:21:14.701 | Set systemd system override for DefaultLimitNOFILE=2048
+2026-12-04 06:21:14.726 | +[38;5;242mfunctions:set_systemd_override:851       (B[m sudo systemctl daemon-reload
+2026-12-04 06:21:17.061 | +[38;5;242m./stack.sh:main:854                      (B[m install_rpc_backend
+2026-12-04 06:21:17.094 | +[38;5;242mlib/rpc_backend:install_rpc_backend:52   (B[m is_service_enabled rabbit
+2026-12-04 06:21:17.245 | +[38;5;242mfunctions-common:is_service_enabled:2076 (B[m return 0
+2026-12-04 06:21:17.272 | +[38;5;242mlib/rpc_backend:install_rpc_backend:54   (B[m install_package rabbitmq-server
+2026-12-04 06:21:17.305 | +[38;5;242mfunctions-common:install_package:1438    (B[m update_package_repo
+2026-12-04 06:21:17.347 | +[38;5;242mfunctions-common:update_package_repo:1412 (B[m NO_UPDATE_REPOS=False
+2026-12-04 06:21:17.379 | +[38;5;242mfunctions-common:update_package_repo:1413 (B[m REPOS_UPDATED=True
+2026-12-04 06:21:17.411 | +[38;5;242mfunctions-common:update_package_repo:1414 (B[m RETRY_UPDATE=False
+2026-12-04 06:21:17.441 | +[38;5;242mfunctions-common:update_package_repo:1416 (B[m [[ False = \T\r\u\e ]]
+2026-12-04 06:21:17.474 | +[38;5;242mfunctions-common:update_package_repo:1420 (B[m is_ubuntu
+2026-12-04 06:21:17.504 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-04 06:21:17.535 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-04 06:21:17.565 | +[38;5;242mfunctions-common:update_package_repo:1421 (B[m apt_get_update
+2026-12-04 06:21:17.595 | +[38;5;242mfunctions-common:apt_get_update:1166     (B[m [[ True == \T\r\u\e ]]
+2026-12-04 06:21:17.631 | +[38;5;242mfunctions-common:apt_get_update:1166     (B[m [[ False != \T\r\u\e ]]
+2026-12-04 06:21:17.656 | +[38;5;242mfunctions-common:apt_get_update:1167     (B[m return
+2026-12-04 06:21:17.688 | +[38;5;242mfunctions-common:install_package:1439    (B[m real_install_package rabbitmq-server
+2026-12-04 06:21:17.719 | +[38;5;242mfunctions-common:real_install_package:1426 (B[m is_ubuntu
+2026-12-04 06:21:17.745 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-04 06:21:17.772 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-04 06:21:17.805 | +[38;5;242mfunctions-common:real_install_package:1427 (B[m apt_get install rabbitmq-server
+2026-12-04 06:21:17.974 | +[38;5;242mfunctions-common:apt_get:1207            (B[m sudo DEBIAN_FRONTEND=noninteractive http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 apt-get --option Dpkg::Options::=--force-confold --assume-yes install rabbitmq-server
+2026-12-04 06:21:18.025 | E: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 4099829 (apt-get)
+2026-12-04 06:21:18.025 | E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), is another process using it?
+2026-12-04 06:21:18.065 | +[38;5;242mfunctions-common:apt_get:1211            (B[m result=100
+2026-12-04 06:21:18.094 | +[38;5;242mfunctions-common:apt_get:1214            (B[m time_stop apt-get
+2026-12-04 06:21:18.126 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:21:18.151 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:21:18.178 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:21:18.206 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:21:18.230 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:21:18.252 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=apt-get
+2026-12-04 06:21:18.274 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365277949
+2026-12-04 06:21:18.306 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365277949 ]]
+2026-12-04 06:21:18.334 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:21:18.361 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365278339
+2026-12-04 06:21:18.393 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=390
+2026-12-04 06:21:18.428 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=19855
+2026-12-04 06:21:18.458 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:21:18.487 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=20245
+2026-12-04 06:21:18.527 | +[38;5;242mfunctions-common:apt_get:1215            (B[m return 100
+2026-12-04 06:21:18.563 | +[38;5;242mfunctions-common:install_package:1440    (B[m RETRY_UPDATE=True
+2026-12-04 06:21:18.601 | +[38;5;242mfunctions-common:install_package:1440    (B[m update_package_repo
+2026-12-04 06:21:18.630 | +[38;5;242mfunctions-common:update_package_repo:1412 (B[m NO_UPDATE_REPOS=False
+2026-12-04 06:21:18.660 | +[38;5;242mfunctions-common:update_package_repo:1413 (B[m REPOS_UPDATED=True
+2026-12-04 06:21:18.687 | +[38;5;242mfunctions-common:update_package_repo:1414 (B[m RETRY_UPDATE=True
+2026-12-04 06:21:18.716 | +[38;5;242mfunctions-common:update_package_repo:1416 (B[m [[ False = \T\r\u\e ]]
+2026-12-04 06:21:18.747 | +[38;5;242mfunctions-common:update_package_repo:1420 (B[m is_ubuntu
+2026-12-04 06:21:18.780 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-04 06:21:18.811 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-04 06:21:18.840 | +[38;5;242mfunctions-common:update_package_repo:1421 (B[m apt_get_update
+2026-12-04 06:21:18.869 | +[38;5;242mfunctions-common:apt_get_update:1166     (B[m [[ True == \T\r\u\e ]]
+2026-12-04 06:21:18.897 | +[38;5;242mfunctions-common:apt_get_update:1166     (B[m [[ True != \T\r\u\e ]]
+2026-12-04 06:21:18.928 | +[38;5;242mfunctions-common:apt_get_update:1171     (B[m [[ False = \T\r\u\e ]]
+2026-12-04 06:21:18.959 | +[38;5;242mfunctions-common:apt_get_update:1173     (B[m local sudo=sudo
+2026-12-04 06:21:18.990 | ++[38;5;242mfunctions-common:apt_get_update:1174     (B[m id -u
+2026-12-04 06:21:19.025 | +[38;5;242mfunctions-common:apt_get_update:1174     (B[m [[ 1001 = \0 ]]
+2026-12-04 06:21:19.052 | +[38;5;242mfunctions-common:apt_get_update:1177     (B[m time_start apt-get-update
+2026-12-04 06:21:19.078 | +[38;5;242mfunctions-common:time_start:2406         (B[m local name=apt-get-update
+2026-12-04 06:21:19.104 | +[38;5;242mfunctions-common:time_start:2407         (B[m local start_time=
+2026-12-04 06:21:19.134 | +[38;5;242mfunctions-common:time_start:2408         (B[m [[ -n '' ]]
+2026-12-04 06:21:19.167 | ++[38;5;242mfunctions-common:time_start:2411         (B[m date +%s%3N
+2026-12-04 06:21:19.207 | +[38;5;242mfunctions-common:time_start:2411         (B[m _TIME_START[$name]=1796365279171
+2026-12-04 06:21:19.230 | +[38;5;242mfunctions-common:apt_get_update:1179     (B[m local 'proxies=http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 '
+2026-12-04 06:21:19.263 | +[38;5;242mfunctions-common:apt_get_update:1180     (B[m local 'update_cmd=sudo http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208  apt-get update'
+2026-12-04 06:21:19.298 | +[38;5;242mfunctions-common:apt_get_update:1181     (B[m timeout 300 sh -c 'while ! sudo http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208  apt-get update; do sleep 30; done'
+2026-12-04 06:21:20.687 | Hit:1 https://in.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-04 06:21:20.812 | Hit:2 https://security.ubuntu.com/ubuntu noble-security InRelease
+2026-12-04 06:21:20.944 | Hit:3 https://in.archive.ubuntu.com/ubuntu noble-updates InRelease
+2026-12-04 06:21:21.237 | Hit:4 https://in.archive.ubuntu.com/ubuntu noble-backports InRelease
+2026-12-04 06:21:24.346 | Reading package lists...
+2026-12-04 06:21:24.473 | +[38;5;242mfunctions-common:apt_get_update:1185     (B[m REPOS_UPDATED=True
+2026-12-04 06:21:24.506 | +[38;5;242mfunctions-common:apt_get_update:1187     (B[m time_stop apt-get-update
+2026-12-04 06:21:24.540 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-04 06:21:24.578 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-04 06:21:24.616 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-04 06:21:24.641 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-04 06:21:24.670 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-04 06:21:24.698 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=apt-get-update
+2026-12-04 06:21:24.728 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1796365279171
+2026-12-04 06:21:24.759 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1796365279171 ]]
+2026-12-04 06:21:24.791 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-04 06:21:24.827 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1796365284796
+2026-12-04 06:21:24.857 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=5625
+2026-12-04 06:21:24.888 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=21824
+2026-12-04 06:21:24.920 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-04 06:21:24.952 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=27449
+2026-12-04 06:21:24.984 | +[38;5;242mfunctions-common:install_package:1440    (B[m real_install_package rabbitmq-server
+2026-12-04 06:21:25.015 | +[38;5;242mfunctions-common:real_install_package:1426 (B[m is_ubuntu
+2026-12-04 06:21:25.050 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-04 06:21:25.081 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-04 06:21:25.116 | +[38;5;242mfunctions-common:real_install_package:1427 (B[m apt_get install rabbitmq-server
+2026-12-04 06:21:25.318 | +[38;5;242mfunctions-common:apt_get:1207            (B[m sudo DEBIAN_FRONTEND=noninteractive http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.4.30,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 apt-get --option Dpkg::Options::=--force-confold --assume-yes install rabbitmq-server
+2026-12-04 06:21:25.377 | E: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 4099984 (unattended-upgr)
+2026-12-04 06:21:25.377 | E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), is another process using it?
+2026-12-04 06:21:25.420 | +[38;5;242mfunctions-common:apt_get:1               (B[m exit_trap
+2026-12-04 06:21:25.463 | +[38;5;242m./stack.sh:exit_trap:525                 (B[m local r=100
+2026-12-04 06:21:25.502 | ++[38;5;242m./stack.sh:exit_trap:526                 (B[m jobs -p
+2026-12-04 06:21:25.538 | +[38;5;242m./stack.sh:exit_trap:526                 (B[m jobs=
+2026-12-04 06:21:25.570 | +[38;5;242m./stack.sh:exit_trap:529                 (B[m [[ -n '' ]]
+2026-12-04 06:21:25.605 | +[38;5;242m./stack.sh:exit_trap:535                 (B[m '[' -f '' ']'
+2026-12-04 06:21:25.639 | +[38;5;242m./stack.sh:exit_trap:540                 (B[m kill_spinner
+2026-12-04 06:21:25.678 | +[38;5;242m./stack.sh:kill_spinner:435              (B[m '[' '!' -z '' ']'
+2026-12-04 06:21:25.709 | +[38;5;242m./stack.sh:exit_trap:542                 (B[m [[ 100 -ne 0 ]]
+2026-12-04 06:21:25.742 | +[38;5;242m./stack.sh:exit_trap:543                 (B[m echo 'Error on exit'
+2026-12-04 06:21:25.743 | Error on exit
+2026-12-04 06:21:25.776 | +[38;5;242m./stack.sh:exit_trap:545                 (B[m type -p generate-subunit
+2026-12-04 06:21:25.808 | +[38;5;242m./stack.sh:exit_trap:546                 (B[m generate-subunit 1796365074 211 fail
+2026-12-04 06:21:26.309 | +[38;5;242m./stack.sh:exit_trap:548                 (B[m [[ -z /opt/stack/logs ]]
+2026-12-04 06:21:26.341 | +[38;5;242m./stack.sh:exit_trap:551                 (B[m /opt/stack/data/venv/bin/python3 /opt/stack/devstack/tools/worlddump.py -d /opt/stack/logs
+2026-12-04 06:21:26.848 | ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (No such file or directory)
+2026-12-04 06:21:26.976 | ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (No such file or directory)
+2026-12-04 06:21:27.942 | +[38;5;242m./stack.sh:exit_trap:560                 (B[m exit 100
