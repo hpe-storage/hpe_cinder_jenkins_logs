@@ -1,0 +1,283 @@
+Started by upstream project "[8mha:////4MBnUrN9k70CbM75SMiK3pjAPe9prYmzr7CNMXi7Qi3rAAAArB+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzVEgZL/az8JH3/gtS84pLE5GxnTzDfOMAxSNXIAMqDywKFEDIAT5iAX+4AAAA=[0mOpenstackCI/3PAR CI/Openstack 3PAR CI" build number [8mha:////4InhGcOtn8HMWTVPvgc53s+bL30qJRhUE78sJcrJ9/jkAAAArx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzmEgYb/az8JH3/gtS84pLE5GxnTzDfOMAxSNXIAMqDywKFEDKGhgYAPljxN/EAAAA=[0m110
+originally caused by:
+ Triggered by Gerrit: https://review.opendev.org/c/openstack/cinder/+/973768
+Obtained 3PAR/FC-Jenkinsfile from git https://github.hpe.com/vijay-jatti/devstack-jenkins-ci.git
+[8mha:////4P0R1w3zc7tfifG/xy72yGo9JuxsfWtCEGVcv8FiCIi2AAAAoh+LCAAAAAAAAP9tjTEOwjAQBM8BClpKHuFItIiK1krDC0x8GCfWnbEdkooX8TX+gCESFVvtrLSa5wtWKcKBo5UdUu8otU4GP9jS5Mixv3geZcdn2TIl9igbHBs2eJyx4YwwR1SwULBGaj0nRzbDRnX6rmuvydanHMu2V1A5c4MHCFXMWcf8hSnC9jqYxPTz/BXAFEIGsfuclm8zQVqFvQAAAA==[0m[Pipeline] Start of Pipeline
+[8mha:////4CnMZCsl6A1CDy81J5fRQ21kRAgItUbla8pd7wBPG4caAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycohUghExsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jduZBmjwAAAAA==[0m[Pipeline] node
+Running on [8mha:////4FJQqpANUNPkv39DpcUP0XSyHI+c2cdiDCHdAxpzxCm+AAAArx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzREgY1/eT83ILSktQi/ZTUsuKSxORsVSOXPKCTgZRxQWIRkEpL1gcApioD1NsAAAA=[0mdevstack-node-3par-fc in /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4
+[8mha:////4Js1UclaAGVVBuLfZowjlFIhERbdM1eG7Wx1KloMSeDAAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gA0xsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jfoP95RwAAAAA==[0m[Pipeline] {
+[8mha:////4FRnkpgrPD+ISdlc/TE/FgAxXibN5sB2dIJNwtihqE6qAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQTbaGWsbAmNJ0AWEZb8zwLrbuWJvJp3kLiJlZNMMm+a93rDOic4UbLcG+wdZu14DKOti0+U+lugiXu6ck2YKRguzSSpM+cFJRUDS1gDKwEbgzpQdmgLbIVXD9UGhba9lFS/o4DGdQM8gYlqLiqVL8wJdvexy4Q/z18BzLEA29ce4gdpL1fxvAAAAA==[0m[Pipeline] sh
++ date +%Y-%m-%d %H:%M:%S
+[8mha:////4CCKxblg2VTycbFzxG+1MAd6cpJyZ535B2OkQxslo2+eAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0QSyIiTXKwglCEkLa6P82SWknTsTVuAOBSkxYsmRbst7zBXWKcKToeGux85i0530YXUl8othdA028pQvXhImC5dJOkow9LVVStrCIVbASsLaoAyWPLsNGtOqumqDQNeccy3YQUHkzwAOYKOSsYv6WOcL2NppE+OP8BcDcZ2C74v3nV78BmoXK/sAAAAA=[0m[Pipeline] withEnv
+[8mha:////4JsYUVm1YEnKIAcwco9XqDvmZPK/IYy468kjSPE69ijrAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gwExsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jcChmMxwAAAAA==[0m[Pipeline] {
+[8mha:////4LXqHOBJLzoIokgvJCy/6z1L6/eJRtrjMgWNDzXxVhXFAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0BAkxsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jfpX/cvwAAAAA==[0m[Pipeline] timestamps
+[8mha:////4FNLoXJZm6kD2numLc1qg9mmCv7bdyAlImY2GRUuzGg1AAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0BSEm1igLJwhJCGmj/9skpZ04EVfjDgQqMWHJkm3Jes8X1CnCkaLjrcXOY9Ke92F0JfGJYncNNPGWLlwTJgqWSztJMva0VEnZwiJWwUrA2qIOlDy6DBvRqrtqgkLXnHMs20FA5c0AD2CikLOK+VvmCNvbaBLhj/MXAHOfge2K959f/QbB16AVwAAAAA==[0m[Pipeline] {
+[8mha:////4Hn0MNu7N+laiUESY29c99gEI3W9yBSCM1c/hvtlpwvIAAAAph+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYQDJUJUtJYbXmBiY5xYd8G+kFS8iK/xBwKRqNhqZ6XVPF9Q5gQHSl42DtuAuQ6yi72fmhwotZdIg2zoLGvCTNFJ7QZN1h1n1MQO5ogCFgqWDutIOaBnWKnG3E0VDfrqxGna9gqKYG/wAKEmM5vEXxgTrK+9zYQ/z18BjB2D2DEU283nWL4Bsam+msEAAAA=[0m[Pipeline] stage
+[8mha:////4CxSueDMhTCFOWJUnCuKhI+pgPP7U/3iHaFNZ46s2uLbAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+DOrAycoiUzoiJNerCCUITQtLo/zZJSSdOxNW4Ay2VmPBg2Zas93pDGQOcKBjuNHYWY2t570czJ54pdDdPmTu68pYwkte80bkhpc9rbShpWFUw2AjYamw9RYsmwU44+ZCVl2iqSwrzdhTArBrgCYWYyUmG9C1TgP19VJHwx/kLgKlPwOrDYvXyLD8BobDcwgAAAA==[0m[Pipeline] { (CI Pipeline)
+[8mha:////4Jb1w14YKmUBr84US19Etvpg9pmroAnD2O1WfqZMyMjZAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUZUVMrFEWThCaEJJG/7dJSjpxIq7GHWipxIQHy7ZkvdcbqhjgRMEwp7GzGFvLej+aObFMobt5yszRlbWEkbxmQmdBSp/XKihpWFWUsOGw1dh6ihZNgh138iFrL9HUlxTm7cihtGqAJxR8JicZ0rdMAfb3UUXCH+cvAKY+Qdk0ix2WZ/UBbwyqm8IAAAA=[0m[Pipeline] timeout
+[2026-12-08T12:36:52.565Z] Timeout set to expire in 2 hr 0 min
+[8mha:////4Hju0xZuxdjZB2SJWaLbYRlR2Fg+fcQMfid6Ogdczbp5AAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUwIiYukZZOEFoQkgb/V9+UtqJE3E17kBLJSY8WLYl673eUESGE7ETjcXWY6y96ELvpiQG4vYaaBANXURNGClYoeygyNhqqYqShUVZDisJa4t1oOjRJdjIRj90GTS68px42o4Scm/u8IRMTuSkOX3LyLC99SYS/jh/ATB2CfLdfrbD/Cw+y7kUycIAAAA=[0m[Pipeline] {
+[8mha:////4BzakFw/N6vG/hy8EforHmNIFMTZqbu1QU0I5ysFou7gAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUCDbE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5Dv9rMd5mfxAbNWnxXCAAAA[0m[Pipeline] stage
+[8mha:////4LezzKgPMZ2V4wK4C/EuJgAvWBNKHwcVNJFxwN6t5erOAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUSDAhpq5RFk4QmhDSRv+Xn5R24kRcjTvQUokJD5ZtyXqvNxSR4UTsRGOx9RhrL7rQuymJgbi9BhpEQxdRE0YKVig7KDK2WqqiZGFRlsNKwtpiHSh6dAk2stEPXQaNrjwnnrajhNybOzwhkxM5aU7fMjJsb72JhD/OXwCMXYJ8t5/tMD+LD5WQ+PfCAAAA[0m[Pipeline] { (Prepare Node)
+[8mha:////4A2bkmBwXjeM1hHhLpdDLz0SmYjI1HWuKPHvAtbA5GdrAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiCmgQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUG53n9qHN7LjSKW+AAAA[0m[Pipeline] cleanWs
+[2026-12-08T12:36:52.701Z] [WS-CLEANUP] Deleting project workspace...
+[2026-12-08T12:36:52.702Z] [WS-CLEANUP] Deferred wipeout is used...
+[2026-12-08T12:36:52.712Z] [WS-CLEANUP] done
+[8mha:////4ILGDP4ykUEJ7oG9fv/OYDOlnrF2wvnxxqzLS+fVyhU3AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiCkSBqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDhnK7+9Q+vAHz0lO8vgAAAA==[0m[Pipeline] sh
+[2026-12-08T12:36:53.043Z] + set -eux
+[2026-12-08T12:36:53.043Z] + [ -d /opt/stack/devstack ]
+[2026-12-08T12:36:53.043Z] + sudo rm -rf /opt/stack/* /opt/stack/.[!.]*
+[2026-12-08T12:36:53.994Z] + id -u stack
+[2026-12-08T12:36:53.994Z] + echo stack ALL=(ALL) NOPASSWD:<redacted>
+[2026-12-08T12:36:53.994Z] + sudo tee /etc/sudoers.d/stack
+[2026-12-08T12:36:53.994Z] stack ALL=(ALL) NOPASSWD:<redacted>
+[2026-12-08T12:36:53.994Z] + sudo rm -rf /etc/environment /etc/resolv.conf /etc/needrestart/needrestart.conf
+[2026-12-08T12:36:53.994Z] + sudo wget --no-proxy -O /etc/needrestart/needrestart.conf http://10.132.239.244/fc/needrestart.conf
+[2026-12-08T12:36:54.571Z] --2026-12-08 12:37:14--  http://10.132.239.244/fc/needrestart.conf
+[2026-12-08T12:36:54.571Z] Connecting to 10.132.239.244:80... connected.
+[2026-12-08T12:36:54.571Z] HTTP request sent, awaiting response... 200 OK
+[2026-12-08T12:36:54.571Z] Length: 6011 (5.9K)
+[2026-12-08T12:36:54.571Z] Saving to: ‘/etc/needrestart/needrestart.conf’
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z]      0K .....                                                 100%  146M=0s
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z] 2026-12-08 12:37:14 (146 MB/s) - ‘/etc/needrestart/needrestart.conf’ saved [6011/6011]
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z] + sudo wget --no-proxy -O /etc/apt/apt.conf http://10.132.239.244/fc/apt.conf
+[2026-12-08T12:36:54.571Z] --2026-12-08 12:37:14--  http://10.132.239.244/fc/apt.conf
+[2026-12-08T12:36:54.571Z] Connecting to 10.132.239.244:80... connected.
+[2026-12-08T12:36:54.571Z] HTTP request sent, awaiting response... 200 OK
+[2026-12-08T12:36:54.571Z] Length: 211
+[2026-12-08T12:36:54.571Z] Saving to: ‘/etc/apt/apt.conf’
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z]      0K                                                       100% 16.1M=0s
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z] 2026-12-08 12:37:14 (16.1 MB/s) - ‘/etc/apt/apt.conf’ saved [211/211]
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z] + sudo wget --no-proxy -O /etc/resolv.conf http://10.132.239.244/fc/resolv.conf
+[2026-12-08T12:36:54.571Z] --2026-12-08 12:37:14--  http://10.132.239.244/fc/resolv.conf
+[2026-12-08T12:36:54.571Z] Connecting to 10.132.239.244:80... connected.
+[2026-12-08T12:36:54.571Z] HTTP request sent, awaiting response... 200 OK
+[2026-12-08T12:36:54.571Z] Length: 923
+[2026-12-08T12:36:54.571Z] Saving to: ‘/etc/resolv.conf’
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z]      0K                                                       100% 47.0M=0s
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z] 2026-12-08 12:37:14 (47.0 MB/s) - ‘/etc/resolv.conf’ saved [923/923]
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z] + sudo wget --no-proxy -O /etc/environment http://10.132.239.244/fc/environment
+[2026-12-08T12:36:54.571Z] --2026-12-08 12:37:14--  http://10.132.239.244/fc/environment
+[2026-12-08T12:36:54.571Z] Connecting to 10.132.239.244:80... connected.
+[2026-12-08T12:36:54.571Z] HTTP request sent, awaiting response... 200 OK
+[2026-12-08T12:36:54.571Z] Length: 710
+[2026-12-08T12:36:54.571Z] Saving to: ‘/etc/environment’
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z]      0K                                                       100% 38.7M=0s
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z] 2026-12-08 12:37:14 (38.7 MB/s) - ‘/etc/environment’ saved [710/710]
+[2026-12-08T12:36:54.571Z] 
+[2026-12-08T12:36:54.571Z] + sudo wget --no-proxy -O /etc/sudoers.d/ubuntu http://10.132.239.244/fc/ubuntu
+[2026-12-08T12:36:54.571Z] --2026-12-08 12:37:14--  http://10.132.239.244/fc/ubuntu
+[2026-12-08T12:36:54.571Z] Connecting to 10.132.239.244:80... connected.
+[2026-12-08T12:36:54.572Z] HTTP request sent, awaiting response... 200 OK
+[2026-12-08T12:36:54.572Z] Length: 32
+[2026-12-08T12:36:54.572Z] Saving to: ‘/etc/sudoers.d/ubuntu’
+[2026-12-08T12:36:54.572Z] 
+[2026-12-08T12:36:54.572Z]      0K                                                       100% 1.29M=0s
+[2026-12-08T12:36:54.572Z] 
+[2026-12-08T12:36:54.572Z] 2026-12-08 12:37:14 (1.29 MB/s) - ‘/etc/sudoers.d/ubuntu’ saved [32/32]
+[2026-12-08T12:36:54.572Z] 
+[2026-12-08T12:36:54.572Z] + sudo wget --no-proxy -O /etc/sudoers.d/stack http://10.132.239.244/fc/stack
+[2026-12-08T12:36:54.835Z] --2026-12-08 12:37:14--  http://10.132.239.244/fc/stack
+[2026-12-08T12:36:54.835Z] Connecting to 10.132.239.244:80... connected.
+[2026-12-08T12:36:54.835Z] HTTP request sent, awaiting response... 200 OK
+[2026-12-08T12:36:54.835Z] Length: 30
+[2026-12-08T12:36:54.835Z] Saving to: ‘/etc/sudoers.d/stack’
+[2026-12-08T12:36:54.835Z] 
+[2026-12-08T12:36:54.835Z]      0K                                                       100% 1.35M=0s
+[2026-12-08T12:36:54.835Z] 
+[2026-12-08T12:36:54.835Z] 2026-12-08 12:37:14 (1.35 MB/s) - ‘/etc/sudoers.d/stack’ saved [30/30]
+[2026-12-08T12:36:54.835Z] 
+[2026-12-08T12:36:54.835Z] + . /etc/environment
+[2026-12-08T12:36:54.835Z] + PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+[2026-12-08T12:36:54.835Z] + export http_proxy=http://10.120.61.146:80
+[2026-12-08T12:36:54.835Z] + export https_proxy=http://10.120.61.146:443
+[2026-12-08T12:36:54.835Z] + export no_proxy=10.132.239.244,10.201.5.87,10.201.4.29,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208
+[2026-12-08T12:36:54.835Z] + export HTTP_PROXY=http://10.120.61.146:80
+[2026-12-08T12:36:54.835Z] + export HTTPS_PROXY=http://10.120.61.146:443
+[2026-12-08T12:36:54.835Z] + export NO_PROXY=10.132.239.244,10.201.5.87,10.201.4.29,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208
+[2026-12-08T12:36:54.835Z] + sudo mkdir -p /opt/stack/logs
+[2026-12-08T12:36:54.835Z] + sudo chown stack:stack /opt/stack /opt/stack/logs
+[8mha:////4H/dy6Rrhs5NbvoeHKwy2b0qXPmD8PmXzQl5ruNu03hQAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiCiQkRJXWcsMLTGyME+vO2A5JxYv4Gn8gEImKLVY728zzBcsU4cjRYmuoc5Qah8H3dlo4cOwungds+YwNU2JvUJpBsjb1jJKzgTlFCQsBK0ON5+TIZliLVt1V5RXZ6pTj9B0ElE7f4AGFmMxZxfyFMcLm2uvE9PP8FcAYQoZyu//U7g1b0dOKvgAAAA==[0m[Pipeline] }
+[8mha:////4J8ZO5Zi63P99L4VP/SJacNUgeRZsQR1P0YGppzGZH7EAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiJBqEqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFBu95/avQFoMog2vgAAAA==[0m[Pipeline] // stage
+[8mha:////4Mg59PetovahaBo7BTIW/4sMRYFYZyUIsEjPHF3zer1fAAAApx+LCAAAAAAAAP9tjT0OwjAUg1+LOrAycoiUnxF1Yo26cILQhJA0eq8kKenEibgadyBQiQkPlm3J+p4vqIKHhrxmVmFvMHSGDW7UObFEvr84SszSmXWEgZxirUotSXWca0tRwayihAWHpcLOUTCoI6y4FXdRO4G6PkWftwOH0sgbPKDgmRyFj98yeVhfRxkIf5y/AJiGCOV2n223+TyrNzgO5r/CAAAA[0m[Pipeline] stage
+[8mha:////4HbaRXPqj0UN0+Jtxa3cfjwBAUHOPCLunSeRlRaybqkGAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUWBFT1ygLJwhNCGmj/8tPSjtxIq7GHWipxIQHy7ZkvdcbishwInaisdh6jLUXXejdlMRA3F4DDaKhi6gJIwUrlB0UGVstVVGysCjLYSVhbbEOFD26BBvZ6Icug0ZXnhNP21FC7s0dnpDJiZw0p28ZGba33kTCH+cvAMYuQX7Yzbafn8UHbGnGmsIAAAA=[0m[Pipeline] { (Checkout Repositories)
+[8mha:////4IYgAdLCJbT2M7VLuxg7qWrY0cuJhRLW2g7yB8UxF29SAAAAox+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIi0iIqWisNLzCJMXasO8d2cCpexNf4A4FIVGyx2tlmni9YxwBHDhqtot5QbA16N+p5YebQXx1ntHzBlimyU9io3HCnTgs2nBQsKUpYCdgoah1HQzrBVlh5l5WTpKtzCvN3EFCaboAHFGI2JxnSF6YAu9vYRaaf568AJp+grPefqv0bH7uiub4AAAA=[0m[Pipeline] sh
+[2026-12-08T12:36:55.313Z] + set -eux
+[2026-12-08T12:36:55.313Z] + git ls-remote --exit-code --heads https://github.com/openstack/devstack unmaintained/2024.1
+[2026-12-08T12:36:59.563Z] + cd /opt/stack
+[2026-12-08T12:36:59.563Z] + sudo -u stack git clone -b unmaintained/2024.1 https://github.com/openstack/devstack
+[2026-12-08T12:36:59.563Z] Cloning into 'devstack'...
+[2026-12-08T12:37:09.630Z] + sudo -u stack chmod 777 /opt/stack/devstack/tools/outfilter.py
+[8mha:////4L6wUcYx+R061JJbzWdYmNDmub3Ht0GM+cdyEDMdQPQGAAAAox+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIioERUaS03vMDExjix7oztkFS8iK/xBwKRqNhitbPNPF+wTBGOHC22hjpHqXEYfG+nhQPH7uJ5wJbP2DAl9galGSRrU88oORuYU5SwELAy1HhOjmyGtWjVXVVeka1OOU7fQUDp9A0eUIjJnFXMXxgjbK69Tkw/z18BjCFkKHf7T23f36y8/b4AAAA=[0m[Pipeline] }
+[8mha:////4FPOIOauEsE0UczoB2TEftbH80Dcc3bJbIs5YqsPD8SkAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOKCEB2iSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwhQ7nbf2r7BvGsvpe+AAAA[0m[Pipeline] // stage
+[8mha:////4OWo/t1Aq+3DPyKCE/YpwWq2cyRwd674vVHKcMcyj6yTAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUgJhQJ9aoCycITQhJo/9LkpJOnIircQcClZjwYNmWrPd8QRU8NOQ1swp7g6EzbHCjzokl8v3FUWKWzqwjDOQUa1VqSarjXFuKCmYVJSw4LBV2joJBHWHFrbiL2gnU9Sn6vB04lEbe4AEFz+QofPyWycP6OspA+OP8BcA0RCg3u2zb/edZvQGLnyvvwgAAAA==[0m[Pipeline] stage
+[8mha:////4E2DSHNUvzmnVQb8dd6ZzJbzXPVQaRubwHQWsmYedi7AAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUQoIFMXWNsnCC0ISQNvq//KS0EyfiatyBlkpMeLBsS9Z7vaGIDCdiJxqLrcdYe9GF3k1JDMTtNdAgGrqImjBSsELZQZGx1VIVJQuLshxWEtYW60DRo0uwkY1+6DJodOU58bQdJeTe3OEJmZzISXP6lpFhe+tNJPxx/gJg7BLku/1sh/lZfACW9ZT2wgAAAA==[0m[Pipeline] { (Validate Cherry-pick)
+[8mha:////4C2Z9Arx3bOAYdxBfPbYhYVWhG1mTROi+11ZtObvSe70AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiUUCBqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDhnK7+9Q+vAHUcXIBvgAAAA==[0m[Pipeline] sh
+[2026-12-08T12:37:10.139Z] + set -eux
+[2026-12-08T12:37:10.140Z] + mktemp -d
+[2026-12-08T12:37:10.140Z] + TMP_DIR=/tmp/tmp.WGOC5i9hp0
+[2026-12-08T12:37:10.140Z] + trap rm -rf /tmp/tmp.WGOC5i9hp0 EXIT
+[2026-12-08T12:37:10.140Z] + git clone -b unmaintained/2024.1 http://github.com/openstack/cinder.git /tmp/tmp.WGOC5i9hp0/cinder
+[2026-12-08T12:37:10.140Z] Cloning into '/tmp/tmp.WGOC5i9hp0/cinder'...
+[2026-12-08T12:37:11.087Z] warning: redirecting to https://github.com/openstack/cinder.git/
+[2026-12-08T12:38:07.502Z] + cd /tmp/tmp.WGOC5i9hp0/cinder
+[2026-12-08T12:38:07.502Z] + git config user.name hp-storage-blr-ci
+[2026-12-08T12:38:07.502Z] + git config user.email hp.cinder.blr.ci@groups.ext.hpe.com
+[2026-12-08T12:38:07.502Z] + PATCH_REF=refs/changes/68/973768/6
+[2026-12-08T12:38:07.502Z] + git fetch https://review.opendev.org/openstack/cinder refs/changes/68/973768/6
+[2026-12-08T12:38:10.847Z] From https://review.opendev.org/openstack/cinder
+[2026-12-08T12:38:10.847Z]  * branch                refs/changes/68/973768/6 -> FETCH_HEAD
+[2026-12-08T12:38:10.847Z] + git cherry-pick FETCH_HEAD
+[2026-12-08T12:38:11.113Z] Auto-merging cinder/tests/unit/volume/drivers/test_storpool.py
+[2026-12-08T12:38:11.113Z] CONFLICT (content): Merge conflict in cinder/tests/unit/volume/drivers/test_storpool.py
+[2026-12-08T12:38:11.113Z] Auto-merging cinder/volume/drivers/storpool.py
+[2026-12-08T12:38:11.113Z] CONFLICT (content): Merge conflict in cinder/volume/drivers/storpool.py
+[2026-12-08T12:38:11.113Z] Auto-merging doc/source/configuration/block-storage/drivers/storpool-volume-driver.rst
+[2026-12-08T12:38:11.382Z] error: could not apply 448eac321... Add iSCSI export support to the StorPool driver
+[2026-12-08T12:38:11.382Z] hint: After resolving the conflicts, mark them with
+[2026-12-08T12:38:11.382Z] hint: "git add/rm <pathspec>", then run
+[2026-12-08T12:38:11.382Z] hint: "git cherry-pick --continue".
+[2026-12-08T12:38:11.382Z] hint: You can instead skip this commit with "git cherry-pick --skip".
+[2026-12-08T12:38:11.382Z] hint: To abort and get back to the state before "git cherry-pick",
+[2026-12-08T12:38:11.382Z] hint: run "git cherry-pick --abort".
+[2026-12-08T12:38:11.382Z] + rm -rf /tmp/tmp.WGOC5i9hp0
+[8mha:////4BTLoAi9BQWn3yoc0kAzFkxoRYaSNSCS+KJXI/dSYO2qAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiUSAkRJXWcsMLTGyME+vO2A5JxYv4Gn8gEImKLVY728zzBcsU4cjRYmuoc5Qah8H3dlo4cOwungds+YwNU2JvUJpBsjb1jJKzgTlFCQsBK0ON5+TIZliLVt1V5RXZ6pTj9B0ElE7f4AGFmMxZxfyFMcLm2uvE9PP8FcAYQoZyu//U7g2/yR8JvgAAAA==[0m[Pipeline] }
+[8mha:////4BhR9HiGF+6+ONBW0b+shJB9+0U60yGm4p62EdAEmUvHAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiIVEgRJXWcsMLTGyME+vO2A5JxYv4Gn8gEImKLVY728zzBcsU4cjRYmuoc5Qah8H3dlo4cOwungds+YwNU2JvUJpBsjb1jJKzgTlFCQsBK0ON5+TIZliLVt1V5RXZ6pTj9B0ElE7f4AGFmMxZxfyFMcLm2uvE9PP8FcAYQoZyu//U7g2gS0pbvgAAAA==[0m[Pipeline] // stage
+[8mha:////4NwO3RHMS5rL4GfDRWAF4/lZysaJyiTCctP5HLe4+yRtAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogU1BExdY2ycIKQhJA2+r8kKe3EibgadyBQiQkPlm3Jes8XVDHAkYJlncHeYVSODX60ObGJQn/xNLGOzkwRRvKGCTMJ0qZdqqBkYFFRworD2qDyFB3aBBveybusvURbn1LI24FD6fQNHlDwTE4ypG+ZA2yvo46EP85fAMxDgnLfZGt2n2f1BowFkRnCAAAA[0m[Pipeline] stage
+[8mha:////4NjhhAUVDfZ/lFGRDtYj56LFws5hrOONyZGl0aA3I4Y3AAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUxIiYukZZOEFoQkgb/V9+UtqJE3E17kBLJSY8WLYl673eUESGE7ETjcXWY6y96ELvpiQG4vYaaBANXURNGClYoeygyNhqqYqShUVZDisJa4t1oOjRJdjIRj90GTS68px42o4Scm/u8IRMTuSkOX3LyLC99SYS/jh/ATB2CfLDbrb9/Cw+ty4Up8IAAAA=[0m[Pipeline] { (Prepare local.conf)
+Stage "Prepare local.conf" skipped due to earlier failure(s)
+[8mha:////4MQgBb5uCsmjZ0FCjImeVcxHYSiefYYEUSvHWHA2Pfc+AAAAox+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIioERUaS03vMDExjix7oztkFS8iK/xBwKRqNhitbPNPF+wTBGOHC22hjpHqXEYfG+nhQPH7uJ5wJbP2DAl9galGSRrU88oORuYU5SwELAy1HhOjmyGtWjVXVVeka1OOU7fQUDp9A0eUIjJnFXMXxgjbK69Tkw/z18BjCFDud9+ahfettHKdL4AAAA=[0m[Pipeline] getContext
+[8mha:////4AsF+Ufr0K3Zfx8G9ZDuRyYCxfys3+uwX5BfRQjRN5gJAAAAox+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIilBJR0VppeIFJjLFj3Tm2g1PxIr7GHwhEomKL1c4283zBOgY4ctBoFfWGYmvQu1HPCzOH/uo4o+ULtkyRncJG5YY7dVqw4aRgSVHCSsBGUes4GtIJtsLKu6ycJF2dU5i/g4DSdAM8oBCzOcmQvjAF2N3GLjL9PH8FMHmfoKzrT+3fKpbQQr4AAAA=[0m[Pipeline] }
+[8mha:////4BSOg19sLCJUwTgkqaOmB5ethC0DR9VU8GqszcxMK3lwAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOKCBB2iSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwhQ7nbf2r7BgSW0ii+AAAA[0m[Pipeline] // stage
+[8mha:////4B13dP2+SNvoXg6Gq3FIQpngDdFJvWqWzoaYsINFU2snAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUqGJCTF2jLJwgJCGkjf4vSUo7cSKuxh0IVGLCg2Vbst7zBVUMcKRgWWewdxiVY4MfbU5sotBfPE2sozNThJG8YcJMgrRplyooGVhUlLDisDaoPEWHNsGGd/Iuay/R1qcU8nbgUDp9gwcUPJOTDOlb5gDb66gj4Y/zFwDzkKDcNdma/edZvQE/lFxJwgAAAA==[0m[Pipeline] stage
+[8mha:////4NbhwDinor62/P84pfNh0PJSEO5iPi/hoFp07ETYVagaAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0QLAgpq5RFk4QmhDSRv+Xn5R24kRcjTvQUokJD5ZtyXqvNxSR4UTsRGOx9RhrL7rQuymJgbi9BhpEQxdRE0YKVig7KDK2WqqiZGFRlsNKwtpiHSh6dAk2stEPXQaNrjwnnrajhNybOzwhkxM5aU7fMjJsb72JhD/OXwCMXYJ8t5/tMD+LD02yRsvCAAAA[0m[Pipeline] { (Deploy DevStack)
+Stage "Deploy DevStack" skipped due to earlier failure(s)
+[8mha:////4N6tcCCU3660XbJaatEzUEx7D+fwjtJT85zumOJpsVU1AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSIEGBqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDhnK7+9Q+vAF9GxrMvgAAAA==[0m[Pipeline] getContext
+[8mha:////4Gh0n4ZA+JGQXG+fkMKc9gu0qynIquE7IQ+hOFhkVb/PAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSICEkRJXWcsMLTGyME+vO2A5JxYv4Gn8gEImKLVY728zzBcsU4cjRYmuoc5Qah8H3dlo4cOwungds+YwNU2JvUJpBsjb1jJKzgTlFCQsBK0ON5+TIZliLVt1V5RXZ6pTj9B0ElE7f4AGFmMxZxfyFMcLm2uvE9PP8FcAYQoZyu//U7g1K83O2vgAAAA==[0m[Pipeline] }
+[8mha:////4CfAqKVzGEzQl1dhR3EiJh5AyhJlFYrlaPUixkrImpiiAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSIAqEqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFBu95/avQFVcSbkvgAAAA==[0m[Pipeline] // stage
+[8mha:////4FJDvCnosJZ72YGkZLmloKaawrG+75tSVLhjJDO+G6wPAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUBBvqxBp14QShCSFp9H9JUtKJE3E17kCgEhMeLNuS9Z4vqIKHhrxmVmFvMHSGDW7UObFEvr84SszSmXWEgZxirUotSXWca0tRwayihAWHpcLOUTCoI6y4FXdRO4G6PkWftwOH0sgbPKDgmRyFj98yeVhfRxkIf5y/AJiGCOV2l22/+TyrNwI7NtzCAAAA[0m[Pipeline] stage
+[8mha:////4EQm6CzX5zJ7s0p8xnHwhkQF4bLeOYJtNTFuIxOQoMguAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUJDbE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5AfdrPt52fxAbb5KxbCAAAA[0m[Pipeline] { (Cherry-pick Cinder Patch)
+Stage "Cherry-pick Cinder Patch" skipped due to earlier failure(s)
+[8mha:////4LmO+4B6smrf7Ow+ztnl70/0AXNuzuEgjzWHsOHunHwIAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiEB2iSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwZyv32U7vwBirOQHu+AAAA[0m[Pipeline] getContext
+[8mha:////4PnfGdV0fY1OA8YlcXhq6oTjJ7H0CYL7nYMi+3XALjmUAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiBB2iSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwhQ7nffWr7BmM+Nsi+AAAA[0m[Pipeline] }
+[8mha:////4NioCn6acpojXUWQKhB8XdzMkjvGoTp/F0/UGu/M7gOXAAAAox+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJCkQ5R0VppeIFJjLFj3Tm2g1PxIr7GHwhEomKL1c4283zBOgY4ctBoFfWGYmvQu1HPCzOH/uo4o+ULtkyRncJG5YY7dVqw4aRgSVHCSsBGUes4GtIJtsLKu6ycJF2dU5i/g4DSdAM8oBCzOcmQvjAF2N3GLjL9PH8FMHmfoKzrT+3fTT40or4AAAA=[0m[Pipeline] // stage
+[8mha:////4PJGsRM9aSaxb01yx9yfAXWkYohkCZXcPVCDUoHxRDd1AAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUCJhQJ9aoCycITQhJo/9LkpJOnIircQcClZjwYNmWrPd8QRU8NOQ1swp7g6EzbHCjzokl8v3FUWKWzqwjDOQUa1VqSarjXFuKCmYVJSw4LBV2joJBHWHFrbiL2gnU9Sn6vB04lEbe4AEFz+QofPyWycP6OspA+OP8BcA0RCg322y7/edZvQGxqvuMwgAAAA==[0m[Pipeline] stage
+[8mha:////4KNH/r1vw5GTj32v0iD7YOMN6uohiJvmL0R6faNJnhk9AAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0ARbE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5Dv9rMd5mfxAUxleXrCAAAA[0m[Pipeline] { (Prepare cinder.conf)
+Stage "Prepare cinder.conf" skipped due to earlier failure(s)
+[8mha:////4Dh2G9VAyoF24xA8MszpJHK6ndHNPL6nNB+d1TtA6TWVAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOLSICgQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUG53n9qHN+EEkMO+AAAA[0m[Pipeline] getContext
+[8mha:////4AtQywihn0E8r55hc8Bx5SYWOgy0V2Q352Ka6FMUyEu8AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOLSIISEqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFBu95/avQEDW5U8vgAAAA==[0m[Pipeline] }
+[8mha:////4OaZNhUrZ6a9pRMOnSLy7D73LndLjRKIIYjKb82YrB/SAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOLSQIEQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGMIGcrt/lO7NxzZwG6+AAAA[0m[Pipeline] // stage
+[8mha:////4JLXx5HdJbM5vA38tnRjVcHrhdu6xzGYysbykmmxq0GLAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUhJhQJ9aoCycITQhJo/9LkpJOnIircQcClZjwYNmWrPd8QRU8NOQ1swp7g6EzbHCjzokl8v3FUWKWzqwjDOQUa1VqSarjXFuKCmYVJSw4LBV2joJBHWHFrbiL2gnU9Sn6vB04lEbe4AEFz+QofPyWycP6OspA+OP8BcA0RCi3u2z7zedZvQG2MEF6wgAAAA==[0m[Pipeline] stage
+[8mha:////4KB5mUsaFicGbWpKk7sKDGk86hdpr/MnSzPmrGHUlzXHAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUBibE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5AfdrPt52fxAW2++SvCAAAA[0m[Pipeline] { (Install python-3parclient)
+Stage "Install python-3parclient" skipped due to earlier failure(s)
+[8mha:////4JYh5ahxNQGDqZbTqxl4qaoHwwyQaf5zvhhMasviTofVAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIikKgQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUO63n9qFN4OkKLa+AAAA[0m[Pipeline] getContext
+[8mha:////4MVyGaMMKy3VBp3/gYLaqRWbcQBemkxNBwZkU9CjTIrCAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIihKgQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGMIGcr97lPbN5YEWne+AAAA[0m[Pipeline] }
+[8mha:////4ELSuR16VCczZgwO+fBD9o47qhk/l1Oi4C9+MZUnk5e6AAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJCARWiSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwhQ7nffWr7BrgEWB2+AAAA[0m[Pipeline] // stage
+[8mha:////4Ebt4XJOZ7rhBDCSQWvKoZiJ4DhMZxP9Xhx70XcRQ1oPAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUCHVCTF2jLJwgJCGkjf4vSUo7cSKuxh0IVGLCg2Vbst7zBVUMcKRgWWewdxiVY4MfbU5sotBfPE2sozNThJG8YcJMgrRplyooGVhUlLDisDaoPEWHNsGGd/Iuay/R1qcU8nbgUDp9gwcUPJOTDOlb5gDb66gj4Y/zFwDzkKDc7bM1zedZvQEFoYwqwgAAAA==[0m[Pipeline] stage
+[8mha:////4KGzNSEJee7P37oau0rfmQQeMcdaM4V4mXY2dShvBIt4AAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0KgtiYo2ycILQhJA0+r9NUtKJE3E17kBLJSY8WLYl673eUMUAJwqGOY2dxdha1vvRzIllCt3NU2aOrqwljOQ1EzoLUvq8VkFJw6qihA2HrcbWU7RoEuy4kw9Ze4mmvqQwb0cOpVUDPKHgMznJkL5lCrC/jyoS/jh/ATD1CcqmWeywPKsPlyKrR8IAAAA=[0m[Pipeline] { (Setup Volume Types)
+Stage "Setup Volume Types" skipped due to earlier failure(s)
+[8mha:////4Md692OLdBB2rFM5V1jz08QkCga5+qOkKvOdg5wa6V+aAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSAQWiSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwZyu3uU/vwBkhu+A6+AAAA[0m[Pipeline] getContext
+[8mha:////4Lc318OFTRl2O4eMDX07EKEzY27wdNi9bkKM9QIMyXb1AAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSgZAQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGMIGcrt/lO7N/Zh+YO+AAAA[0m[Pipeline] }
+[8mha:////4ACncWLLBjajPt7cutOsREUJuEU/YCV63nLeRL4xK8tUAAAAox+LCAAAAAAAAP9tjTESwiAURH/iWNhaeghSpXAcK1uGxhNggghh/idAJJUn8mreQTQzVm6xs2+b93zBOgY4UtDMKhwMxs4w7yZdFssUhqujzCxdWEcYySkmVBbUq9OCgpKCJVUNKw4bhZ2jaFAn2HIr77JxEnVzTqF8Bw616Ud4QMWLOcmQvjAH2N2mPhL+PH8FMHufoG73n2rf6eOs0b4AAAA=[0m[Pipeline] // stage
+[8mha:////4MDTSUSdOlE+3LjJq30LEah2MiI0iFw35tyKiyLG4sOdAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUhMSCOrFGXThBaEJIGv1fkpR04kRcjTsQqMSEB8u2ZL3nC6rgoSGvmVXYGwydYYMbdU4ske8vjhKzdGYdYSCnWKtSS1Id59pSVDCrKGHBYamwcxQM6ggrbsVd1E6grk/R5+3AoTTyBg8oeCZH4eO3TB7W11EGwh/nLwCmIUK53WXbbz7P6g0rKqlLwgAAAA==[0m[Pipeline] stage
+[8mha:////4CSSKRDMrBC7B8Tpagw88Qh5xEqoaUs7DdgDfyRlqN7FAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUFhbE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5AfdrPt52fxAQB2j23CAAAA[0m[Pipeline] { (Wait for Cinder Services)
+Stage "Wait for Cinder Services" skipped due to earlier failure(s)
+[8mha:////4Efvq7Tj+0xHz+oj6LN7cKBqp5Dco8b72y67bOkaFCPIAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiKGgQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUO63n9qFNzkd4Tq+AAAA[0m[Pipeline] getContext
+[8mha:////4JCFk+aDC5uWQGRAgzZIjlNaYDM1Vkk7vz9U3RVgMNU+AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIihESDqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFDud5/avgHITZ9tvgAAAA==[0m[Pipeline] }
+[8mha:////4HN7G1EasWNUwcTlKOY0w8El742lBE6P2+PeqWJ1zG8NAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJCgWgQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGMIGcr97lPbN+ZNnQe+AAAA[0m[Pipeline] // stage
+[8mha:////4Bs7CdOx9Jw/gDMhGHC1CH1WHPR2OKw/hOT+RnW2eGLIAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUCMGCOrFGXThBaEJIGv1fkpR04kRcjTsQqMSEB8u2ZL3nC6rgoSGvmVXYGwydYYMbdU4ske8vjhKzdGYdYSCnWKtSS1Id59pSVDCrKGHBYamwcxQM6ggrbsVd1E6grk/R5+3AoTTyBg8oeCZH4eO3TB7W11EGwh/nLwCmIUK52Wbb7z7P6g2Yu2QbwgAAAA==[0m[Pipeline] stage
+[8mha:////4LjZivmZ78KHj30OGuL/PLOigtcBaTG4V9b+ChBlHz3QAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+DOrAycoh0ogtiYo26cILQhJA0+r9NUtKJE3E17kBLJSY8WLYl673eUMYAJwqGO42dxdha3vvRzIlnCt3NU+aOrrwljOQ1b3RuSOnzWhtKGlYVDDYCthpbT9GiSbATTj5k5SWa6pLCvB0FMKsGeEIhZnKSIX3LFGB/H1Uk/HH+AmDqE7D6sFi9PMsP+urdAcIAAAA=[0m[Pipeline] { (Run Smoke Tests)
+Stage "Run Smoke Tests" skipped due to earlier failure(s)
+[8mha:////4IcXk7ngCBctudmkqzh2KK1bx+ZpzC1/GTYQfBMsK/PQAAAAox+LCAAAAAAAAP9tjTESwiAURH/iWNhaegjSxcKxsmVoPAEmiBDmfwJEUnkir+YdRDNj5RY7+7Z5zxesY4AjBc2swsFg7AzzbtJlsUxhuDrKzNKFdYSRnGJCZUG9Oi0oKClYUtWw4rBR2DmKBnWCLbfyLhsnUTfnFMp34FCbfoQHVLyYkwzpC3OA3W3qI+HP81cAs09Qt+2n9v4N8tcxgr4AAAA=[0m[Pipeline] getContext
+[8mha:////4KwF+p4WUuTkplEA25QuOIUNCbQsLA8G4TWcIa2wR/amAAAApB+LCAAAAAAAAP9tjbEOwiAURV9rHFwd/Qi6NSbGyZWw+AXYIkLJexSodPKL/DX/QbSJk3e4uecu5/mCdQxwpKCZVTgYjJ1h3k26LJYpDFdHmVm6sI4wklNMqCyoV6cFBSUFS6oaVhw2CjtH0aBOsOVW3mXjJOrmnEL5Dhxq04/wgIoXc5IhfWEOsLtNfST8ef4KYPY+Qd3uP9W+AagoPJm+AAAA[0m[Pipeline] }
+[8mha:////4IrevvDJCQVG9PD685Z5fJHDOUNEkm74CFn+0KhnTtogAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSgYQQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGMIGcrd/lPbN7eqacu+AAAA[0m[Pipeline] // stage
+[8mha:////4BirSBt23hof7LGP8F67NvDgFqGSFGE9cN9lLlzUXD7qAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUxMCAOrFGXThBaEJIGv1fkpR04kRcjTsQqMSEB8u2ZL3nC6rgoSGvmVXYGwydYYMbdU4ske8vjhKzdGYdYSCnWKtSS1Id59pSVDCrKGHBYamwcxQM6ggrbsVd1E6grk/R5+3AoTTyBg8oeCZH4eO3TB7W11EGwh/nLwCmIUK53WXbbz7P6g2fId7twgAAAA==[0m[Pipeline] stage
+[8mha:////4LmHmhnALAQ5Ga5X5E9fLKhpSXm+cOOO0ykwaT5SKbzWAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUJgbE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5AfdrPt52fxAdsxXVDCAAAA[0m[Pipeline] { (Run Tempest Tests)
+Stage "Run Tempest Tests" skipped due to earlier failure(s)
+[8mha:////4DZS5SBD9uDVU1rKq6x3Bq2GKIUNJxPHpmBexHa8RWYuAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiaCgQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUO63n9qFN5B3ife+AAAA[0m[Pipeline] getContext
+[8mha:////4Jyei6vaYBfUOl6BI4NyqOenV5a8ij5u97OB+vqhc8tDAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiREGBqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFDud5/avgE9d/PSvgAAAA==[0m[Pipeline] }
+[8mha:////4CM0CZJrpkjxwRG0pIuxbkR/Mz7KMs5eExrJT3SdtQZ8AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJCgUSBqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFDud5/avgETd/G4vgAAAA==[0m[Pipeline] // stage
+Post stage
+[8mha:////4BIC1F85f/y23dZ5W+BH+/h2cBm1L5hfZZUQytNO0WKTAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUCCEG1Ik16sIJQhNC0uj/kqSkEyfiatyBQCUmPFi2Jes9X1AFDw15zazC3mDoDBvcqHNiiXx/cZSYpTPrCAM5xVqVWpLqONeWooJZRQkLDkuFnaNgUEdYcSvuonYCdX2KPm8HDqWRN3hAwTM5Ch+/ZfKwvo4yEP44fwEwDRHKzTbbfvd5Vm8ssBO9wgAAAA==[0m[Pipeline] script
+[8mha:////4Pht8IBRE7LvNIdHTzEqSVfENeC9iX8/aY52Zj/IojfuAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0AgbE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5AfdrPt52fxASGtDzzCAAAA[0m[Pipeline] {
+[8mha:////4Kgi5558/y//UVyrn1jepInvinmXDUFhN9RQrf5AD6eaAAAAox+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOLSkQJR0VppeIFJjLFj3Tm2g1PxIr7GHwhEomKL1c4283zBOgY4ctBoFfWGYmvQu1HPCzOH/uo4o+ULtkyRncJG5YY7dVqw4aRgSVHCSsBGUes4GtIJtsLKu6ycJF2dU5i/g4DSdAM8oBCzOcmQvjAF2N3GLjL9PH8FMPkEZb3/VO3fW71ZT74AAAA=[0m[Pipeline] sh
+[2026-12-08T12:38:13.817Z] + date -d 2026-12-08 12:37:12 +%s
+[2026-12-08T12:38:13.817Z] + START=1796733432
+[2026-12-08T12:38:13.817Z] + date +%s
+[2026-12-08T12:38:13.817Z] + NOW=1796733513
+[2026-12-08T12:38:13.817Z] + DIFF=81
+[2026-12-08T12:38:13.817Z] + printf %dh %dm %ds 0 1 21
+[8mha:////4PtS/5P+xiWMOuzwmU3VXINZCfS9YJfu6jOkF5NGQ4P/AAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOLSARKiSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwhQ7nbf2r7Bl0SUCa+AAAA[0m[Pipeline] }
+[8mha:////4MXDVRjAJH94k73cFpKtJVlDraQkrenSCGFU44FxXasxAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSIYQQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGMIGcrd/lPbN0KQBXS+AAAA[0m[Pipeline] // script
+[8mha:////4I/0MrKZuO6qcADU4/Ds/TSToAa9MzDfO6+i9j6OLobpAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOICokFCqWgtN7zAJMY4se6C7eBUvIiv8QcsIlGxxWpnm3m9YRk81OwNdpp6S6GxOLjR5IWJfX91nLDjCzZMgZ1GqZPkVp9mlBw1zClKWAhYaWocB0smwlp06qEqp8hU5+jzdxRQ2vYOTyhENkfl4xcmD5vb2Aamn+evAKZhiFAetrl2+w/Qs3savgAAAA==[0m[Pipeline] }
+[8mha:////4NUB6Fv9Ie5AwtWLcvbDRl28MvP7PMF+Q01yZl2e7XUfAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOKiUCEhqrRWGl5gYmOcWHfGdkgqXsTX+AMWkajYYrWzzbzesI4BThwM9poGS7Gz6N1o8sKJw3B1PGHPF+yYIjuNrZ5aVrpZsOWkYUlRwkrARlPnOFoyCbailw9ZOUmmOqeQv6OA0qo7PKEQ2ZxkSF+YA+xuo4pMP89fAczeJygPda56/wHjUCCmvgAAAA==[0m[Pipeline] // timeout
+[8mha:////4MwQgAFmOtJ55Mw5sdbA9utDrKwj6pZbJdJ9CWmujNcSAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOKiUCEhqrRWGl5gYmOcWHfGdkgqXsTX+AMWkajYYrWzzbzesI4BThwM9poGS7Gz6N1o8sKJw3B1PGHPF+yYIjuNrZ5aVrpZsOWkYUlRwkrARlPnOFoyCbailw9ZOUmmOqeQv6OA0qo7PKEQ2ZxkSF+YA+xuo4pMP89fAczeJygP+1x1/QH3c725vgAAAA==[0m[Pipeline] }
+[8mha:////4Fqt7hAvKM1Zqfj7pHBMQuHsTHuFX2IevqmnuofbHHk0AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOICokFCqWgtN7zAJMY4se6C7eBUvIiv8QcsIlGxxWpnm3m9YRk81OwNdpp6S6GxOLjR5IWJfX91nLDjCzZMgZ1GqZPkVp9mlBw1zClKWAhYaWocB0smwlp06qEqp8hU5+jzdxRQ2vYOTyhENkfl4xcmD5vb2Aamn+evAKZhiFAe9rl22w/EkOYFvgAAAA==[0m[Pipeline] // stage
+[8mha:////4K2pc0HE2PTt17W4take6tYD02TyP6t53qmhbLrymcydAAAAph+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYTTUIAQFa3lhheY2Bgn1l2wLyQVL+Jr/IFAJCq22llpNc8XlDnBgZKXjcM2YK6D7GLvpyYHSu0l0iAbOsuaMFN0UrtBk3XHGTWxgzmigIWCpcM6Ug7oGVaqMXdTRYO+OnGatr2CItgbPECoycwm8RfGBOtrbzPhz/NXAGPHIHYMxXbzOZZvdK63lMEAAAA=[0m[Pipeline] stage
+[8mha:////4Ak8/bRCk2owerj33W7M4byCOgJUIZFye2+acM+s6SNSAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0AQkJMXWNsnCC0ISQNvq//KS0EyfiatyBlkpMeLBsS9Z7vaGIDCdiJxqLrcdYe9GF3k1JDMTtNdAgGrqImjBSsELZQZGx1VIVJQuLshxWEtYW60DRo0uwkY1+6DJodOU58bQdJeTe3OEJmZzISXP6lpFhe+tNJPxx/gJg7BLkh91s+/lZfADX78n/wgAAAA==[0m[Pipeline] { (Declarative: Post Actions)
+[8mha:////4MJXUDPPzJ8clUiXnKRI+YV/AsbMipBifr2dSXy84HozAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0AiEhpq5RFk4QmhDSRv+Xn5R24kRcjTvQUokJD5ZtyXqvNxSR4UTsRGOx9RhrL7rQuymJgbi9BhpEQxdRE0YKVig7KDK2WqqiZGFRlsNKwtpiHSh6dAk2stEPXQaNrjwnnrajhNybOzwhkxM5aU7fMjJsb72JhD/OXwCMXYL8sJttPz+LD7lC07jCAAAA[0m[Pipeline] timeout
+[2026-12-08T12:38:14.198Z] Timeout set to expire in 45 min
+[8mha:////4H5KaKKgCXEI1ajmAIEZBTmrQqzJaR3E3ssiuPTaTy48AAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0AyTE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5AfdrPt52fxAR33berCAAAA[0m[Pipeline] {
+[8mha:////4NO7S5uXz3JM04mzGl8tCKU+6CbRAGGbVh4tj8cCRy0SAAAAox+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSEglR0VppeIFJjLFj3Tm2g1PxIr7GHwhEomKL1c4283zBOgY4ctBoFfWGYmvQu1HPCzOH/uo4o+ULtkyRncJG5YY7dVqw4aRgSVHCSsBGUes4GtIJtsLKu6ycJF2dU5i/g4DSdAM8oBCzOcmQvjAF2N3GLjL9PH8FMPkEZb3/VO3fsf/KvL4AAAA=[0m[Pipeline] sh
+[2026-12-08T12:38:14.553Z] + set -ex
+[2026-12-08T12:38:14.553Z] + ARTDIR=/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4/artifacts/logs
+[2026-12-08T12:38:14.553Z] + mkdir -p /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4/artifacts/logs/etc
+[2026-12-08T12:38:14.553Z] + sudo journalctl -u devstack@c-api.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:22.825Z] + sudo journalctl -u devstack@c-sch.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:25.390Z] + sudo journalctl -u devstack@c-vol.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:27.949Z] + sudo journalctl -u devstack@dstat.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:31.261Z] + sudo journalctl -u devstack@g-api.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:34.594Z] + sudo journalctl -u devstack@g-reg.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:35.546Z] + sudo journalctl -u devstack@keystone.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:40.872Z] + sudo journalctl -u devstack@q-agt.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:41.842Z] + sudo journalctl -u devstack@q-dhcp.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:43.236Z] + sudo journalctl -u devstack@q-l3.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:44.635Z] + sudo journalctl -u devstack@q-meta.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:46.560Z] + sudo journalctl -u devstack@q-svc.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:49.119Z] + sudo journalctl -u devstack@etcd.service --since 2026-12-08 12:37:12
+[2026-12-08T12:38:50.073Z] + sudo cp -r /etc/cinder /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4/artifacts/logs/etc/
+[2026-12-08T12:38:50.073Z] cp: cannot stat '/etc/cinder': No such file or directory
+[2026-12-08T12:38:50.073Z] + true
+[2026-12-08T12:38:50.073Z] + sudo cp -r /etc/glance /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4/artifacts/logs/etc/
+[2026-12-08T12:38:50.337Z] cp: cannot stat '/etc/glance': No such file or directory
+[2026-12-08T12:38:50.337Z] + true
+[2026-12-08T12:38:50.337Z] + sudo cp -r /etc/keystone /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4/artifacts/logs/etc/
+[2026-12-08T12:38:50.337Z] cp: cannot stat '/etc/keystone': No such file or directory
+[2026-12-08T12:38:50.337Z] + true
+[2026-12-08T12:38:50.337Z] + sudo cp -r /etc/neutron /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4/artifacts/logs/etc/
+[2026-12-08T12:38:50.337Z] cp: cannot stat '/etc/neutron': No such file or directory
+[2026-12-08T12:38:50.337Z] + true
+[2026-12-08T12:38:50.337Z] + sudo cp /opt/stack/tempest/etc/tempest.conf /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4/artifacts/logs/etc/tempest.conf
+[2026-12-08T12:38:50.337Z] cp: cannot stat '/opt/stack/tempest/etc/tempest.conf': No such file or directory
+[2026-12-08T12:38:50.337Z] + true
+[2026-12-08T12:38:50.338Z] + sudo cp /opt/stack/logs/tempest_results.log /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4/artifacts/logs/tempest_results.log
+[2026-12-08T12:38:50.338Z] cp: cannot stat '/opt/stack/logs/tempest_results.log': No such file or directory
+[2026-12-08T12:38:50.338Z] + true
+[2026-12-08T12:38:50.338Z] + [ -d /opt/stack/logs ]
+[2026-12-08T12:38:50.338Z] + sudo cp -r /opt/stack/logs /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4/artifacts/logs/devstack_logs
+[2026-12-08T12:38:50.338Z] + sudo cp /opt/stack/devstack/local.conf /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4/artifacts/logs/devstack_logs/
+[2026-12-08T12:38:50.338Z] cp: cannot stat '/opt/stack/devstack/local.conf': No such file or directory
+[2026-12-08T12:38:50.338Z] + true
+[2026-12-08T12:38:50.338Z] + id -u
+[2026-12-08T12:38:50.602Z] + id -g
+[2026-12-08T12:38:50.602Z] + sudo chown -R 0:0 /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4/artifacts
+[8mha:////4PXVbb0swaqlxwuuAl4k0DS5xTDm/TZCRSMZDwfimxRzAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0BISYukZZOEFoQkgb/V9+UtqJE3E17kBLJSY8WLYl673eUESGE7ETjcXWY6y96ELvpiQG4vYaaBANXURNGClYoeygyNhqqYqShUVZDisJa4t1oOjRJdjIRj90GTS68px42o4Scm/u8IRMTuSkOX3LyLC99SYS/jh/ATB2CfL9brbD/Cw+rUnpEcIAAAA=[0m[Pipeline] script
+[8mha:////4NV6iaMbCLwam3UylDfqCvYG8cisUr+Z/Al3HJUoCh8kAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoiUkQoxdY2ycIKQhJA2+r8kKe3EibgadyBQiQkPlm3Jes8XVDHAkYJlncHeYVSODX60ObGJQn/xNLGOzkwRRvKGCTMJ0qZdqqBkYFFRworD2qDyFB3aBBveybusvURbn1LI24FD6fQNHlDwTE4ypG+ZA2yvo46EP85fAMxDgnLfZGt2n2f1Btc458LCAAAA[0m[Pipeline] {
+[8mha:////4FbVAKQ0NBUGb0QMu1WEvWCPcY9PQ1ZIwO7hhYoehMMsAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogURoSYukZZOEFoQkgb/V9+UtqJE3E17kBLJSY8WLYl673eUESGE7ETjcXWY6y96ELvpiQG4vYaaBANXURNGClYoeygyNhqqYqShUVZDisJa4t1oOjRJdjIRj90GTS68px42o4Scm/u8IRMTuSkOX3LyLC99SYS/jh/ATB2CfLDbrb9/Cw+mJlT6cIAAAA=[0m[Pipeline] node
+[2026-12-08T12:38:50.697Z] Running on [8mha:////4NGoyHdG1ev4obckiUE2X7io0YY9zf6BqrPCSrlJMTi3AAAAoR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAz2EgZR/eT83ILSktQifY2k0sycEt3MPE19AHHxbH3KAAAA[0mJenkins in /var/lib/jenkins/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI
+[8mha:////4BasIrsXtcu4k3U2zJt8Ktfi6Dt3K+JqZUkZROWP1U+nAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUsCHE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5AfdrPt52fxAfY0Sa7CAAAA[0m[Pipeline] {
+[8mha:////4FoP9qWSFtuX/XEF35QfdPHf20LR8qzyupUr7kb4VbdGAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUggkhpq5RFk4QmhDSRv+Xn5R24kRcjTvQUokJD5ZtyXqvNxSR4UTsRGOx9RhrL7rQuymJgbi9BhpEQxdRE0YKVig7KDK2WqqiZGFRlsNKwtpiHSh6dAk2stEPXQaNrjwnnrajhNybOzwhkxM5aU7fMjJsb72JhD/OXwCMXYL8sJttPz+LD1KB9/zCAAAA[0m[Pipeline] ws
+[2026-12-08T12:38:50.784Z] Running in /tmp/ci-console-3parfc-104
+[8mha:////4ISzSWO4lWo0+uhJncTGvCg17rnmN+vIgfwSFe17VZyzAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0gAUhpq5RFk4QmhDSRv+Xn5R24kRcjTvQUokJD5ZtyXqvNxSR4UTsRGOx9RhrL7rQuymJgbi9BhpEQxdRE0YKVig7KDK2WqqiZGFRlsNKwtpiHSh6dAk2stEPXQaNrjwnnrajhNybOzwhkxM5aU7fMjJsb72JhD/OXwCMXYL8sJttPz+LDypufCDCAAAA[0m[Pipeline] {
+[8mha:////4GSUBzvI6XiPItPD8GGMiPNmqXx0sBn0EUQnsAkQzUgFAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOLSQIEQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUO63n9qFN8jx5PW+AAAA[0m[Pipeline] deleteDir
