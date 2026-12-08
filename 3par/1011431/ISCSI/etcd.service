@@ -1,1 +1,27 @@
--- No entries --
+Dec 08 06:32:44 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:44.615666Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[core] [Channel #3] Closing the name resolver"}
+Dec 08 06:32:44 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:44.615878Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[core] [Channel #3] ccBalancerWrapper: entering idle mode"}
+Dec 08 06:32:44 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:44.616127Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[core] [Channel #3] Channel Connectivity change to IDLE"}
+Dec 08 06:32:44 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:44.616164Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[core] [Channel #3] Channel entering idle mode"}
+Dec 08 06:32:44 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:44.616239Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[core] [Channel #3 SubChannel #4] Subchannel Connectivity change to SHUTDOWN"}
+Dec 08 06:32:44 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:44.616306Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[core] [Channel #3 SubChannel #4] Subchannel deleted"}
+Dec 08 06:32:44 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:44.616337Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[transport] [client-transport 0xc000151208] Closing: grpc: the connection is closing due to channel idleness"}
+Dec 08 06:32:44 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:44.616575Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[transport] [client-transport 0xc000151208] loopyWriter exiting with error: transport closed by client"}
+Dec 08 06:32:44 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:44.616694Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[transport] [server-transport 0xc0005ae820] Closing: EOF"}
+Dec 08 06:32:44 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:44.616888Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[transport] [server-transport 0xc0005ae820] loopyWriter exiting with error: transport closed by client"}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:55.187120Z","caller":"osutil/interrupt_unix.go:64","msg":"received signal; shutting down","signal":"terminated"}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:55.187290Z","caller":"embed/etcd.go:408","msg":"closing etcd server","name":"ubuntu","data-dir":"/opt/stack/data/etcd","advertise-peer-urls":["http://10.132.239.114:2380"],"advertise-client-urls":["http://10.132.239.114:2379"]}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:55.187647Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[core] [Server #5 ListenSocket #7] ListenSocket deleted"}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:55.187863Z","caller":"etcdserver/server.go:1546","msg":"skipped leadership transfer for single voting member cluster","local-member-id":"f2f049b36b537fd0","current-leader-member-id":"f2f049b36b537fd0"}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:55.188045Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[core] [Channel #3] Channel Connectivity change to SHUTDOWN"}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:55.188104Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[core] [Channel #3] ccBalancerWrapper: closing"}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:55.188132Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[core] [Channel #3] Channel deleted"}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"warn","ts":"2026-12-08T06:32:55.188178Z","caller":"embed/serve.go:179","msg":"stopping insecure grpc server due to error","error":"accept tcp 10.132.239.114:2379: use of closed network connection"}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"warn","ts":"2026-12-08T06:32:55.188247Z","caller":"embed/serve.go:181","msg":"stopped insecure grpc server due to error","error":"accept tcp 10.132.239.114:2379: use of closed network connection"}
+Dec 08 06:32:55 ubuntu systemd[1]: Stopping devstack@etcd.service - Devstack devstack@etcd.service...
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:55.250742Z","caller":"embed/etcd.go:613","msg":"stopping serving peer traffic","address":"[::]:2380"}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:55.251068Z","caller":"zapgrpc/zapgrpc.go:174","msg":"[core] [Server #1 ListenSocket #2] ListenSocket deleted"}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:55.251198Z","caller":"embed/etcd.go:618","msg":"stopped serving peer traffic","address":"[::]:2380"}
+Dec 08 06:32:55 ubuntu etcd[648837]: {"level":"info","ts":"2026-12-08T06:32:55.251228Z","caller":"embed/etcd.go:410","msg":"closed etcd server","name":"ubuntu","data-dir":"/opt/stack/data/etcd","advertise-peer-urls":["http://10.132.239.114:2380"],"advertise-client-urls":["http://10.132.239.114:2379"]}
+Dec 08 06:32:55 ubuntu systemd[1]: devstack@etcd.service: Deactivated successfully.
+Dec 08 06:32:55 ubuntu systemd[1]: Stopped devstack@etcd.service - Devstack devstack@etcd.service.
+Dec 08 06:32:55 ubuntu systemd[1]: devstack@etcd.service: Consumed 19.350s CPU time, 130.9M memory peak, 0B memory swap peak.
