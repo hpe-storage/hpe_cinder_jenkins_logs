@@ -1,0 +1,1372 @@
+
+File System Summary
+===================
+
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              1.6G  2.7M  1.6G   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   98G   23G   71G  25% /
+tmpfs                              7.9G  224K  7.9G   1% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+tmpfs                              7.9G  220K  7.9G   1% /run/qemu
+/dev/sda2                          2.0G  201M  1.6G  11% /boot
+tmpfs                              1.6G   16K  1.6G   1% /run/user/0
+tmpfs                              512M  123M  390M  24% /opt/stack/data/etcd
+
+
+Process Listing
+===============
+
+ps axo user,ppid,pid,pcpu,pmem,vsz,rss,tty,stat,start,time,args
+---------------------------------------------------------------
+
+USER        PPID     PID %CPU %MEM    VSZ   RSS TT       STAT  STARTED     TIME COMMAND
+root           0       1  1.1  0.0  23364 14876 ?        Ss     Dec 02 01:58:27 /usr/lib/systemd/systemd --system --deserialize=181
+root           0       2  0.0  0.0      0     0 ?        S      Dec 02 00:00:01 [kthreadd]
+root           2       3  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [pool_workqueue_release]
+root           2       4  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-rcu_g]
+root           2       5  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-rcu_p]
+root           2       6  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-slub_]
+root           2       7  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-netns]
+root           2      12  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-mm_pe]
+root           2      13  0.0  0.0      0     0 ?        I      Dec 02 00:00:00 [rcu_tasks_kthread]
+root           2      14  0.0  0.0      0     0 ?        I      Dec 02 00:00:00 [rcu_tasks_rude_kthread]
+root           2      15  0.0  0.0      0     0 ?        I      Dec 02 00:00:00 [rcu_tasks_trace_kthread]
+root           2      16  0.0  0.0      0     0 ?        S      Dec 02 00:01:12 [ksoftirqd/0]
+root           2      17  0.1  0.0      0     0 ?        I      Dec 02 00:15:26 [rcu_preempt]
+root           2      18  0.0  0.0      0     0 ?        S      Dec 02 00:00:11 [migration/0]
+root           2      19  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [idle_inject/0]
+root           2      20  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [cpuhp/0]
+root           2      21  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [cpuhp/1]
+root           2      22  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [idle_inject/1]
+root           2      23  0.0  0.0      0     0 ?        S      Dec 02 00:00:12 [migration/1]
+root           2      24  0.0  0.0      0     0 ?        S      Dec 02 00:01:07 [ksoftirqd/1]
+root           2      27  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [cpuhp/2]
+root           2      28  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [idle_inject/2]
+root           2      29  0.0  0.0      0     0 ?        S      Dec 02 00:00:12 [migration/2]
+root           2      30  0.0  0.0      0     0 ?        S      Dec 02 00:01:04 [ksoftirqd/2]
+root           2      33  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [cpuhp/3]
+root           2      34  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [idle_inject/3]
+root           2      35  0.0  0.0      0     0 ?        S      Dec 02 00:00:12 [migration/3]
+root           2      36  0.0  0.0      0     0 ?        S      Dec 02 00:01:02 [ksoftirqd/3]
+root           2      43  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [kdevtmpfs]
+root           2      44  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-inet_]
+root           2      45  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [kauditd]
+root           2      46  0.0  0.0      0     0 ?        S      Dec 02 00:00:01 [khungtaskd]
+root           2      47  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [oom_reaper]
+root           2      50  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-write]
+root           2      51  0.0  0.0      0     0 ?        S      Dec 02 00:00:31 [kcompactd0]
+root           2      52  0.0  0.0      0     0 ?        SN     Dec 02 00:00:00 [ksmd]
+root           2      54  0.0  0.0      0     0 ?        SN     Dec 02 00:00:00 [khugepaged]
+root           2      55  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-kinte]
+root           2      56  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-kbloc]
+root           2      57  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-blkcg]
+root           2      58  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/9-acpi]
+root           2      60  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-tpm_d]
+root           2      61  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-ata_s]
+root           2      62  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-md]
+root           2      63  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-md_bi]
+root           2      64  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-edac-]
+root           2      65  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-devfr]
+root           2      66  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [watchdogd]
+root           2      68  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-quota]
+root           2      70  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [kswapd0]
+root           2      71  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [ecryptfs-kthread]
+root           2      72  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-kthro]
+root           2      73  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/24-pciehp]
+root           2      74  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/25-pciehp]
+root           2      75  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/26-pciehp]
+root           2      76  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/27-pciehp]
+root           2      77  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/28-pciehp]
+root           2      78  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/29-pciehp]
+root           2      79  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/30-pciehp]
+root           2      80  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/31-pciehp]
+root           2      81  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/32-pciehp]
+root           2      82  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/33-pciehp]
+root           2      83  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/34-pciehp]
+root           2      84  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/35-pciehp]
+root           2      85  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/36-pciehp]
+root           2      86  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/37-pciehp]
+root           2      87  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/38-pciehp]
+root           2      88  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/39-pciehp]
+root           2      89  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/40-pciehp]
+root           2      90  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/41-pciehp]
+root           2      91  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/42-pciehp]
+root           2      92  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/43-pciehp]
+root           2      93  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/44-pciehp]
+root           2      94  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/45-pciehp]
+root           2      95  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/46-pciehp]
+root           2      96  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/47-pciehp]
+root           2      97  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/48-pciehp]
+root           2      98  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/49-pciehp]
+root           2      99  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/50-pciehp]
+root           2     101  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/51-pciehp]
+root           2     102  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/52-pciehp]
+root           2     103  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/53-pciehp]
+root           2     104  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/54-pciehp]
+root           2     105  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/55-pciehp]
+root           2     106  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-acpi_]
+root           2     107  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_0]
+root           2     108  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     109  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_1]
+root           2     110  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     115  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-mld]
+root           2     116  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-ipv6_]
+root           2     125  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-kstrp]
+root           2     127  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/u13:0]
+root           2     128  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/u14:0]
+root           2     129  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/u15:0]
+root           2     130  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/u16:0]
+root           2     131  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/u17:0]
+root           2     136  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-crypt]
+root           2     147  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-charg]
+root           2     204  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_2]
+root           2     205  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     206  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-vmw_p]
+root           2     208  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_3]
+root           2     209  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     210  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_4]
+root           2     211  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     212  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_5]
+root           2     213  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     214  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_6]
+root           2     215  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     216  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_7]
+root           2     217  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     218  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_8]
+root           2     219  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     220  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_9]
+root           2     221  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     222  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_10]
+root           2     223  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     224  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_11]
+root           2     225  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     226  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_12]
+root           2     227  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     228  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_13]
+root           2     229  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     230  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_14]
+root           2     231  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     232  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_15]
+root           2     233  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     234  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_16]
+root           2     235  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     236  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_17]
+root           2     237  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     238  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_18]
+root           2     239  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     240  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_19]
+root           2     241  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     242  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_20]
+root           2     243  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     244  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_21]
+root           2     245  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     246  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_22]
+root           2     247  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     248  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_23]
+root           2     249  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     250  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_24]
+root           2     251  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     252  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_25]
+root           2     253  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     254  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_26]
+root           2     255  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     256  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_27]
+root           2     257  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     258  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_28]
+root           2     259  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     260  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_29]
+root           2     261  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     262  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_30]
+root           2     263  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     264  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_31]
+root           2     265  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     266  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [scsi_eh_32]
+root           2     267  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-scsi_]
+root           2     338  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-kdmfl]
+root           2     377  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-raid5]
+root           2     425  0.2  0.0      0     0 ?        S      Dec 02 00:23:33 [jbd2/dm-0-8]
+root           2     427  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-ext4-]
+root           2     526  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-nvme-]
+root           2     528  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-nvme-]
+root           2     530  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-nvme-]
+root           2     531  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-nvme-]
+root           2     533  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-kmpat]
+root           2     534  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-kmpat]
+root           2     647  0.0  0.0      0     0 ?        S      Dec 02 00:00:06 [irq/63-vmw_vmci]
+root           2     648  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/64-vmw_vmci]
+root           2     666  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [irq/16-vmwgfx]
+root           2     667  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-ttm]
+root           2     674  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [jbd2/sda2-8]
+root           2     675  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-ext4-]
+root           2     950  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-cfg80]
+root           2     961  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-dio/d]
+message+       1    1045  0.2  0.0  10504  6008 ?        Ss     Dec 02 00:20:09 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root           1    1241  0.0  0.0  18248  9032 ?        Ss     Dec 02 00:05:08 /usr/lib/systemd/systemd-logind
+root           1    1262  0.0  0.0  71296 15332 ?        Ss     Dec 02 00:00:00 /usr/sbin/virtlockd
+root           1    1611  0.0  0.0   7992  3084 ?        S      Dec 02 00:00:37 /bin/bash /usr/sbin/ksmtuned
+root           1    1735  0.0  0.1 109688 23284 ?        Ssl    Dec 02 00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root           1    1835  0.0  0.0   6828  2908 ?        Ss     Dec 02 00:00:02 /usr/sbin/cron -f -P
+root           1    2035  0.0  0.0   6108  2032 tty1     Ss+    Dec 02 00:00:00 /sbin/agetty -o -p -- \u --noclear - linux
+root           2    2046  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-targe]
+root           2    2047  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-targe]
+root           2    2048  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-xcopy]
+libvirt+       1    2793  0.0  0.0  11496  2304 ?        S      Dec 02 00:00:00 /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+root        2793    2795  0.0  0.0  11496  1300 ?        S      Dec 02 00:00:00 /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
+root           1   27015  0.0  0.0  20032 11108 ?        Ss     Dec 02 00:00:07 /usr/lib/systemd/systemd --user --deserialize=24
+root       27015   27019  0.0  0.0  21180  3512 ?        S      Dec 02 00:00:00 (sd-pam)
+root           1   27250  0.3  0.0  15852 11636 ?        Ss     Dec 02 00:31:39 sshd: root@notty
+root       27250   27301  1.1  1.1 7845356 194352 ?      Ssl    Dec 02 01:54:08 java -jar remoting.jar -workDir /root/jenkins-agent -jar-cache /root/jenkins-agent/remoting/jarCache
+root           2   35244  0.0  0.0      0     0 ?        S      Dec 02 00:00:00 [psimon]
+root           2   68432  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-iscsi]
+root           2   80473  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-tls-s]
+root           2  133212  0.0  0.0      0     0 ?        I<     Dec 02 00:00:00 [kworker/R-dm_bu]
+root           2  365427  0.0  0.0      0     0 ?        I<   08:55:20 00:00:17 [kworker/1:0H-kblockd]
+root           1 1351173  0.0  0.0 313968  9156 ?        Ssl    Dec 03 00:00:00 /usr/libexec/upowerd
+root           1 1351180  0.0  0.0  12028  8304 ?        Ss     Dec 03 00:00:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root           2 1470509  0.0  0.0      0     0 ?        I<   16:55:30 00:00:00 [kworker/0:1H]
+root           2 1551191  0.0  0.0      0     0 ?        I<   17:28:15 00:00:12 [kworker/2:1H-kblockd]
+root           2 1665220  0.0  0.0      0     0 ?        I    18:07:43 00:00:13 [kworker/u8:0-ext4-rsv-conversion]
+stack          1 1786230  0.0  0.0  20036 12464 ?        S      Dec 03 00:00:03 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-03-054508
+stack          1 1786239  0.0  0.0  19972 12348 ?        S      Dec 03 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-03-054508.summary.2026-12-03-054508
+stack          1 1833525  0.0  0.0   5696  1912 ?        S      Dec 03 00:00:00 cat /opt/stack/async/install_tempest.fifo
+root           2 2641587  0.0  0.0      0     0 ?        I<   00:49:43 00:00:02 [kworker/3:1H-kblockd]
+root           2 2641589  0.0  0.0      0     0 ?        I<   00:49:43 00:00:02 [kworker/1:1H-kblockd]
+root           2 2674638  0.0  0.0      0     0 ?        I    01:04:38 00:00:00 [kworker/u8:1-dm-thin]
+root           2 2744473  0.0  0.0      0     0 ?        I<     Dec 07 00:00:21 [kworker/3:0H-kblockd]
+root           2 2788337  0.0  0.0      0     0 ?        I    02:09:56 00:00:00 [kworker/1:0-events]
+root           2 2829953  0.0  0.0      0     0 ?        I    02:54:36 00:00:00 [kworker/u10:3-writeback]
+root           2 2830518  0.0  0.0      0     0 ?        I    02:55:05 00:00:00 [kworker/3:3-events]
+root           2 2832914  0.0  0.0      0     0 ?        I    03:55:14 00:00:00 [kworker/1:3-mm_percpu_wq]
+root           2 2834603  0.0  0.0      0     0 ?        I    03:56:08 00:00:00 [kworker/2:1-events]
+root           2 2835701  0.0  0.0      0     0 ?        I    03:56:17 00:00:01 [kworker/u12:0-events_unbound]
+root           1 2839862  0.0  0.0  96928 12724 ?        Ss   03:56:44 00:00:00 /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+haproxy  2839862 2839910  0.0  0.0 246220  6984 ?        Sl   03:56:44 00:00:00 /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+root           2 2839923  0.0  0.0      0     0 ?        I    03:56:45 00:00:01 [kworker/u9:1-events_unbound]
+root           1 2842706  0.0  0.0   2808   984 ?        S    03:58:39 00:00:00 sh -c (cp '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/script.sh' '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/script.sh.copy'; { while [ -d '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc' -a \! -f '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-result.txt' ]; do touch '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-log.txt'; sleep 3; done } & jsc=durable-85f1d8d1efaccf85febf5197e1a0db5c0cdeaeaaa7711e9a38add3d47d440bdd; JENKINS_SERVER_COOKIE=$jsc 'sh' -xe  '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/script.sh.copy' > '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-log.txt' 2>&1; echo $? > '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-result.txt.tmp'; mv '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-result.txt.tmp' '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-result.txt'; wait) >&- 2>&- &
+root     2842706 2842708  0.0  0.0   2808   924 ?        S    03:58:39 00:00:00 sh -c (cp '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/script.sh' '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/script.sh.copy'; { while [ -d '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc' -a \! -f '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-result.txt' ]; do touch '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-log.txt'; sleep 3; done } & jsc=durable-85f1d8d1efaccf85febf5197e1a0db5c0cdeaeaaa7711e9a38add3d47d440bdd; JENKINS_SERVER_COOKIE=$jsc 'sh' -xe  '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/script.sh.copy' > '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-log.txt' 2>&1; echo $? > '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-result.txt.tmp'; mv '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-result.txt.tmp' '/root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/jenkins-result.txt'; wait) >&- 2>&- &
+root     2842706 2842710  0.0  0.0   2804  1972 ?        S    03:58:39 00:00:00 sh -xe /root/jenkins-agent/workspace/OpenstackCI/3PAR CI/Openstack 3PAR FC CI@4@tmp/durable-ab473cbc/script.sh.copy
+root     2842710 2842715  0.0  0.0  16928  7316 ?        S    03:58:39 00:00:00 sudo -u stack bash -c export TERM=xterm-256color; cd /opt/stack/devstack && ./stack.sh
+stack    2842715 2842716  0.0  0.0   7344  3560 ?        S    03:58:39 00:00:00 bash -c export TERM=xterm-256color; cd /opt/stack/devstack && ./stack.sh
+stack    2842716 2842717  3.0  0.0  14716 11308 ?        S    03:58:39 00:01:06 bash ./stack.sh
+stack    2842717 2845302  0.2  0.0  20036 12576 ?        S    03:58:56 00:00:04 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-09-035856
+stack    2842717 2845311  0.0  0.0  19972 12480 ?        S    03:58:56 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-09-035856.summary.2026-12-09-035856
+root           1 2851251  0.7  0.8 218616 144860 ?       S<s  04:00:49 00:00:14 /usr/lib/systemd/systemd-journald
+epmd           1 2852616  0.0  0.0   7168  3440 ?        Ss   04:02:02 00:00:00 /usr/bin/epmd -systemd
+rabbitmq       1 2852731  1.2  0.8 2708912 134648 ?      Ssl  04:02:10 00:00:23 /usr/lib/erlang/erts-13.2.2.5/bin/beam.smp -W w -MBas ageffcbf -MHas ageffcbf -MBlmbcs 512 -MHlmbcs 512 -MMmcs 30 -pc unicode -P 1048576 -t 5000000 -stbt db -zdbbl 128000 -sbwt none -sbwtdcpu none -sbwtdio none -- -root /usr/lib/erlang -bindir /usr/lib/erlang/erts-13.2.2.5/bin -progname erl -- -home /var/lib/rabbitmq -- -pa  -noshell -noinput -s rabbit boot -boot start_sasl -syslog logger [] -syslog syslog_error_logger false -kernel prevent_overlapping_partitions false -enable-feature maybe_expr
+rabbitmq 2852731 2852741  0.0  0.0   2692  1732 ?        Ss   04:02:10 00:00:00 erl_child_setup 65536
+rabbitmq 2852741 2852801  0.0  0.0   3656  1908 ?        Ss   04:02:13 00:00:00 /usr/lib/erlang/erts-13.2.2.5/bin/inet_gethost 4
+rabbitmq 2852801 2852802  0.0  0.0   3656  1500 ?        S    04:02:13 00:00:00 /usr/lib/erlang/erts-13.2.2.5/bin/inet_gethost 4
+rabbitmq 2852741 2852815  0.0  0.0   2804  1912 ?        Ss   04:02:25 00:00:00 /bin/sh -s rabbit_disk_monitor
+root           2 2869762  0.0  0.0      0     0 ?        I    04:09:43 00:00:00 [kworker/u9:2-events_power_efficient]
+root           2 2872269  0.0  0.0      0     0 ?        I    04:11:29 00:00:00 [kworker/u12:3-flush-252:0]
+root           1 2875756  0.0  0.0  13820  2040 ?        Ss   04:15:01 00:00:00 /usr/sbin/iscsid
+root           1 2875757  0.0  0.0  14204 14188 ?        S<Ls 04:15:01 00:00:00 /usr/sbin/iscsid
+root           2 2879161  0.0  0.0      0     0 ?        I    04:15:21 00:00:00 [kworker/u11:1-writeback]
+root           2 2882588  0.0  0.0      0     0 ?        I    04:15:46 00:00:00 [kworker/0:1-events]
+root           1 2882589  0.0  0.0  71300 15668 ?        Ss   04:15:46 00:00:00 /usr/sbin/virtlogd
+mysql          1 2888925  9.6  3.8 2811988 624472 ?      Ssl  04:17:13 00:01:38 /usr/sbin/mysqld
+stack          1 2889804  0.0  0.0   7344  3604 ?        Ss   04:17:22 00:00:00 /bin/bash /opt/stack/devstack/tools/dstat.sh /opt/stack/logs
+stack    2889804 2889907  0.4  0.1  37744 23800 ?        S    04:17:23 00:00:04 /usr/bin/python3 /bin/dstat -tcmndrylpg --tcp --output /opt/stack/logs/dstat-csv.log
+stack    2889804 2889908  0.3  0.1  37816 23824 ?        S    04:17:23 00:00:03 /usr/bin/python3 /bin/dstat -tcmndrylpg --swap --tcp
+root           1 2891129  0.9  0.1 11736976 30484 ?      Ssl  04:17:34 00:00:09 /opt/stack/bin/etcd --name ubuntu --data-dir /opt/stack/data/etcd --initial-cluster-state new --initial-cluster-token etcd-cluster-01 --initial-cluster ubuntu=http://10.132.239.242:2380 --initial-advertise-peer-urls http://10.132.239.242:2380 --advertise-client-urls http://10.132.239.242:2379 --listen-peer-urls http://0.0.0.0:2380 --listen-client-urls http://10.132.239.242:2379 --log-level=debug
+stack          1 2892254  0.0  0.0   5696  1912 ?        S    04:18:00 00:00:00 cat /opt/stack/async/install_tempest.fifo
+stack          1 2892586  0.0  0.1  66544 19864 ?        Ss   04:18:03 00:00:00 keystoneuWSGI master
+stack    2892586 2892589  5.7  0.8 276372 145724 ?       Sl   04:18:04 00:00:55 keystoneuWSGI worker 1
+stack    2892586 2892590  5.6  0.8 277456 146532 ?       Sl   04:18:04 00:00:54 keystoneuWSGI worker 2
+memcache       1 2892836  0.3  0.1 424468 18000 ?        Ssl  04:18:11 00:00:03 /usr/bin/memcached -m 64 -p 11211 -u memcache -l 127.0.0.1 -l ::1 -P /var/run/memcached/memcached.pid
+root           2 2906329  0.0  0.0      0     0 ?        I    04:23:05 00:00:00 [kworker/u10:1-flush-252:0]
+root           2 2906798  0.0  0.0      0     0 ?        I    04:23:10 00:00:00 [kworker/u9:0-writeback]
+root           2 2911158  0.0  0.0      0     0 ?        I    04:23:43 00:00:00 [kworker/0:2-cgroup_free]
+root           2 2911162  0.0  0.0      0     0 ?        I    04:23:43 00:00:00 [kworker/2:0-mm_percpu_wq]
+root           1 2911165  0.0  0.0  18748  8356 ?        Ss   04:23:43 00:00:00 /usr/sbin/apache2 -k start
+www-data 2911165 2911170  0.0  0.1 1948560 17628 ?       Sl   04:23:43 00:00:00 /usr/sbin/apache2 -k start
+www-data 2911165 2911171  0.0  0.1 1948660 17804 ?       Sl   04:23:43 00:00:00 /usr/sbin/apache2 -k start
+root           2 2913903  0.0  0.0      0     0 ?        I<   04:24:26 00:00:00 [kworker/2:2H]
+root           2 2916614  0.0  0.0      0     0 ?        I    04:25:11 00:00:00 [kworker/u10:2-flush-252:0]
+root           2 2919276  0.0  0.0      0     0 ?        I    04:25:35 00:00:00 [kworker/u11:2-writeback]
+root           2 2919544  0.0  0.0      0     0 ?        I    04:25:37 00:00:00 [kworker/u11:3-writeback]
+stack          1 2919714  0.0  0.1  66548 19812 ?        Ss   04:25:39 00:00:00 nova-apiuWSGI master
+stack    2919714 2919718  1.4  0.9 656340 162348 ?       Sl   04:25:39 00:00:07 nova-apiuWSGI worker 1
+stack    2919714 2919719  1.4  1.0 658592 164700 ?       Sl   04:25:39 00:00:07 nova-apiuWSGI worker 2
+root           1 2920383  0.0  0.0  11988  7808 ?        S<s  04:25:50 00:00:00 ovsdb-server /etc/openvswitch/conf.db -vconsole:emer -vsyslog:err -vfile:info --remote=punix:/var/run/openvswitch/db.sock --private-key=db:Open_vSwitch,SSL,private_key --certificate=db:Open_vSwitch,SSL,certificate --bootstrap-ca-cert=db:Open_vSwitch,SSL,ca_cert --no-chdir --log-file=/var/log/openvswitch/ovsdb-server.log --pidfile=/var/run/openvswitch/ovsdb-server.pid --detach
+root           2 2920469  0.0  0.0      0     0 ?        I    04:25:52 00:00:00 [kworker/u12:1-writeback]
+root           1 2920580  0.4  0.4 533408 75536 ?        S<Lsl 04:25:53 00:00:02 ovs-vswitchd unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --mlockall --no-chdir --log-file=/var/log/openvswitch/ovs-vswitchd.log --pidfile=/var/run/openvswitch/ovs-vswitchd.pid --detach
+root           1 2921000  0.0  0.0  11964  9128 ?        Ss   04:25:58 00:00:00 ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-nb.log --remote=punix:/var/run/ovn/ovnnb_db.sock --pidfile=/var/run/ovn/ovnnb_db.pid --unixctl=/var/run/ovn/ovnnb_db.ctl --remote=db:OVN_Northbound,NB_Global,connections --private-key=db:OVN_Northbound,SSL,private_key --certificate=db:OVN_Northbound,SSL,certificate --ca-cert=db:OVN_Northbound,SSL,ca_cert --ssl-protocols=db:OVN_Northbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Northbound,SSL,ssl_ciphers /var/lib/ovn/ovnnb_db.db
+root           1 2921001  0.0  0.0  13008 10088 ?        Ss   04:25:58 00:00:00 ovsdb-server -vconsole:off -vfile:info --log-file=/var/log/ovn/ovsdb-server-sb.log --remote=punix:/var/run/ovn/ovnsb_db.sock --pidfile=/var/run/ovn/ovnsb_db.pid --unixctl=/var/run/ovn/ovnsb_db.ctl --remote=db:OVN_Southbound,SB_Global,connections --private-key=db:OVN_Southbound,SSL,private_key --certificate=db:OVN_Southbound,SSL,certificate --ca-cert=db:OVN_Southbound,SSL,ca_cert --ssl-protocols=db:OVN_Southbound,SSL,ssl_protocols --ssl-ciphers=db:OVN_Southbound,SSL,ssl_ciphers /var/lib/ovn/ovnsb_db.db
+root           2 2921017  0.0  0.0      0     0 ?        I    04:25:58 00:00:00 [kworker/3:0-events]
+root           1 2921112  0.0  0.0 163668  8496 ?        S<sl 04:25:58 00:00:00 ovn-northd -vconsole:emer -vsyslog:err -vfile:info --ovnnb-db=unix:/var/run/ovn/ovnnb_db.sock --ovnsb-db=unix:/var/run/ovn/ovnsb_db.sock --no-chdir --log-file=/var/log/ovn/ovn-northd.log --pidfile=/var/run/ovn/ovn-northd.pid --detach
+root           1 2921433  0.0  0.0 310556 11164 ?        S<sl 04:26:02 00:00:00 ovn-controller unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --no-chdir --log-file=/var/log/ovn/ovn-controller.log --pidfile=/var/run/ovn/ovn-controller.pid --detach
+stack          1 2922258  0.7  0.8 229056 133456 ?       Ssl  04:26:10 00:00:03 neutron-ovn-agent: master process [/opt/stack/data/venv/bin/neutron-ovn-agent --config-file /etc/neutron/plugins/ml2/ovn_agent.ini]
+stack    2922258 2922761  0.1  0.7 1273828 121312 ?      Sl   04:26:13 00:00:00 neutron-ovn-agent: ServiceWrapper worker(0)
+root           1 2923038  0.0  0.3 159084 54644 ?        Sl   04:26:15 00:00:00 /opt/stack/data/venv/bin/python3.12 /usr/local/bin/privsep-helper --config-file /etc/neutron/plugins/ml2/ovn_agent.ini --privsep_context neutron.privileged.namespace_cmd --privsep_sock_path /tmp/tmpd0m6urva/privsep.sock
+stack          1 2923894  0.0  0.1  66544 19888 ?        Ss   04:26:23 00:00:00 neutron-apiuWSGI master
+stack    2923894 2923895  5.4  1.2 995128 202376 ?       Sl   04:26:23 00:00:25 neutron-apiuWSGI worker 1
+stack    2923894 2923896  2.9  1.1 977924 183400 ?       Sl   04:26:23 00:00:13 neutron-apiuWSGI worker 2
+stack          1 2924634  0.8  0.8 238396 142552 ?       Ssl  04:26:30 00:00:03 neutron-rpc-server: master process [/opt/stack/data/venv/bin/neutron-rpc-server --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini]
+stack    2924634 2925187  0.1  0.7 838620 128444 ?       Sl   04:26:34 00:00:00 neutron-server: rpc worker (/opt/stack/data/venv/bin/python3.12 /opt/stack/data/venv/bin/neutron-rpc-server --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+stack    2924634 2925193  0.1  0.7 838640 128468 ?       Sl   04:26:34 00:00:00 neutron-server: rpc worker (/opt/stack/data/venv/bin/python3.12 /opt/stack/data/venv/bin/neutron-rpc-server --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+stack          1 2925403  0.9  0.8 238388 142568 ?       Ssl  04:26:36 00:00:04 neutron-periodic-workers: master process [/opt/stack/data/venv/bin/neutron-periodic-workers --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini]
+stack    2925403 2926016  0.2  0.8 990224 141100 ?       Sl   04:26:40 00:00:01 neutron-server: services worker (/opt/stack/data/venv/bin/python3.12 /opt/stack/data/venv/bin/neutron-periodic-workers --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+stack          1 2926199  0.8  0.8 238364 142564 ?       Ssl  04:26:43 00:00:03 neutron-ovn-maintenance-worker: master process [/opt/stack/data/venv/bin/neutron-ovn-maintenance-worker --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini]
+stack    2926199 2926703  0.7  0.9 1000408 156312 ?      Sl   04:26:46 00:00:03 neutron-server: maintenance worker (/opt/stack/data/venv/bin/python3.12 /opt/stack/data/venv/bin/neutron-ovn-maintenance-worker --config-file /etc/neutron/neutron.conf --config-file /etc/neutron/plugins/ml2/ml2_conf.ini)
+stack          1 2927301  0.0  0.1  66544 19832 ?        Ss   04:26:52 00:00:00 placementuWSGI master
+stack    2927301 2927302  0.6  0.7 247156 115444 ?       Sl   04:26:52 00:00:03 placementuWSGI worker 1
+stack    2927301 2927303  0.7  0.7 246912 115228 ?       Sl   04:26:52 00:00:03 placementuWSGI worker 2
+root           1 2928714  0.0  0.3 159444 55616 ?        Sl   04:27:24 00:00:00 /opt/stack/data/venv/bin/python3.12 /usr/local/bin/privsep-helper --config-file /etc/neutron/plugins/ml2/ovn_agent.ini --privsep_context neutron.privileged.default --privsep_sock_path /tmp/tmp5c14rza9/privsep.sock
+stack          1 2930605  1.2  0.8 519604 136004 ?       Ssl  04:28:28 00:00:04 nova-scheduler: master process [/opt/stack/data/venv/bin/nova-scheduler --config-file /etc/nova/nova.conf]
+stack    2930605 2931262  0.1  0.7 601608 121400 ?       Sl   04:28:33 00:00:00 nova-scheduler: ServiceWrapper worker(0)
+stack    2930605 2931266  0.1  0.7 601628 121448 ?       Sl   04:28:33 00:00:00 nova-scheduler: ServiceWrapper worker(1)
+stack          1 2931527  0.0  0.1  66544 19984 ?        Ss   04:28:36 00:00:00 nova-api-metauWSGI master
+stack    2931527 2931528  1.5  0.8 632116 136880 ?       Sl   04:28:36 00:00:05 nova-api-metauWSGI worker 1
+stack    2931527 2931529  1.6  0.8 632016 136740 ?       Sl   04:28:36 00:00:05 nova-api-metauWSGI worker 2
+stack    2931527 2931530  0.0  0.0  66544  7720 ?        S    04:28:36 00:00:00 nova-api-metauWSGI http 1
+stack          1 2932561  1.0  0.8 347180 134724 ?       Ssl  04:28:44 00:00:03 /opt/stack/data/venv/bin/python3.12 /opt/stack/data/venv/bin/nova-novncproxy --config-file /etc/nova/nova_cell1.conf --web /opt/stack/novnc
+stack          1 2933795  1.4  0.8 521000 137636 ?       Ssl  04:28:54 00:00:04 nova-conductor: master process [/opt/stack/data/venv/bin/nova-conductor --config-file /etc/nova/nova.conf]
+stack    2933795 2934482  0.1  0.7 603004 123100 ?       Sl   04:29:00 00:00:00 nova-conductor: ServiceWrapper worker(0)
+stack    2933795 2934499  0.1  0.7 603024 123176 ?       Sl   04:29:00 00:00:00 nova-conductor: ServiceWrapper worker(1)
+stack          1 2934623  1.1  0.8 297980 131696 ?       Ssl  04:29:02 00:00:03 nova-conductor: master process [/opt/stack/data/venv/bin/nova-conductor --config-file /etc/nova/nova_cell1.conf]
+stack    2934623 2935193  0.5  0.7 2153776 123244 ?      Sl   04:29:06 00:00:01 nova-conductor: ServiceWrapper worker(0)
+stack    2934623 2935199  0.6  0.7 2153796 123716 ?      Sl   04:29:06 00:00:01 nova-conductor: ServiceWrapper worker(1)
+stack          1 2936356  2.0  1.0 983876 179536 ?       Ssl  04:29:16 00:00:06 /opt/stack/data/venv/bin/python3.12 /opt/stack/data/venv/bin/nova-compute --config-file /etc/nova/nova-cpu.conf
+root           1 2936491  0.7  0.1 1627964 31944 ?       Ssl  04:29:21 00:00:02 /usr/sbin/libvirtd --timeout 120
+root           2 2936586  0.0  0.0      0     0 ?        I    04:29:21 00:00:00 [kworker/2:2]
+root           2 2937461  0.0  0.0      0     0 ?        I    04:29:28 00:00:00 [kworker/u9:3-events_unbound]
+stack          1 2937624  0.0  0.1  66544 19776 ?        Ss   04:29:30 00:00:00 cinder-apiuWSGI master
+stack    2937624 2937625  1.9  0.9 356056 150884 ?       Sl   04:29:30 00:00:05 cinder-apiuWSGI worker 1
+stack    2937624 2937626  2.0  0.9 356204 151056 ?       Sl   04:29:30 00:00:05 cinder-apiuWSGI worker 2
+stack          1 2938579  1.5  0.8 163040 141184 ?       Ss   04:29:42 00:00:04 /opt/stack/data/venv/bin/python3.12 /opt/stack/data/venv/bin/cinder-scheduler --config-file /etc/cinder/cinder.conf
+stack          1 2939382  1.4  0.7 146844 125004 ?       Ss   04:29:49 00:00:03 /opt/stack/data/venv/bin/python3.12 /opt/stack/data/venv/bin/cinder-backup --config-file /etc/cinder/cinder.conf
+stack          1 2940197  3.1  0.8 160216 138692 ?       Ss   04:29:56 00:00:08 /opt/stack/data/venv/bin/python3.12 /opt/stack/data/venv/bin/cinder-volume --config-file /etc/cinder/cinder.conf
+stack    2940197 2940375  0.6  0.7 163084 124012 ?       S    04:30:01 00:00:01 /opt/stack/data/venv/bin/python3.12 /opt/stack/data/venv/bin/cinder-volume --config-file /etc/cinder/cinder.conf
+root           2 2940412  0.0  0.0      0     0 ?        I<   04:30:04 00:00:00 [kworker/R-kdmfl]
+root           2 2940413  0.0  0.0      0     0 ?        I<   04:30:04 00:00:00 [kworker/R-kdmfl]
+root           2 2940421  0.0  0.0      0     0 ?        I<   04:30:04 00:00:00 [kworker/R-kdmfl]
+root           2 2940422  0.0  0.0      0     0 ?        I<   04:30:04 00:00:00 [kworker/R-kcopy]
+root           2 2940423  0.0  0.0      0     0 ?        I<   04:30:04 00:00:00 [kworker/R-dm-th]
+root           1 2940424  0.0  0.1  80792 25620 ?        SLsl 04:30:04 00:00:00 /usr/sbin/dmeventd -f
+root           2 2941428  0.0  0.0      0     0 ?        S    04:30:12 00:00:00 [psimon]
+stack          1 2941435  0.0  0.1  66548 19856 ?        Ss   04:30:13 00:00:00 glance-apiuWSGI master
+stack    2941435 2941436  2.1  0.9 366720 160068 ?       Sl   04:30:13 00:00:05 glance-apiuWSGI worker 1
+stack    2941435 2941437  2.2  0.9 366532 159572 ?       Sl   04:30:13 00:00:05 glance-apiuWSGI worker 2
+stack          1 2941631  0.0  0.0   5696  1916 ?        S    04:30:17 00:00:00 cat /opt/stack/async/create_flavors.fifo
+root        1611 2942349  0.0  0.0   5688  2104 ?        S    04:33:41 00:00:00 sleep 60
+root     2842708 2942415  0.0  0.0   5688  2108 ?        S    04:34:15 00:00:00 sleep 3
+stack    2842717 2942457 70.0  0.0  21792 14432 ?        S    04:34:16 00:00:00 /opt/stack/data/venv/bin/python3 /opt/stack/devstack/tools/worlddump.py -d /opt/stack/logs
+stack    2942457 2942460  0.0  0.0   2804  1912 ?        S    04:34:16 00:00:00 /bin/sh -c ps axo user,ppid,pid,pcpu,pmem,vsz,rss,tty,stat,start,time,args
+stack    2942460 2942461  800  0.0  11020  4704 ?        R    04:34:16 00:00:00 ps axo user,ppid,pid,pcpu,pmem,vsz,rss,tty,stat,start,time,args
+root           2 3429613  0.0  0.0      0     0 ?        I<     Dec 07 00:00:34 [kworker/0:0H-kblockd]
+stack          1 3587859  0.0  0.0  20036 12548 ?        S      Dec 04 00:00:03 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-04-010038
+stack          1 3587868  0.0  0.0  19972 12468 ?        S      Dec 04 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-04-010038.summary.2026-12-04-010038
+stack          1 3635798  0.0  0.0   5696  1916 ?        S      Dec 04 00:00:00 cat /opt/stack/async/install_tempest.fifo
+stack          1 3649576  0.0  0.0   5696  1912 ?        S      Dec 04 00:00:00 cat /opt/stack/async/init_glance.fifo
+stack          1 3678948  0.0  0.0  20036 12556 ?        S      Dec 04 00:00:03 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-04-061749
+stack          1 3678957  0.0  0.0  19972 12472 ?        S      Dec 04 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-04-061749.summary.2026-12-04-061749
+stack          1 3726779  0.0  0.0   5696  1916 ?        S      Dec 04 00:00:00 cat /opt/stack/async/install_tempest.fifo
+stack          1 3739371  0.0  0.0   5696  1912 ?        S      Dec 04 00:00:00 cat /opt/stack/async/init_glance.fifo
+stack          1 3765626  0.0  0.0  20036 12532 ?        S      Dec 04 00:00:03 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-04-093923
+stack          1 3765636  0.0  0.0  19972 12508 ?        S      Dec 04 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-04-093923.summary.2026-12-04-093923
+stack          1 3813186  0.0  0.0   5696  1912 ?        S      Dec 04 00:00:00 cat /opt/stack/async/install_tempest.fifo
+stack          1 3826252  0.0  0.0   5696  1912 ?        S      Dec 04 00:00:00 cat /opt/stack/async/init_glance.fifo
+stack          1 3868002  0.0  0.0  20036 12580 ?        S      Dec 04 00:00:03 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-04-102519
+stack          1 3868011  0.0  0.0  19972 12464 ?        S      Dec 04 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-04-102519.summary.2026-12-04-102519
+stack          1 3914962  0.0  0.0   5696  1916 ?        S      Dec 04 00:00:00 cat /opt/stack/async/install_tempest.fifo
+stack          1 3927942  0.0  0.0   5696  1912 ?        S      Dec 04 00:00:00 cat /opt/stack/async/init_glance.fifo
+stack          1 3948117  0.0  0.0  20036 12560 ?        S      Dec 04 00:00:03 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-04-105630
+stack          1 3948126  0.0  0.0  19972 12476 ?        S      Dec 04 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-04-105630.summary.2026-12-04-105630
+stack          1 3995628  0.0  0.0   5696  1912 ?        S      Dec 04 00:00:00 cat /opt/stack/async/install_tempest.fifo
+stack          1 4007948  0.0  0.0   5696  1912 ?        S      Dec 04 00:00:00 cat /opt/stack/async/init_glance.fifo
+stack          1 4053364  0.0  0.0  20036 12584 ?        S    05:43:58 00:00:03 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-08-054358
+stack          1 4053373  0.0  0.0  19972 12472 ?        S    05:43:58 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-08-054358.summary.2026-12-08-054358
+stack          1 4100504  0.0  0.0   5696  1912 ?        S    06:01:04 00:00:00 cat /opt/stack/async/install_tempest.fifo
+root           1 4136979  0.0  0.0  53472 12304 ?        Ss   06:10:06 00:00:00 /usr/bin/VGAuthService
+root           1 4136980  0.1  0.0 316184 10088 ?        Ssl  06:10:06 00:02:38 /usr/bin/vmtoolsd
+root           1 4138624  0.0  0.1 464812 28888 ?        Ssl  06:11:20 00:00:06 /usr/libexec/fwupd/fwupd
+root           1 4138644  0.0  0.1 420192 27720 ?        SLsl 06:11:20 00:00:12 /sbin/multipathd -d -s
+root           1 4138663  0.1  0.0  17696  8060 ?        Ss   06:11:21 00:01:30 /usr/lib/systemd/systemd-machined
+systemd+       1 4138666  0.0  0.0  22028 10220 ?        Ss   06:11:21 00:00:02 /usr/lib/systemd/systemd-networkd
+systemd+       1 4138680  0.0  0.0  21340 13176 ?        Ss   06:11:21 00:00:00 /usr/lib/systemd/systemd-resolved
+polkitd        1 4138691  0.0  0.0 308184  8124 ?        Ssl  06:11:21 00:00:03 /usr/lib/polkit-1/polkitd --no-debug
+root           1 4138698  0.0  0.0  29220  8048 ?        Ss   06:11:21 00:00:10 /usr/lib/systemd/systemd-udevd
+root           1 4138760  0.0  0.0 468992 13828 ?        Ssl  06:11:21 00:00:03 /usr/libexec/udisks2/udisksd
+root           2 4138878  0.0  0.0      0     0 ?        S    06:11:21 00:00:00 [psimon]
+syslog         1 4138959  0.3  0.0 222516  7128 ?        Ssl  06:11:22 00:05:03 /usr/sbin/rsyslogd -n -iNONE
+root           1 4138989  0.0  0.0 392036 12884 ?        Ssl  06:11:22 00:00:00 /usr/sbin/ModemManager
+pcp            1 4139426  0.0  0.0  14944  7692 ?        Ss   06:11:26 00:00:32 /usr/lib/pcp/bin/pmcd -A
+root     4139426 4139429  0.0  0.0  14796  5764 ?        S    06:11:26 00:00:00 /var/lib/pcp/pmdas/root/pmdaroot
+root     4139429 4139430  0.0  0.0  15356  7228 ?        S    06:11:26 00:00:38 /var/lib/pcp/pmdas/proc/pmdaproc -d 3
+root     4139429 4139431  0.0  0.0  14028  5436 ?        S    06:11:26 00:00:00 /var/lib/pcp/pmdas/xfs/pmdaxfs -d 11
+root     4139429 4139432  1.8  0.0  14916  7044 ?        S    06:11:26 00:25:15 /var/lib/pcp/pmdas/linux/pmdalinux
+root     4139429 4139433  0.0  0.0  14092  5704 ?        S    06:11:26 00:00:00 /var/lib/pcp/pmdas/kvm/pmdakvm -d 95
+pcp            1 4139440  0.0  0.0  15564  9404 ?        Ssl  06:11:26 00:00:25 /usr/lib/pcp/bin/pmproxy -F -A
+systemd+       1 4139571  0.0  0.0  91384  8280 ?        Ssl  06:11:26 00:00:09 /usr/lib/systemd/systemd-timesyncd
+pcp            1 4140015  0.0  0.0  14624  7028 ?        S    06:11:28 00:00:00 /usr/bin/pmie -b -m pmie_check -F -P -l /var/log/pcp/pmie/ubuntu/pmie.log -c config.default
+pcp            1 4140022  0.0  0.0  13856  4788 ?        Ss   06:11:28 00:00:00 /usr/lib/pcp/bin/pmpause
+pcp            1 4140099  0.0  0.0  16208  8208 ?        S    06:11:29 00:00:04 /usr/lib/pcp/bin/pmlogger -N -P -d "/var/log/pcp/pmlogger/LOCALHOSTNAME" -r -T24h10m -c config.default -v 100mb -mreexec %Y%m%d.%H.%M
+pcp            1 4140297  0.0  0.0  13856  4840 ?        Ss   06:11:31 00:00:00 /usr/lib/pcp/bin/pmpause
+
+
+Network Dump
+============
+
+bridge link
+-----------
+
+
+ip link show type bridge
+------------------------
+
+6: virbr0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN mode DEFAULT group default qlen 1000
+    link/ether 52:54:00:72:06:28 brd ff:ff:ff:ff:ff:ff
+
+ip neigh
+--------
+
+10.132.239.141 dev ens192 lladdr 5c:ed:8c:9c:29:aa STALE 
+10.132.239.1 dev ens192 lladdr 00:00:00:00:00:60 REACHABLE 
+10.132.239.163 dev ens192 lladdr 00:50:56:af:e4:bc STALE 
+10.132.239.130 dev ens192 lladdr 5c:ed:8c:9c:2b:1d STALE 
+10.132.239.3 dev ens192 lladdr 08:f1:ea:60:48:00 STALE 
+10.132.239.244 dev ens192 lladdr 00:50:56:af:47:21 REACHABLE 
+10.132.239.2 dev ens192 lladdr 08:f1:ea:60:88:00 STALE 
+
+ip addr
+-------
+
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: ens192: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether 00:50:56:a8:3f:7c brd ff:ff:ff:ff:ff:ff
+    altname enp11s0
+    inet 10.132.239.242/24 brd 10.132.239.255 scope global ens192
+       valid_lft forever preferred_lft forever
+    inet6 fe80::250:56ff:fea8:3f7c/64 scope link 
+       valid_lft forever preferred_lft forever
+6: virbr0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default qlen 1000
+    link/ether 52:54:00:72:06:28 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.122.1/24 brd 192.168.122.255 scope global virbr0
+       valid_lft forever preferred_lft forever
+232: ovs-system: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/ether de:55:75:73:45:1b brd ff:ff:ff:ff:ff:ff
+233: br-int: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/ether 9e:6e:35:5b:4d:68 brd ff:ff:ff:ff:ff:ff
+234: br-ex: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/ether 7e:f8:5b:80:3e:41 brd ff:ff:ff:ff:ff:ff
+    inet 172.24.4.1/24 scope global br-ex
+       valid_lft forever preferred_lft forever
+    inet6 fe80::7cf8:5bff:fe80:3e41/64 scope link 
+       valid_lft forever preferred_lft forever
+
+ip route
+--------
+
+default via 10.132.239.1 dev ens192 proto static 
+10.132.239.0/24 dev ens192 proto kernel scope link src 10.132.239.242 
+172.24.4.0/24 dev br-ex proto kernel scope link src 172.24.4.1 
+192.168.122.0/24 dev virbr0 proto kernel scope link src 192.168.122.1 linkdown 
+
+ip -6 route
+-----------
+
+fe80::/64 dev ens192 proto kernel metric 256 pref medium
+fe80::/64 dev br-ex proto kernel metric 256 pref medium
+
+ip netns
+--------
+
+
+
+Open vSwitch Dump
+=================
+
+sudo ovs-vsctl show
+-------------------
+
+16fd281d-2a76-486b-85f2-0834abdc8d25
+    Manager "ptcp:6640:127.0.0.1"
+        is_connected: true
+    Bridge br-int
+        fail_mode: secure
+        datapath_type: system
+        Port patch-br-int-to-provnet-c153ec12-d45a-41b1-9f25-e886c97ada57
+            Interface patch-br-int-to-provnet-c153ec12-d45a-41b1-9f25-e886c97ada57
+                type: patch
+                options: {peer=patch-provnet-c153ec12-d45a-41b1-9f25-e886c97ada57-to-br-int}
+        Port br-int
+            Interface br-int
+                type: internal
+    Bridge br-ex
+        Port br-ex
+            Interface br-ex
+                type: internal
+        Port patch-provnet-c153ec12-d45a-41b1-9f25-e886c97ada57-to-br-int
+            Interface patch-provnet-c153ec12-d45a-41b1-9f25-e886c97ada57-to-br-int
+                type: patch
+                options: {peer=patch-br-int-to-provnet-c153ec12-d45a-41b1-9f25-e886c97ada57}
+    ovs_version: "3.3.9"
+
+sudo ovs-ofctl --protocols=OpenFlow10,OpenFlow11,OpenFlow12,OpenFlow13,OpenFlow14,OpenFlow15 show br-ex
+-------------------------------------------------------------------------------------------------------
+
+OFPT_FEATURES_REPLY (OF1.5) (xid=0x2): dpid:00007ef85b803e41
+n_tables:254, n_buffers:0
+capabilities: FLOW_STATS TABLE_STATS PORT_STATS GROUP_STATS QUEUE_STATS BUNDLES
+OFPST_PORT_DESC reply (OF1.5) (xid=0x3):
+ 1(patch-provnet-c): addr:f6:56:dc:d6:55:e6
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+ LOCAL(br-ex): addr:7e:f8:5b:80:3e:41
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+OFPT_GET_CONFIG_REPLY (OF1.5) (xid=0x5): frags=normal miss_send_len=0
+
+sudo ovs-ofctl --protocols=OpenFlow10,OpenFlow11,OpenFlow12,OpenFlow13,OpenFlow14,OpenFlow15 show br-int
+--------------------------------------------------------------------------------------------------------
+
+OFPT_FEATURES_REPLY (OF1.5) (xid=0x2): dpid:00009e6e355b4d68
+n_tables:254, n_buffers:0
+capabilities: FLOW_STATS TABLE_STATS PORT_STATS GROUP_STATS QUEUE_STATS BUNDLES
+OFPST_PORT_DESC reply (OF1.5) (xid=0x3):
+ 1(patch-br-int-to): addr:16:25:0e:98:61:83
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+ LOCAL(br-int): addr:9e:6e:35:5b:4d:68
+     config:     PORT_DOWN
+     state:      LINK_DOWN
+     speed: 0 Mbps now, 0 Mbps max
+OFPT_GET_CONFIG_REPLY (OF1.5) (xid=0x5): frags=normal miss_send_len=0
+
+sudo ovs-ofctl --protocols=OpenFlow10,OpenFlow11,OpenFlow12,OpenFlow13,OpenFlow14,OpenFlow15 dump-ports-desc br-ex
+------------------------------------------------------------------------------------------------------------------
+
+OFPST_PORT_DESC reply (OF1.5) (xid=0x2):
+ 1(patch-provnet-c): addr:f6:56:dc:d6:55:e6
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+ LOCAL(br-ex): addr:7e:f8:5b:80:3e:41
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+
+sudo ovs-ofctl --protocols=OpenFlow10,OpenFlow11,OpenFlow12,OpenFlow13,OpenFlow14,OpenFlow15 dump-ports-desc br-int
+-------------------------------------------------------------------------------------------------------------------
+
+OFPST_PORT_DESC reply (OF1.5) (xid=0x2):
+ 1(patch-br-int-to): addr:16:25:0e:98:61:83
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+ LOCAL(br-int): addr:9e:6e:35:5b:4d:68
+     config:     PORT_DOWN
+     state:      LINK_DOWN
+     speed: 0 Mbps now, 0 Mbps max
+
+sudo ovs-ofctl --protocols=OpenFlow10,OpenFlow11,OpenFlow12,OpenFlow13,OpenFlow14,OpenFlow15 dump-ports br-ex
+-------------------------------------------------------------------------------------------------------------
+
+OFPST_PORT reply (OF1.5) (xid=0x2): 2 ports
+  port  1: rx pkts=5, bytes=210, drop=?, errs=?, frame=?, over=?, crc=?
+           tx pkts=12, bytes=936, drop=?, errs=?, coll=?
+           duration=362.915s
+  port LOCAL: rx pkts=3, bytes=84, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=12, bytes=936, drop=0, errs=0, coll=0
+           duration=503.036s
+
+sudo ovs-ofctl --protocols=OpenFlow10,OpenFlow11,OpenFlow12,OpenFlow13,OpenFlow14,OpenFlow15 dump-ports br-int
+--------------------------------------------------------------------------------------------------------------
+
+OFPST_PORT reply (OF1.5) (xid=0x2): 2 ports
+  port  1: rx pkts=12, bytes=936, drop=?, errs=?, frame=?, over=?, crc=?
+           tx pkts=5, bytes=210, drop=?, errs=?, coll=?
+           duration=362.962s
+  port LOCAL: rx pkts=0, bytes=0, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=0, bytes=0, drop=0, errs=0, coll=0
+           duration=503.101s
+
+sudo ovs-ofctl --protocols=OpenFlow10,OpenFlow11,OpenFlow12,OpenFlow13,OpenFlow14,OpenFlow15 dump-flows br-ex
+-------------------------------------------------------------------------------------------------------------
+
+OFPST_FLOW reply (OF1.5) (xid=0x2):
+ cookie=0x0, duration=503.126s, table=0, n_packets=17, n_bytes=1146, idle_age=64, priority=0 actions=NORMAL
+
+sudo ovs-ofctl --protocols=OpenFlow10,OpenFlow11,OpenFlow12,OpenFlow13,OpenFlow14,OpenFlow15 dump-flows br-int
+--------------------------------------------------------------------------------------------------------------
+
+OFPST_FLOW reply (OF1.5) (xid=0x2): flags=[more]
+ cookie=0xcde88385, duration=363.022s, table=0, n_packets=0, n_bytes=0, idle_age=363, priority=180,in_port=1,vlan_tci=0x0000/0x1000 actions=conjunction(100,2/2)
+ cookie=0x8782d515, duration=363.022s, table=0, n_packets=12, n_bytes=936, idle_age=64, priority=100,in_port=1,vlan_tci=0x0000/0x1000 actions=set_field:0x8/0xffff->reg13,set_field:0x4->reg11,set_field:0x3->reg12,set_field:0x3->metadata,set_field:0x1->reg14,set_field:0/0xffff0000->reg13,resubmit(,8)
+ cookie=0xcde88385, duration=363.022s, table=0, n_packets=0, n_bytes=0, idle_age=363, priority=180,conj_id=100,in_port=1,vlan_tci=0x0000/0x1000 actions=set_field:0x8/0xffff->reg13,set_field:0x4->reg11,set_field:0x3->reg12,set_field:0x3->metadata,set_field:0x1->reg14,set_field:0/0xffff0000->reg13,set_field:fa:16:3e:6e:6c:41->eth_src,resubmit(,8)
+ cookie=0x8782d515, duration=363.022s, table=0, n_packets=0, n_bytes=0, idle_age=363, priority=100,in_port=1,dl_vlan=0 actions=pop_vlan,set_field:0x8/0xffff->reg13,set_field:0x4->reg11,set_field:0x3->reg12,set_field:0x3->metadata,set_field:0x1->reg14,set_field:0/0xffff0000->reg13,resubmit(,8)
+ cookie=0x0, duration=493.863s, table=0, n_packets=0, n_bytes=0, idle_age=493, priority=0 actions=drop
+ cookie=0xd16f6bed, duration=363.061s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=120,icmp6,reg10=0x10000/0x10000,metadata=0x1,dl_dst=fa:16:3e:26:6f:30,icmp_type=2,icmp_code=0 actions=push:NXM_NX_REG14[],push:NXM_NX_REG15[],pop:NXM_NX_REG14[],pop:NXM_NX_REG15[],resubmit(,35)
+ cookie=0xd16f6bed, duration=363.060s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=120,icmp,reg10=0x10000/0x10000,metadata=0x1,dl_dst=fa:16:3e:26:6f:30,icmp_type=3,icmp_code=4 actions=push:NXM_NX_REG14[],push:NXM_NX_REG15[],pop:NXM_NX_REG14[],pop:NXM_NX_REG15[],resubmit(,35)
+ cookie=0x46cf3315, duration=363.058s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=120,icmp6,reg10=0x10000/0x10000,metadata=0x3,dl_dst=fa:16:3e:6e:6c:41,icmp_type=2,icmp_code=0 actions=push:NXM_NX_REG14[],push:NXM_NX_REG15[],pop:NXM_NX_REG14[],pop:NXM_NX_REG15[],resubmit(,35)
+ cookie=0x46cf3315, duration=363.056s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=120,icmp,reg10=0x10000/0x10000,metadata=0x3,dl_dst=fa:16:3e:6e:6c:41,icmp_type=3,icmp_code=4 actions=push:NXM_NX_REG14[],push:NXM_NX_REG15[],pop:NXM_NX_REG14[],pop:NXM_NX_REG15[],resubmit(,35)
+ cookie=0x1f37d116, duration=363.145s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=105,icmp,reg10=0x10000/0x10000,metadata=0x3,icmp_type=3,icmp_code=4 actions=drop
+ cookie=0x1f37d116, duration=363.145s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=105,icmp6,reg10=0x10000/0x10000,metadata=0x3,icmp_type=2,icmp_code=0 actions=drop
+ cookie=0x1f37d116, duration=363.142s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=105,icmp,reg10=0x10000/0x10000,metadata=0x1,icmp_type=3,icmp_code=4 actions=drop
+ cookie=0x1f37d116, duration=363.142s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=105,icmp6,reg10=0x10000/0x10000,metadata=0x1,icmp_type=2,icmp_code=0 actions=drop
+ cookie=0x5b250032, duration=363.062s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp,reg10=0x10000/0x10000,metadata=0x2,icmp_type=3,icmp_code=4 actions=drop
+ cookie=0x5b250032, duration=363.059s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,reg10=0x10000/0x10000,metadata=0x2,icmp_type=2,icmp_code=0 actions=drop
+ cookie=0xa03c944d, duration=363.061s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,reg10=0x10000/0x10000,reg15=0x2,metadata=0x3,dl_src=fa:16:3e:95:0f:59,icmp_type=2,icmp_code=0 actions=push:NXM_NX_REG14[],push:NXM_NX_REG15[],pop:NXM_NX_REG14[],pop:NXM_NX_REG15[],resubmit(,9)
+ cookie=0x9f96d24e, duration=363.058s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,reg10=0x10000/0x10000,reg15=0x1,metadata=0x1,dl_src=fa:16:3e:8a:3c:08,icmp_type=2,icmp_code=0 actions=push:NXM_NX_REG14[],push:NXM_NX_REG15[],pop:NXM_NX_REG14[],pop:NXM_NX_REG15[],resubmit(,9)
+ cookie=0x9f96d24e, duration=363.058s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp,reg10=0x10000/0x10000,reg15=0x1,metadata=0x1,dl_src=fa:16:3e:8a:3c:08,icmp_type=3,icmp_code=4 actions=push:NXM_NX_REG14[],push:NXM_NX_REG15[],pop:NXM_NX_REG14[],pop:NXM_NX_REG15[],resubmit(,9)
+ cookie=0xa03c944d, duration=363.058s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp,reg10=0x10000/0x10000,reg15=0x2,metadata=0x3,dl_src=fa:16:3e:95:0f:59,icmp_type=3,icmp_code=4 actions=push:NXM_NX_REG14[],push:NXM_NX_REG15[],pop:NXM_NX_REG14[],pop:NXM_NX_REG15[],resubmit(,9)
+ cookie=0x17d1fc43, duration=363.145s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=100,metadata=0x3,dl_src=01:00:00:00:00:00/01:00:00:00:00:00 actions=drop
+ cookie=0x17d1fc43, duration=363.142s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=100,metadata=0x1,dl_src=01:00:00:00:00:00/01:00:00:00:00:00 actions=drop
+ cookie=0xd3a1b35b, duration=363.057s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=100,metadata=0x2,dl_src=01:00:00:00:00:00/01:00:00:00:00:00 actions=drop
+ cookie=0x206dafd8, duration=363.145s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=100,metadata=0x3,vlan_tci=0x1000/0x1000 actions=drop
+ cookie=0x206dafd8, duration=363.142s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=100,metadata=0x1,vlan_tci=0x1000/0x1000 actions=drop
+ cookie=0xd3a1b35b, duration=363.060s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=100,metadata=0x2,vlan_tci=0x1000/0x1000 actions=drop
+ cookie=0xb52da8de, duration=363.060s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=70,reg14=0x2,metadata=0x1 actions=set_field:0x40000000000000000000000000000/0x40000000000000000000000000000->xxreg0,resubmit(,9)
+ cookie=0xc5fba02a, duration=363.056s, table=8, n_packets=5, n_bytes=210, idle_age=347, priority=70,reg14=0x3,metadata=0x3 actions=set_field:0x40000000000000000000000000000/0x40000000000000000000000000000->xxreg0,resubmit(,9)
+ cookie=0x24be3de, duration=363.061s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=55,arp,reg14=0x2,metadata=0x2,dl_dst=fa:16:3e:6e:6c:41 actions=set_field:0xfa163e6e6c410000000000000000/0xffffffffffff0000000000000000->xxreg0,resubmit(,9)
+ cookie=0xb88e39c, duration=363.145s, table=8, n_packets=12, n_bytes=936, idle_age=64, priority=50,metadata=0x3 actions=set_field:0/0x1000->reg10,resubmit(,73),move:NXM_NX_REG10[12]->NXM_NX_XXREG0[111],resubmit(,9)
+ cookie=0xb88e39c, duration=363.142s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=50,metadata=0x1 actions=set_field:0/0x1000->reg10,resubmit(,73),move:NXM_NX_REG10[12]->NXM_NX_XXREG0[111],resubmit(,9)
+ cookie=0x4b91daac, duration=363.057s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=drop
+ cookie=0x7d7b15a1, duration=363.062s, table=8, n_packets=7, n_bytes=490, idle_age=64, priority=50,reg14=0x2,metadata=0x2,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0xfa163e6e6c410000000000000000/0xffffffffffff0000000000000000->xxreg0,resubmit(,9)
+ cookie=0xdb2473f, duration=363.060s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=50,reg14=0x1,metadata=0x2,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0xfa163e266f300000000000000000/0xffffffffffff0000000000000000->xxreg0,resubmit(,9)
+ cookie=0x35cf1385, duration=363.062s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=50,reg14=0x2,metadata=0x2,dl_dst=fa:16:3e:6e:6c:41 actions=check_pkt_larger(1456)->OXM_OF_PKT_REG4[1],set_field:0xfa163e6e6c410000000000000000/0xffffffffffff0000000000000000->xxreg0,resubmit(,9)
+ cookie=0x1b644961, duration=363.055s, table=8, n_packets=0, n_bytes=0, idle_age=363, priority=50,reg14=0x1,metadata=0x2,dl_dst=fa:16:3e:26:6f:30 actions=set_field:0xfa163e266f300000000000000000/0xffffffffffff0000000000000000->xxreg0,resubmit(,9)
+ cookie=0xb886eab9, duration=363.060s, table=9, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x2,ipv6_src=fe80::/10,ipv6_dst=ff00::/8,nw_ttl=255,icmp_type=136,icmp_code=0 actions=push:NXM_NX_XXREG0[],push:NXM_OF_ETH_SRC[],push:NXM_NX_ND_TLL[],push:NXM_NX_ND_TARGET[],pop:NXM_NX_XXREG0[],pop:NXM_OF_ETH_SRC[],set_field:0/0x40->reg10,resubmit(,67),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[2],pop:NXM_OF_ETH_SRC[],pop:NXM_NX_XXREG0[],push:NXM_NX_REG15[],push:NXM_NX_XXREG1[],push:NXM_NX_ND_TARGET[],push:NXM_NX_REG14[],pop:NXM_NX_REG15[],pop:NXM_NX_XXREG1[],push:NXM_OF_ETH_DST[],set_field:0/0x40->reg10,resubmit(,66),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[3],pop:NXM_OF_ETH_DST[],pop:NXM_NX_XXREG1[],pop:NXM_NX_REG15[],resubmit(,10)
+ cookie=0xe78d8402, duration=363.057s, table=9, n_packets=0, n_bytes=0, idle_age=363, priority=110,arp,reg14=0x2,metadata=0x2,arp_spa=172.24.4.0/24,arp_tpa=172.24.4.91,arp_op=1 actions=push:NXM_NX_REG0[],push:NXM_OF_ETH_SRC[],push:NXM_NX_ARP_SHA[],push:NXM_OF_ARP_SPA[],pop:NXM_NX_REG0[],pop:NXM_OF_ETH_SRC[],set_field:0/0x40->reg10,resubmit(,67),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[2],pop:NXM_OF_ETH_SRC[],pop:NXM_NX_REG0[],set_field:0x8/0x8->xreg4,resubmit(,10)
+ cookie=0x29782567, duration=363.055s, table=9, n_packets=0, n_bytes=0, idle_age=363, priority=110,arp,reg14=0x1,metadata=0x2,arp_spa=10.0.0.0/22,arp_tpa=10.0.0.1,arp_op=1 actions=push:NXM_NX_REG0[],push:NXM_OF_ETH_SRC[],push:NXM_NX_ARP_SHA[],push:NXM_OF_ARP_SPA[],pop:NXM_NX_REG0[],pop:NXM_OF_ETH_SRC[],set_field:0/0x40->reg10,resubmit(,67),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[2],pop:NXM_OF_ETH_SRC[],pop:NXM_NX_REG0[],set_field:0x8/0x8->xreg4,resubmit(,10)
+ cookie=0x7ea0206d, duration=363.062s, table=9, n_packets=0, n_bytes=0, idle_age=363, priority=100,arp,metadata=0x2,arp_op=2 actions=push:NXM_NX_REG0[],push:NXM_OF_ETH_SRC[],push:NXM_NX_ARP_SHA[],push:NXM_OF_ARP_SPA[],pop:NXM_NX_REG0[],pop:NXM_OF_ETH_SRC[],set_field:0/0x40->reg10,resubmit(,67),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[2],pop:NXM_OF_ETH_SRC[],pop:NXM_NX_REG0[],set_field:0x8/0x8->xreg4,resubmit(,10)
+ cookie=0xb172d87f, duration=363.062s, table=9, n_packets=0, n_bytes=0, idle_age=363, priority=100,icmp6,metadata=0x2,nw_ttl=255,icmp_type=135,icmp_code=0 actions=push:NXM_NX_XXREG0[],push:NXM_OF_ETH_SRC[],push:NXM_NX_ND_SLL[],push:NXM_NX_IPV6_SRC[],pop:NXM_NX_XXREG0[],pop:NXM_OF_ETH_SRC[],set_field:0/0x40->reg10,resubmit(,67),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[2],pop:NXM_OF_ETH_SRC[],pop:NXM_NX_XXREG0[],push:NXM_NX_REG15[],push:NXM_NX_XXREG1[],push:NXM_NX_IPV6_SRC[],push:NXM_NX_REG14[],pop:NXM_NX_REG15[],pop:NXM_NX_XXREG1[],push:NXM_OF_ETH_DST[],set_field:0/0x40->reg10,resubmit(,66),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[3],pop:NXM_OF_ETH_DST[],pop:NXM_NX_XXREG1[],pop:NXM_NX_REG15[],resubmit(,10)
+ cookie=0xec3562ce, duration=363.059s, table=9, n_packets=0, n_bytes=0, idle_age=363, priority=100,icmp6,metadata=0x2,nw_ttl=255,icmp_type=136,icmp_code=0 actions=push:NXM_NX_XXREG0[],push:NXM_OF_ETH_SRC[],push:NXM_NX_ND_TLL[],push:NXM_NX_ND_TARGET[],pop:NXM_NX_XXREG0[],pop:NXM_OF_ETH_SRC[],set_field:0/0x40->reg10,resubmit(,67),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[2],pop:NXM_OF_ETH_SRC[],pop:NXM_NX_XXREG0[],set_field:0x8/0x8->xreg4,resubmit(,10)
+ cookie=0xca2a0695, duration=363.060s, table=9, n_packets=0, n_bytes=0, idle_age=363, priority=100,arp,reg14=0x2,metadata=0x2,arp_spa=172.24.4.0/24,arp_op=1 actions=push:NXM_NX_REG0[],push:NXM_OF_ETH_SRC[],push:NXM_NX_ARP_SHA[],push:NXM_OF_ARP_SPA[],pop:NXM_NX_REG0[],pop:NXM_OF_ETH_SRC[],set_field:0/0x40->reg10,resubmit(,67),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[2],pop:NXM_OF_ETH_SRC[],pop:NXM_NX_REG0[],push:NXM_NX_REG15[],push:NXM_NX_REG0[],push:NXM_OF_ARP_SPA[],push:NXM_NX_REG14[],pop:NXM_NX_REG15[],pop:NXM_NX_REG0[],push:NXM_OF_ETH_DST[],set_field:0/0x40->reg10,resubmit(,66),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[3],pop:NXM_OF_ETH_DST[],pop:NXM_NX_REG0[],pop:NXM_NX_REG15[],resubmit(,10)
+ cookie=0x1e4ec79, duration=363.060s, table=9, n_packets=0, n_bytes=0, idle_age=363, priority=100,arp,reg14=0x1,metadata=0x2,arp_spa=10.0.0.0/22,arp_op=1 actions=push:NXM_NX_REG0[],push:NXM_OF_ETH_SRC[],push:NXM_NX_ARP_SHA[],push:NXM_OF_ARP_SPA[],pop:NXM_NX_REG0[],pop:NXM_OF_ETH_SRC[],set_field:0/0x40->reg10,resubmit(,67),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[2],pop:NXM_OF_ETH_SRC[],pop:NXM_NX_REG0[],push:NXM_NX_REG15[],push:NXM_NX_REG0[],push:NXM_OF_ARP_SPA[],push:NXM_NX_REG14[],pop:NXM_NX_REG15[],pop:NXM_NX_REG0[],push:NXM_OF_ETH_DST[],set_field:0/0x40->reg10,resubmit(,66),move:NXM_NX_REG10[6]->OXM_OF_PKT_REG4[3],pop:NXM_OF_ETH_DST[],pop:NXM_NX_REG0[],pop:NXM_NX_REG15[],resubmit(,10)
+ cookie=0x3c589ba3, duration=363.145s, table=9, n_packets=0, n_bytes=0, idle_age=363, priority=50,reg0=0x8000/0x8000,metadata=0x3 actions=drop
+ cookie=0x3c589ba3, duration=363.140s, table=9, n_packets=0, n_bytes=0, idle_age=363, priority=50,reg0=0x8000/0x8000,metadata=0x1 actions=drop
+ cookie=0x79df49e0, duration=363.144s, table=9, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,10)
+ cookie=0x79df49e0, duration=363.140s, table=9, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,10)
+ cookie=0xc835cae6, duration=363.056s, table=9, n_packets=7, n_bytes=490, idle_age=64, priority=0,metadata=0x2 actions=set_field:0x4/0x4->xreg4,resubmit(,10)
+ cookie=0x494be2df, duration=363.060s, table=10, n_packets=7, n_bytes=490, idle_age=64, priority=100,reg9=0/0x8,metadata=0x2 actions=resubmit(,79),resubmit(,11)
+ cookie=0x494be2df, duration=363.055s, table=10, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg9=0x4/0x4,metadata=0x2 actions=resubmit(,79),resubmit(,11)
+ cookie=0x6e410dcb, duration=363.058s, table=10, n_packets=0, n_bytes=0, idle_age=363, priority=95,icmp6,metadata=0x2,nw_ttl=255,icmp_type=135,icmp_code=0,nd_sll=00:00:00:00:00:00 actions=resubmit(,11)
+ cookie=0x6e410dcb, duration=363.056s, table=10, n_packets=0, n_bytes=0, idle_age=363, priority=95,icmp6,metadata=0x2,ipv6_src=::,nw_ttl=255,icmp_type=135,icmp_code=0 actions=resubmit(,11)
+ cookie=0xff6e297e, duration=363.056s, table=10, n_packets=0, n_bytes=0, idle_age=363, priority=95,icmp6,metadata=0x2,nw_ttl=255,icmp_type=136,icmp_code=0,nd_tll=00:00:00:00:00:00 actions=push:NXM_NX_XXREG0[],push:NXM_NX_ND_TARGET[],pop:NXM_NX_XXREG0[],controller(userdata=00.00.00.04.00.00.00.00),pop:NXM_NX_XXREG0[],resubmit(,11)
+ cookie=0x3dfaaa8f, duration=363.058s, table=10, n_packets=0, n_bytes=0, idle_age=363, priority=90,icmp6,metadata=0x2,nw_ttl=255,icmp_type=135,icmp_code=0 actions=push:NXM_NX_XXREG0[],push:NXM_OF_ETH_SRC[],push:NXM_NX_ND_SLL[],push:NXM_NX_IPV6_SRC[],pop:NXM_NX_XXREG0[],pop:NXM_OF_ETH_SRC[],controller(userdata=00.00.00.04.00.00.00.00),pop:NXM_OF_ETH_SRC[],pop:NXM_NX_XXREG0[],resubmit(,11)
+ cookie=0x3a136b4, duration=363.055s, table=10, n_packets=0, n_bytes=0, idle_age=363, priority=90,icmp6,metadata=0x2,nw_ttl=255,icmp_type=136,icmp_code=0 actions=push:NXM_NX_XXREG0[],push:NXM_OF_ETH_SRC[],push:NXM_NX_ND_TLL[],push:NXM_NX_ND_TARGET[],pop:NXM_NX_XXREG0[],pop:NXM_OF_ETH_SRC[],controller(userdata=00.00.00.04.00.00.00.00),pop:NXM_OF_ETH_SRC[],pop:NXM_NX_XXREG0[],resubmit(,11)
+ cookie=0x4293f77, duration=363.055s, table=10, n_packets=0, n_bytes=0, idle_age=363, priority=90,arp,metadata=0x2 actions=push:NXM_NX_REG0[],push:NXM_OF_ETH_SRC[],push:NXM_NX_ARP_SHA[],push:NXM_OF_ARP_SPA[],pop:NXM_NX_REG0[],pop:NXM_OF_ETH_SRC[],controller(userdata=00.00.00.01.00.00.00.00),pop:NXM_OF_ETH_SRC[],pop:NXM_NX_REG0[],resubmit(,11)
+ cookie=0x7fb9dccd, duration=363.144s, table=10, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,11)
+ cookie=0x7fb9dccd, duration=363.139s, table=10, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,11)
+ cookie=0xa992a5a8, duration=363.057s, table=10, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=drop
+ cookie=0xec81d3e4, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=150,ipv6,reg9=0x2/0x3,reg14=0x2,metadata=0x2 actions=controller(userdata=00.00.00.14.00.00.00.00.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.01.00.00.00.00.00.00.00.01.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.00.00.00.00.00.00.00.00.02.00.19.00.10.80.00.06.06.fa.16.3e.6e.6c.41.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.80.00.34.10.80.00.36.10.00.00.00.00.00.19.00.18.80.00.34.10.fe.80.00.00.00.00.00.00.f8.16.3e.ff.fe.6e.6c.41.00.19.00.10.00.01.3a.01.ff.00.00.00.00.00.00.00.00.19.00.10.80.00.3a.01.02.00.00.00.00.00.00.00.00.19.00.10.80.00.3c.01.00.00.00.00.00.00.00.00.ff.ff.00.28.00.00.23.20.00.25.00.00.00.00.00.00.00.03.00.10.00.00.00.15.00.00.00.00.00.00.05.a2.00.04.00.04.00.00.00.00.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.08.00.00.00)
+ cookie=0xf01d3944, duration=363.059s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=150,ip,reg9=0x2/0x3,reg14=0x2,metadata=0x2 actions=controller(userdata=00.00.00.0e.00.00.00.00.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.01.00.00.00.00.00.00.00.01.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.00.00.00.00.00.00.00.00.02.00.19.00.10.80.00.06.06.fa.16.3e.6e.6c.41.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.80.00.16.04.80.00.18.04.00.00.00.00.00.19.00.10.80.00.16.04.ac.18.04.5b.00.00.00.00.00.19.00.10.00.01.3a.01.ff.00.00.00.00.00.00.00.00.19.00.10.80.00.26.01.03.00.00.00.00.00.00.00.00.19.00.10.80.00.28.01.04.00.00.00.00.00.00.00.ff.ff.00.28.00.00.23.20.00.25.00.00.00.00.00.00.00.03.00.0e.00.00.00.0d.00.00.00.00.05.a2.00.00.00.04.00.04.00.00.00.00.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.08.00.00.00)
+ cookie=0x89474e52, duration=363.055s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=120,ip,reg14=0x2,metadata=0x2,nw_src=172.24.4.91 actions=resubmit(,12)
+ cookie=0x342873f5, duration=363.062s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,metadata=0x2,nw_dst=127.0.0.0/8 actions=drop
+ cookie=0x342873f5, duration=363.062s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,metadata=0x2,nw_dst=0.0.0.0/8 actions=drop
+ cookie=0x63ef62e8, duration=363.062s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg9=0/0x1,metadata=0x2,nw_src=172.24.4.91 actions=drop
+ cookie=0x4af05325, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg9=0/0x1,metadata=0x2,nw_src=10.0.0.1 actions=drop
+ cookie=0x63ef62e8, duration=363.057s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg9=0/0x1,metadata=0x2,nw_src=172.24.4.255 actions=drop
+ cookie=0x4af05325, duration=363.055s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg9=0/0x1,metadata=0x2,nw_src=10.0.3.255 actions=drop
+ cookie=0x342873f5, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,metadata=0x2,nw_src=224.0.0.0/4 actions=drop
+ cookie=0x342873f5, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,metadata=0x2,nw_src=255.255.255.255 actions=drop
+ cookie=0x342873f5, duration=363.058s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,metadata=0x2,nw_src=127.0.0.0/8 actions=drop
+ cookie=0x342873f5, duration=363.055s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,metadata=0x2,nw_src=0.0.0.0/8 actions=drop
+ cookie=0xc0073747, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=91,arp,reg14=0x2,metadata=0x2,arp_tpa=172.24.4.91,arp_op=1 actions=drop
+ cookie=0x884921a8, duration=363.055s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=92,arp,reg14=0x2,metadata=0x2,arp_tpa=172.24.4.91,arp_op=1 actions=move:NXM_OF_ETH_SRC[]->NXM_OF_ETH_DST[],move:NXM_NX_XXREG0[64..111]->NXM_OF_ETH_SRC[],set_field:2->arp_op,move:NXM_NX_ARP_SHA[]->NXM_NX_ARP_THA[],move:NXM_NX_XXREG0[64..111]->NXM_NX_ARP_SHA[],push:NXM_OF_ARP_SPA[],push:NXM_OF_ARP_TPA[],pop:NXM_OF_ARP_SPA[],pop:NXM_OF_ARP_TPA[],move:NXM_NX_REG14[]->NXM_NX_REG15[],set_field:0x1/0x1->reg10,resubmit(,37)
+ cookie=0x2ea0f03a, duration=363.062s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=90,icmp,metadata=0x2,nw_dst=10.0.0.1,icmp_type=8,icmp_code=0 actions=push:NXM_OF_IP_SRC[],push:NXM_OF_IP_DST[],pop:NXM_OF_IP_SRC[],pop:NXM_OF_IP_DST[],set_field:255->nw_ttl,set_field:0->icmp_type,set_field:0x1/0x1->reg10,resubmit(,12)
+ cookie=0x56195461, duration=363.056s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=90,icmp,metadata=0x2,nw_dst=172.24.4.91,icmp_type=8,icmp_code=0 actions=push:NXM_OF_IP_SRC[],push:NXM_OF_IP_DST[],pop:NXM_OF_IP_SRC[],pop:NXM_OF_IP_DST[],set_field:255->nw_ttl,set_field:0->icmp_type,set_field:0x1/0x1->reg10,resubmit(,12)
+ cookie=0x8cf58f31, duration=363.062s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=90,arp,metadata=0x2,arp_tpa=172.24.4.91,arp_op=1 actions=move:NXM_OF_ETH_SRC[]->NXM_OF_ETH_DST[],move:NXM_NX_XXREG0[64..111]->NXM_OF_ETH_SRC[],set_field:2->arp_op,move:NXM_NX_ARP_SHA[]->NXM_NX_ARP_THA[],move:NXM_NX_XXREG0[64..111]->NXM_NX_ARP_SHA[],push:NXM_OF_ARP_SPA[],push:NXM_OF_ARP_TPA[],pop:NXM_OF_ARP_SPA[],pop:NXM_OF_ARP_TPA[],move:NXM_NX_REG14[]->NXM_NX_REG15[],set_field:0x1/0x1->reg10,resubmit(,37)
+ cookie=0x11d78d78, duration=363.061s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=90,icmp6,metadata=0x2,ipv6_dst=fe80::f816:3eff:fe6e:6c41,icmp_type=128,icmp_code=0 actions=push:NXM_NX_IPV6_SRC[],push:NXM_NX_IPV6_DST[],pop:NXM_NX_IPV6_SRC[],pop:NXM_NX_IPV6_DST[],set_field:255->nw_ttl,set_field:129->icmpv6_type,set_field:0x1/0x1->reg10,resubmit(,12)
+ cookie=0xa4444485, duration=363.055s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=90,icmp6,metadata=0x2,ipv6_dst=fe80::f816:3eff:fe26:6f30,icmp_type=128,icmp_code=0 actions=push:NXM_NX_IPV6_SRC[],push:NXM_NX_IPV6_DST[],pop:NXM_NX_IPV6_SRC[],pop:NXM_NX_IPV6_DST[],set_field:255->nw_ttl,set_field:129->icmpv6_type,set_field:0x1/0x1->reg10,resubmit(,12)
+ cookie=0x5fc5c79b, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=90,icmp6,reg14=0x1,metadata=0x2,ipv6_dst=ff02::1:ff26:6f30,nw_ttl=255,icmp_type=135,icmp_code=0,nd_target=fe80::f816:3eff:fe26:6f30 actions=controller(userdata=00.00.00.0c.00.00.00.00.00.1c.00.18.00.30.00.40.00.00.00.00.00.01.de.10.80.00.08.06.00.00.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.80.00.3e.10.80.00.34.10.00.00.00.00.00.1c.00.18.00.30.00.40.00.00.00.00.00.01.de.10.80.00.42.06.00.00.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.00.01.1c.04.00.01.1e.04.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0xfb2201a9, duration=363.059s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=90,icmp6,reg14=0x2,metadata=0x2,ipv6_dst=fe80::f816:3eff:fe6e:6c41,nw_ttl=255,icmp_type=135,icmp_code=0,nd_target=fe80::f816:3eff:fe6e:6c41 actions=controller(userdata=00.00.00.0c.00.00.00.00.00.1c.00.18.00.30.00.40.00.00.00.00.00.01.de.10.80.00.08.06.00.00.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.80.00.3e.10.80.00.34.10.00.00.00.00.00.1c.00.18.00.30.00.40.00.00.00.00.00.01.de.10.80.00.42.06.00.00.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.00.01.1c.04.00.01.1e.04.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x5fc5c79b, duration=363.058s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=90,icmp6,reg14=0x1,metadata=0x2,ipv6_dst=fe80::f816:3eff:fe26:6f30,nw_ttl=255,icmp_type=135,icmp_code=0,nd_target=fe80::f816:3eff:fe26:6f30 actions=controller(userdata=00.00.00.0c.00.00.00.00.00.1c.00.18.00.30.00.40.00.00.00.00.00.01.de.10.80.00.08.06.00.00.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.80.00.3e.10.80.00.34.10.00.00.00.00.00.1c.00.18.00.30.00.40.00.00.00.00.00.01.de.10.80.00.42.06.00.00.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.00.01.1c.04.00.01.1e.04.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0xfb2201a9, duration=363.056s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=90,icmp6,reg14=0x2,metadata=0x2,ipv6_dst=ff02::1:ff6e:6c41,nw_ttl=255,icmp_type=135,icmp_code=0,nd_target=fe80::f816:3eff:fe6e:6c41 actions=controller(userdata=00.00.00.0c.00.00.00.00.00.1c.00.18.00.30.00.40.00.00.00.00.00.01.de.10.80.00.08.06.00.00.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.80.00.3e.10.80.00.34.10.00.00.00.00.00.1c.00.18.00.30.00.40.00.00.00.00.00.01.de.10.80.00.42.06.00.00.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.00.01.1c.04.00.01.1e.04.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x9fb83a56, duration=363.058s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=90,arp,reg14=0x2,metadata=0x2,arp_spa=172.24.4.0/24,arp_tpa=172.24.4.91,arp_op=1 actions=move:NXM_OF_ETH_SRC[]->NXM_OF_ETH_DST[],move:NXM_NX_XXREG0[64..111]->NXM_OF_ETH_SRC[],set_field:2->arp_op,move:NXM_NX_ARP_SHA[]->NXM_NX_ARP_THA[],move:NXM_NX_XXREG0[64..111]->NXM_NX_ARP_SHA[],push:NXM_OF_ARP_SPA[],push:NXM_OF_ARP_TPA[],pop:NXM_OF_ARP_SPA[],pop:NXM_OF_ARP_TPA[],move:NXM_NX_REG14[]->NXM_NX_REG15[],set_field:0x1/0x1->reg10,resubmit(,37)
+ cookie=0x1343883c, duration=363.058s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=90,arp,reg14=0x1,metadata=0x2,arp_spa=10.0.0.0/22,arp_tpa=10.0.0.1,arp_op=1 actions=move:NXM_OF_ETH_SRC[]->NXM_OF_ETH_DST[],move:NXM_NX_XXREG0[64..111]->NXM_OF_ETH_SRC[],set_field:2->arp_op,move:NXM_NX_ARP_SHA[]->NXM_NX_ARP_THA[],move:NXM_NX_XXREG0[64..111]->NXM_NX_ARP_SHA[],push:NXM_OF_ARP_SPA[],push:NXM_OF_ARP_TPA[],pop:NXM_OF_ARP_SPA[],pop:NXM_OF_ARP_TPA[],move:NXM_NX_REG14[]->NXM_NX_REG15[],set_field:0x1/0x1->reg10,resubmit(,37)
+ cookie=0x17dc21b6, duration=363.062s, table=11, n_packets=7, n_bytes=490, idle_age=64, priority=84,icmp6,metadata=0x2,nw_ttl=255,icmp_type=133,icmp_code=0 actions=resubmit(,12)
+ cookie=0x1313585e, duration=363.058s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=85,icmp6,metadata=0x2,nw_ttl=255,icmp_type=136,icmp_code=0 actions=drop
+ cookie=0x17dc21b6, duration=363.057s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=84,icmp6,metadata=0x2,nw_ttl=255,icmp_type=134,icmp_code=0 actions=resubmit(,12)
+ cookie=0x1313585e, duration=363.055s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=85,icmp6,metadata=0x2,nw_ttl=255,icmp_type=135,icmp_code=0 actions=drop
+ cookie=0x1313585e, duration=363.059s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=85,arp,metadata=0x2 actions=drop
+ cookie=0x7754df7a, duration=363.062s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff02:: actions=drop
+ cookie=0x7754df7a, duration=363.062s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff09:: actions=drop
+ cookie=0x7754df7a, duration=363.062s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff0a:: actions=drop
+ cookie=0x7754df7a, duration=363.061s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff05:: actions=drop
+ cookie=0x7754df7a, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff0b:: actions=drop
+ cookie=0x7754df7a, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff01:: actions=drop
+ cookie=0x7754df7a, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff0e:: actions=drop
+ cookie=0x7754df7a, duration=363.059s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff0f:: actions=drop
+ cookie=0x7754df7a, duration=363.059s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff04:: actions=drop
+ cookie=0x7754df7a, duration=363.058s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff00:: actions=drop
+ cookie=0x7754df7a, duration=363.058s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff0c:: actions=drop
+ cookie=0x7754df7a, duration=363.058s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff08:: actions=drop
+ cookie=0x7754df7a, duration=363.058s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff07:: actions=drop
+ cookie=0xb682aa7c, duration=363.057s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=60,ipv6,metadata=0x2,ipv6_dst=fe80::f816:3eff:fe6e:6c41 actions=drop
+ cookie=0x7754df7a, duration=363.057s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff0d:: actions=drop
+ cookie=0x4e5644e8, duration=363.056s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=60,ipv6,metadata=0x2,ipv6_dst=fe80::f816:3eff:fe26:6f30 actions=drop
+ cookie=0x7754df7a, duration=363.056s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff03:: actions=drop
+ cookie=0x7754df7a, duration=363.055s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=83,ipv6,metadata=0x2,ipv6_dst=ff06:: actions=drop
+ cookie=0xf5423aee, duration=363.062s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=82,ip,metadata=0x2,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00,nw_dst=224.0.0.0/4 actions=drop
+ cookie=0xf5423aee, duration=363.055s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=82,ipv6,metadata=0x2,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff00::/8 actions=drop
+ cookie=0x752ff133, duration=363.061s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=60,ip,metadata=0x2,nw_dst=10.0.0.1 actions=drop
+ cookie=0x34a319e6, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=50,metadata=0x2,dl_dst=ff:ff:ff:ff:ff:ff actions=drop
+ cookie=0x2df687c4, duration=363.062s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=32,ip,metadata=0x2,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00,nw_dst=224.0.0.0/4,nw_ttl=0,nw_frag=not_later actions=drop
+ cookie=0x2df687c4, duration=363.055s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=32,ip,metadata=0x2,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00,nw_dst=224.0.0.0/4,nw_ttl=1,nw_frag=not_later actions=drop
+ cookie=0x2df687c4, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=32,ipv6,metadata=0x2,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff00::/8,nw_ttl=1,nw_frag=not_later actions=drop
+ cookie=0x2df687c4, duration=363.056s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=32,ipv6,metadata=0x2,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff00::/8,nw_ttl=0,nw_frag=not_later actions=drop
+ cookie=0xb62cb62f, duration=363.061s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=31,ip,reg14=0x2,metadata=0x2,nw_src=172.24.4.0/24,nw_ttl=0,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.19.00.10.80.00.26.01.0b.00.00.00.00.00.00.00.00.19.00.10.80.00.28.01.00.00.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.0e.04.00.20.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.10.04.00.20.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.0e.04.00.20.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.10.04.00.20.00.00.00.00.00.00.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.02.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0xb62cb62f, duration=363.058s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=31,ip,reg14=0x2,metadata=0x2,nw_src=172.24.4.0/24,nw_ttl=1,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.19.00.10.80.00.26.01.0b.00.00.00.00.00.00.00.00.19.00.10.80.00.28.01.00.00.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.0e.04.00.20.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.10.04.00.20.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.0e.04.00.20.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.10.04.00.20.00.00.00.00.00.00.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.02.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x6366272c, duration=363.058s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=31,ip,reg14=0x1,metadata=0x2,nw_src=10.0.0.0/22,nw_ttl=0,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.19.00.10.80.00.26.01.0b.00.00.00.00.00.00.00.00.19.00.10.80.00.28.01.00.00.00.00.00.00.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.80.00.16.04.80.00.18.04.00.00.00.00.00.19.00.10.80.00.16.04.0a.00.00.01.00.00.00.00.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.01.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x6366272c, duration=363.057s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=31,ip,reg14=0x1,metadata=0x2,nw_src=10.0.0.0/22,nw_ttl=1,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.19.00.10.80.00.26.01.0b.00.00.00.00.00.00.00.00.19.00.10.80.00.28.01.00.00.00.00.00.00.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.80.00.16.04.80.00.18.04.00.00.00.00.00.19.00.10.80.00.16.04.0a.00.00.01.00.00.00.00.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.01.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x4c4e3964, duration=363.062s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=30,ip,reg14=0x2,metadata=0x2,nw_ttl=1,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.19.00.10.80.00.26.01.0b.00.00.00.00.00.00.00.00.19.00.10.80.00.28.01.00.00.00.00.00.00.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.80.00.16.04.80.00.18.04.00.00.00.00.00.19.00.10.80.00.16.04.ac.18.04.5b.00.00.00.00.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.02.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x705853e8, duration=363.061s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=30,ipv6,reg14=0x2,metadata=0x2,nw_ttl=1,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.80.00.34.10.80.00.36.10.00.00.00.00.00.19.00.18.80.00.34.10.fe.80.00.00.00.00.00.00.f8.16.3e.ff.fe.6e.6c.41.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.80.00.3a.01.03.00.00.00.00.00.00.00.00.19.00.10.80.00.3c.01.00.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.02.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x25d4e859, duration=363.060s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=30,ipv6,reg14=0x1,metadata=0x2,nw_ttl=1,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.80.00.34.10.80.00.36.10.00.00.00.00.00.19.00.18.80.00.34.10.fe.80.00.00.00.00.00.00.f8.16.3e.ff.fe.26.6f.30.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.80.00.3a.01.03.00.00.00.00.00.00.00.00.19.00.10.80.00.3c.01.00.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.01.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x4c4e3964, duration=363.059s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=30,ip,reg14=0x2,metadata=0x2,nw_ttl=0,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.19.00.10.80.00.26.01.0b.00.00.00.00.00.00.00.00.19.00.10.80.00.28.01.00.00.00.00.00.00.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.80.00.16.04.80.00.18.04.00.00.00.00.00.19.00.10.80.00.16.04.ac.18.04.5b.00.00.00.00.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.02.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x8fb35eff, duration=363.057s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=30,ip,reg14=0x1,metadata=0x2,nw_ttl=0,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.19.00.10.80.00.26.01.0b.00.00.00.00.00.00.00.00.19.00.10.80.00.28.01.00.00.00.00.00.00.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.80.00.16.04.80.00.18.04.00.00.00.00.00.19.00.10.80.00.16.04.0a.00.00.01.00.00.00.00.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.01.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x705853e8, duration=363.057s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=30,ipv6,reg14=0x2,metadata=0x2,nw_ttl=0,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.80.00.34.10.80.00.36.10.00.00.00.00.00.19.00.18.80.00.34.10.fe.80.00.00.00.00.00.00.f8.16.3e.ff.fe.6e.6c.41.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.80.00.3a.01.03.00.00.00.00.00.00.00.00.19.00.10.80.00.3c.01.00.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.02.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x8fb35eff, duration=363.056s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=30,ip,reg14=0x1,metadata=0x2,nw_ttl=1,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.19.00.10.80.00.26.01.0b.00.00.00.00.00.00.00.00.19.00.10.80.00.28.01.00.00.00.00.00.00.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.80.00.16.04.80.00.18.04.00.00.00.00.00.19.00.10.80.00.16.04.0a.00.00.01.00.00.00.00.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.01.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x25d4e859, duration=363.056s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=30,ipv6,reg14=0x1,metadata=0x2,nw_ttl=0,nw_frag=not_later actions=controller(userdata=00.00.00.0a.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1b.00.00.00.00.02.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.04.06.00.30.00.00.00.00.00.00.ff.ff.00.18.00.00.23.20.00.1c.00.00.00.00.02.06.00.30.00.00.00.00.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.80.00.34.10.80.00.36.10.00.00.00.00.00.19.00.18.80.00.34.10.fe.80.00.00.00.00.00.00.f8.16.3e.ff.fe.26.6f.30.00.19.00.10.00.01.3a.01.fe.00.00.00.00.00.00.00.00.19.00.10.80.00.3a.01.03.00.00.00.00.00.00.00.00.19.00.10.80.00.3c.01.00.00.00.00.00.00.00.00.00.19.00.10.00.01.1e.04.00.00.00.01.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0xedc7706e, duration=363.059s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=29,ipv6,metadata=0x2,nw_ttl=1 actions=drop
+ cookie=0xedc7706e, duration=363.057s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=29,ip,metadata=0x2,nw_ttl=1 actions=drop
+ cookie=0xedc7706e, duration=363.056s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=29,ipv6,metadata=0x2,nw_ttl=0 actions=drop
+ cookie=0xedc7706e, duration=363.055s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=29,ip,metadata=0x2,nw_ttl=0 actions=drop
+ cookie=0xe4667115, duration=363.142s, table=11, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,12)
+ cookie=0xe4667115, duration=363.139s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,12)
+ cookie=0xd2a745a7, duration=363.055s, table=11, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=resubmit(,12)
+ cookie=0xb68edf13, duration=363.143s, table=12, n_packets=0, n_bytes=0, idle_age=363, priority=110,metadata=0x3,dl_dst=b2:96:3e:60:65:17 actions=resubmit(,13)
+ cookie=0xb68edf13, duration=363.139s, table=12, n_packets=0, n_bytes=0, idle_age=363, priority=110,metadata=0x1,dl_dst=b2:96:3e:60:65:17 actions=resubmit(,13)
+ cookie=0xa5c06b05, duration=363.058s, table=12, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg14=0x2,metadata=0x2,nw_dst=172.24.4.91 actions=ct(table=13,zone=NXM_NX_REG12[0..15],nat)
+ cookie=0xbe8a925b, duration=363.142s, table=12, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,13)
+ cookie=0xbe8a925b, duration=363.139s, table=12, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,13)
+ cookie=0xd5e5f851, duration=363.056s, table=12, n_packets=7, n_bytes=490, idle_age=64, priority=0,metadata=0x2 actions=resubmit(,13)
+ cookie=0x25f4a10b, duration=363.145s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp,reg10=0x10000/0x10000,metadata=0x3,icmp_type=3,icmp_code=4 actions=resubmit(,14)
+ cookie=0x25f4a10b, duration=363.145s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,reg10=0x10000/0x10000,metadata=0x3,icmp_type=2,icmp_code=0 actions=resubmit(,14)
+ cookie=0x25f4a10b, duration=363.142s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp,reg10=0x10000/0x10000,metadata=0x1,icmp_type=3,icmp_code=4 actions=resubmit(,14)
+ cookie=0x25f4a10b, duration=363.142s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,reg10=0x10000/0x10000,metadata=0x1,icmp_type=2,icmp_code=0 actions=resubmit(,14)
+ cookie=0x590fa9d8, duration=363.145s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,reg0=0x10000/0x10000,metadata=0x3 actions=resubmit(,14)
+ cookie=0x590fa9d8, duration=363.140s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,reg0=0x10000/0x10000,metadata=0x1 actions=resubmit(,14)
+ cookie=0x6e60d66e, duration=363.144s, table=13, n_packets=17, n_bytes=1146, idle_age=64, priority=110,metadata=0x3,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=resubmit(,14)
+ cookie=0x6e60d66e, duration=363.140s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,metadata=0x1,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=resubmit(,14)
+ cookie=0x8870f8fc, duration=363.144s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,metadata=0x3,dl_dst=b2:96:3e:60:65:17 actions=resubmit(,14)
+ cookie=0x8870f8fc, duration=363.139s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,metadata=0x1,dl_dst=b2:96:3e:60:65:17 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.142s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,nw_ttl=255,icmp_type=136,icmp_code=0 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.142s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,nw_ttl=255,icmp_type=135,icmp_code=0 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.142s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,nw_ttl=255,icmp_type=133,icmp_code=0 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.142s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,nw_ttl=255,icmp_type=134,icmp_code=0 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.138s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,nw_ttl=255,icmp_type=136,icmp_code=0 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.138s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,nw_ttl=255,icmp_type=135,icmp_code=0 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.138s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,nw_ttl=255,icmp_type=133,icmp_code=0 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.138s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,nw_ttl=255,icmp_type=134,icmp_code=0 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.142s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::16,icmp_type=143 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.138s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::16,icmp_type=143 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.142s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=130 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.142s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=131 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.142s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=132 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.138s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=130 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.138s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=131 actions=resubmit(,14)
+ cookie=0xfe819cd3, duration=363.138s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=132 actions=resubmit(,14)
+ cookie=0xa5cd0961, duration=363.059s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,ipv6,reg14=0x1,metadata=0x3 actions=resubmit(,14)
+ cookie=0xf65e0819, duration=363.057s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,ipv6,reg14=0x2,metadata=0x1 actions=resubmit(,14)
+ cookie=0xa5cd0961, duration=363.056s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg14=0x1,metadata=0x3 actions=resubmit(,14)
+ cookie=0xc3c0e97f, duration=363.055s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,ipv6,reg14=0x3,metadata=0x3 actions=resubmit(,14)
+ cookie=0xf65e0819, duration=363.055s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg14=0x2,metadata=0x1 actions=resubmit(,14)
+ cookie=0xc3c0e97f, duration=363.055s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg14=0x3,metadata=0x3 actions=resubmit(,14)
+ cookie=0x74395a7b, duration=363.144s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x3 actions=resubmit(,14)
+ cookie=0x74395a7b, duration=363.140s, table=13, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,14)
+ cookie=0xdd3aabb4, duration=363.059s, table=13, n_packets=7, n_bytes=490, idle_age=64, priority=0,metadata=0x2 actions=resubmit(,14)
+ cookie=0x85d33802, duration=363.144s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=115,ipv6,reg0=0x4/0x4,metadata=0x3,nw_frag=yes actions=set_field:0x80000000000000000000000000000/0x80000000000000000000000000000->xxreg0,ct(table=15,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0x85d33802, duration=363.144s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=115,ip,reg0=0x4/0x4,metadata=0x3,nw_frag=yes actions=set_field:0x80000000000000000000000000000/0x80000000000000000000000000000->xxreg0,ct(table=15,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0x85d33802, duration=363.139s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=115,ipv6,reg0=0x4/0x4,metadata=0x1,nw_frag=yes actions=set_field:0x80000000000000000000000000000/0x80000000000000000000000000000->xxreg0,ct(table=15,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0x85d33802, duration=363.139s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=115,ip,reg0=0x4/0x4,metadata=0x1,nw_frag=yes actions=set_field:0x80000000000000000000000000000/0x80000000000000000000000000000->xxreg0,ct(table=15,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0xb815fd06, duration=363.143s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=110,ipv6,reg0=0x4/0x4,metadata=0x3 actions=ct(table=15,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0xb815fd06, duration=363.142s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg0=0x4/0x4,metadata=0x3 actions=ct(table=15,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0xb815fd06, duration=363.139s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=110,ipv6,reg0=0x4/0x4,metadata=0x1 actions=ct(table=15,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0xb815fd06, duration=363.139s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg0=0x4/0x4,metadata=0x1 actions=ct(table=15,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0xc2fe3151, duration=363.142s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x1/0x1,metadata=0x3 actions=ct(table=15,zone=NXM_NX_REG13[0..15])
+ cookie=0xc2fe3151, duration=363.142s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x1/0x1,metadata=0x3 actions=ct(table=15,zone=NXM_NX_REG13[0..15])
+ cookie=0xc2fe3151, duration=363.139s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x1/0x1,metadata=0x1 actions=ct(table=15,zone=NXM_NX_REG13[0..15])
+ cookie=0xc2fe3151, duration=363.139s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x1/0x1,metadata=0x1 actions=ct(table=15,zone=NXM_NX_REG13[0..15])
+ cookie=0xbcb6cdbb, duration=363.142s, table=14, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,15)
+ cookie=0xbcb6cdbb, duration=363.139s, table=14, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,15)
+ cookie=0xc1a9b744, duration=363.056s, table=14, n_packets=7, n_bytes=490, idle_age=64, priority=0,metadata=0x2 actions=resubmit(,15)
+ cookie=0x25559dc, duration=363.145s, table=15, n_packets=17, n_bytes=1146, idle_age=64, priority=65535,metadata=0x3 actions=resubmit(,16)
+ cookie=0x25559dc, duration=363.142s, table=15, n_packets=0, n_bytes=0, idle_age=363, priority=65535,metadata=0x1 actions=resubmit(,16)
+ cookie=0xe66c32, duration=363.059s, table=15, n_packets=7, n_bytes=490, idle_age=64, priority=0,metadata=0x2 actions=resubmit(,16)
+ cookie=0x54e91d94, duration=363.145s, table=16, n_packets=17, n_bytes=1146, idle_age=64, priority=65535,metadata=0x3 actions=resubmit(,17)
+ cookie=0x54e91d94, duration=363.140s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65535,metadata=0x1 actions=resubmit(,17)
+ cookie=0xc2ddd07, duration=363.056s, table=16, n_packets=7, n_bytes=490, idle_age=64, priority=0,metadata=0x2 actions=resubmit(,17)
+ cookie=0x53943863, duration=363.146s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=136,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.146s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=135,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.146s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=134,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.146s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=133,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.141s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=136,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.141s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=135,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.141s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=134,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.141s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=133,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.146s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::16,icmp_type=143 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.141s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::16,icmp_type=143 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.146s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=130 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.146s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=131 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.146s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=132 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.141s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=130 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.141s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=131 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0x53943863, duration=363.141s, table=16, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=132 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,17)
+ cookie=0xaa0d609f, duration=363.144s, table=17, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,18)
+ cookie=0xaa0d609f, duration=363.140s, table=17, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,18)
+ cookie=0x69d070e6, duration=363.062s, table=17, n_packets=7, n_bytes=490, idle_age=64, priority=0,metadata=0x2 actions=resubmit(,18)
+ cookie=0xfd0cee0c, duration=363.143s, table=18, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,19)
+ cookie=0xfd0cee0c, duration=363.139s, table=18, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,19)
+ cookie=0x178eba04, duration=363.058s, table=18, n_packets=7, n_bytes=490, idle_age=64, priority=0,metadata=0x2 actions=resubmit(,19)
+ cookie=0xd4cebcd6, duration=363.143s, table=19, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,20)
+ cookie=0xd4cebcd6, duration=363.140s, table=19, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,20)
+ cookie=0x128a02e4, duration=363.062s, table=19, n_packets=7, n_bytes=490, idle_age=64, priority=0,metadata=0x2 actions=resubmit(,20)
+ cookie=0x3fae9596, duration=363.146s, table=20, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,21)
+ cookie=0x3fae9596, duration=363.141s, table=20, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,21)
+ cookie=0x99abf19d, duration=363.059s, table=20, n_packets=7, n_bytes=490, idle_age=64, priority=0,metadata=0x2 actions=set_field:0/0xffffffff->xxreg1,resubmit(,21)
+ cookie=0xe3f9e092, duration=363.063s, table=21, n_packets=7, n_bytes=490, idle_age=64, priority=10550,icmp6,metadata=0x2,nw_ttl=255,icmp_type=133,icmp_code=0 actions=drop
+ cookie=0xe3f9e092, duration=363.062s, table=21, n_packets=0, n_bytes=0, idle_age=363, priority=10550,icmp6,metadata=0x2,nw_ttl=255,icmp_type=134,icmp_code=0 actions=drop
+ cookie=0xf8779073, duration=363.059s, table=21, n_packets=0, n_bytes=0, idle_age=363, priority=194,ipv6,reg14=0x1,metadata=0x2,ipv6_dst=fe80::/64 actions=dec_ttl(),set_field:0/0xffff00000000->xreg4,move:NXM_NX_IPV6_DST[]->NXM_NX_XXREG0[],set_field:0xfe80000000000000f8163efffe266f30->xxreg1,set_field:fa:16:3e:26:6f:30->eth_src,set_field:0x1->reg15,set_field:0x1/0x1->reg10,resubmit(,22)
+ cookie=0x7c6058ee, duration=363.059s, table=21, n_packets=0, n_bytes=0, idle_age=363, priority=194,ipv6,reg14=0x2,metadata=0x2,ipv6_dst=fe80::/64 actions=dec_ttl(),set_field:0/0xffff00000000->xreg4,move:NXM_NX_IPV6_DST[]->NXM_NX_XXREG0[],set_field:0xfe80000000000000f8163efffe6e6c41->xxreg1,set_field:fa:16:3e:6e:6c:41->eth_src,set_field:0x2->reg15,set_field:0x1/0x1->reg10,resubmit(,22)
+ cookie=0xad1aa118, duration=363.061s, table=21, n_packets=0, n_bytes=0, idle_age=363, priority=74,ip,metadata=0x2,nw_dst=172.24.4.0/24 actions=dec_ttl(),set_field:0/0xffff00000000->xreg4,move:NXM_OF_IP_DST[]->NXM_NX_XXREG0[96..127],set_field:0xac18045b0000000000000000/0xffffffff0000000000000000->xxreg0,set_field:fa:16:3e:6e:6c:41->eth_src,set_field:0x2->reg15,set_field:0x1/0x1->reg10,resubmit(,22)
+ cookie=0xe8a45afd, duration=363.063s, table=21, n_packets=0, n_bytes=0, idle_age=363, priority=68,ip,metadata=0x2,nw_dst=10.0.0.0/22 actions=dec_ttl(),set_field:0/0xffff00000000->xreg4,move:NXM_OF_IP_DST[]->NXM_NX_XXREG0[96..127],set_field:0xa0000010000000000000000/0xffffffff0000000000000000->xxreg0,set_field:fa:16:3e:26:6f:30->eth_src,set_field:0x1->reg15,set_field:0x1/0x1->reg10,resubmit(,22)
+ cookie=0x756bfa78, duration=363.059s, table=21, n_packets=0, n_bytes=0, idle_age=363, priority=1,ip,reg7=0,metadata=0x2 actions=dec_ttl(),set_field:0/0xffff00000000->xreg4,set_field:0xac180401000000000000000000000000/0xffffffff000000000000000000000000->xxreg0,set_field:0xac18045b0000000000000000/0xffffffff0000000000000000->xxreg0,set_field:fa:16:3e:6e:6c:41->eth_src,set_field:0x2->reg15,set_field:0x1/0x1->reg10,resubmit(,22)
+ cookie=0x62232e64, duration=363.145s, table=21, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,22)
+ cookie=0x62232e64, duration=363.141s, table=21, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,22)
+ cookie=0xf2935620, duration=363.063s, table=21, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=drop
+ cookie=0x488c7658, duration=363.059s, table=22, n_packets=0, n_bytes=0, idle_age=363, priority=150,reg8=0/0xffff,metadata=0x2 actions=resubmit(,23)
+ cookie=0xaf1995ec, duration=363.144s, table=22, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,23)
+ cookie=0xaf1995ec, duration=363.140s, table=22, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,23)
+ cookie=0x5ce66810, duration=363.059s, table=22, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=drop
+ cookie=0x8d1d153c, duration=363.145s, table=23, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,24)
+ cookie=0x8d1d153c, duration=363.140s, table=23, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,24)
+ cookie=0x5b0f5fb6, duration=363.062s, table=23, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=set_field:0/0xffff00000000->xreg4,resubmit(,24)
+ cookie=0xeb61ed5c, duration=363.057s, table=24, n_packets=0, n_bytes=0, idle_age=363, priority=150,reg8=0/0xffff,metadata=0x2 actions=resubmit(,25)
+ cookie=0xbd22353b, duration=363.143s, table=24, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,25)
+ cookie=0xbd22353b, duration=363.140s, table=24, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,25)
+ cookie=0x3deebb15, duration=363.061s, table=24, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=drop
+ cookie=0x433be299, duration=363.063s, table=25, n_packets=0, n_bytes=0, idle_age=363, priority=500,ip,metadata=0x2,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00,nw_dst=224.0.0.0/4 actions=resubmit(,26)
+ cookie=0x433be299, duration=363.058s, table=25, n_packets=0, n_bytes=0, idle_age=363, priority=500,ipv6,metadata=0x2,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff00::/8 actions=resubmit(,26)
+ cookie=0x7a2d3644, duration=363.063s, table=25, n_packets=0, n_bytes=0, idle_age=363, priority=150,ip,reg14=0x2,reg15=0x2,metadata=0x2,nw_dst=172.24.4.91 actions=drop
+ cookie=0x1ca94b9, duration=363.059s, table=25, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg0=0xac18045b,reg15=0x2,metadata=0x2 actions=set_field:fa:16:3e:6e:6c:41->eth_dst,resubmit(,26)
+ cookie=0xe782c891, duration=363.059s, table=25, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg0=0xa000002,reg15=0x1,metadata=0x2 actions=set_field:fa:16:3e:8a:3c:08->eth_dst,resubmit(,26)
+ cookie=0xedb9aeb5, duration=363.056s, table=25, n_packets=0, n_bytes=0, idle_age=363, priority=2,ip,metadata=0x2,nw_dst=172.24.4.91 actions=drop
+ cookie=0xc75c8917, duration=363.063s, table=25, n_packets=0, n_bytes=0, idle_age=363, priority=1,ipv6,metadata=0x2 actions=push:NXM_NX_XXREG1[],push:NXM_NX_XXREG0[],pop:NXM_NX_XXREG1[],set_field:00:00:00:00:00:00->eth_dst,resubmit(,66),pop:NXM_NX_XXREG1[],resubmit(,26)
+ cookie=0xcf88bf6f, duration=363.059s, table=25, n_packets=0, n_bytes=0, idle_age=363, priority=1,ip,metadata=0x2 actions=push:NXM_NX_REG0[],push:NXM_NX_XXREG0[96..127],pop:NXM_NX_REG0[],set_field:00:00:00:00:00:00->eth_dst,resubmit(,66),pop:NXM_NX_REG0[],resubmit(,26)
+ cookie=0x13ba829b, duration=363.146s, table=25, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,26)
+ cookie=0x13ba829b, duration=363.143s, table=25, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,26)
+ cookie=0x1d91b56c, duration=363.058s, table=25, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=drop
+ cookie=0xa99d3d0d, duration=363.145s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=136,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.144s, table=26, n_packets=1, n_bytes=86, idle_age=359, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=135,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.144s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=134,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.144s, table=26, n_packets=7, n_bytes=490, idle_age=64, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=133,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.140s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=136,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.140s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=135,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.140s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=134,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.140s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=133,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.145s, table=26, n_packets=4, n_bytes=360, idle_age=357, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::16,icmp_type=143 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.140s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::16,icmp_type=143 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.145s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=130 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.145s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=131 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.144s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=132 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.140s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=130 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.140s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=131 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0xa99d3d0d, duration=363.140s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=132 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,27)
+ cookie=0x28227167, duration=363.057s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=55,arp,reg15=0x2,metadata=0x2 actions=set_field:0/0xff->reg4,resubmit(,85),move:NXM_NX_REG4[0..7]->NXM_NX_XXREG1[96..103],resubmit(,27)
+ cookie=0xd1deb701, duration=363.062s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=50,reg15=0x2,metadata=0x2 actions=check_pkt_larger(1456)->OXM_OF_PKT_REG4[1],set_field:0/0xff->reg4,resubmit(,85),move:NXM_NX_REG4[0..7]->NXM_NX_XXREG1[96..103],resubmit(,27)
+ cookie=0x24777582, duration=363.146s, table=26, n_packets=5, n_bytes=210, idle_age=347, priority=0,metadata=0x3 actions=resubmit(,27)
+ cookie=0x24777582, duration=363.143s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,27)
+ cookie=0x8e4b34af, duration=363.063s, table=26, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=resubmit(,27)
+ cookie=0x926c77e8, duration=363.057s, table=27, n_packets=0, n_bytes=0, idle_age=363, priority=160,ipv6,reg4=0xa8/0xa8,reg9=0x2/0x3,reg14=0x1,reg15=0x2,metadata=0x2 actions=controller(userdata=00.00.00.14.00.00.00.00.00.19.00.10.00.01.15.08.00.02.00.00.00.02.00.00.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.01.00.00.00.00.00.00.00.01.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.00.00.00.00.00.00.00.00.02.00.19.00.10.80.00.06.06.fa.16.3e.26.6f.30.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.80.00.34.10.80.00.36.10.00.00.00.00.00.19.00.18.80.00.34.10.fe.80.00.00.00.00.00.00.f8.16.3e.ff.fe.26.6f.30.00.19.00.10.00.01.3a.01.ff.00.00.00.00.00.00.00.00.19.00.10.80.00.3a.01.02.00.00.00.00.00.00.00.00.19.00.10.80.00.3c.01.00.00.00.00.00.00.00.00.ff.ff.00.28.00.00.23.20.00.25.00.00.00.00.00.00.00.03.00.10.00.00.00.15.00.00.00.00.00.00.05.a2.00.04.00.04.00.00.00.00.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.08.00.00.00)
+ cookie=0x3257070b, duration=363.057s, table=27, n_packets=0, n_bytes=0, idle_age=363, priority=160,ip,reg4=0xa8/0xa8,reg9=0x2/0x3,reg14=0x1,reg15=0x2,metadata=0x2 actions=controller(userdata=00.00.00.0e.00.00.00.00.00.19.00.10.00.01.15.08.00.02.00.00.00.02.00.00.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.01.00.00.00.00.00.00.00.01.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.00.00.00.00.00.00.00.00.02.00.19.00.10.80.00.06.06.fa.16.3e.26.6f.30.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.80.00.16.04.80.00.18.04.00.00.00.00.00.19.00.10.80.00.16.04.0a.00.00.01.00.00.00.00.00.19.00.10.00.01.3a.01.ff.00.00.00.00.00.00.00.00.19.00.10.80.00.26.01.03.00.00.00.00.00.00.00.00.19.00.10.80.00.28.01.04.00.00.00.00.00.00.00.ff.ff.00.28.00.00.23.20.00.25.00.00.00.00.00.00.00.03.00.0e.00.00.00.0d.00.00.00.00.05.a2.00.00.00.04.00.04.00.00.00.00.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.08.00.00.00)
+ cookie=0x35a457f1, duration=363.057s, table=27, n_packets=0, n_bytes=0, idle_age=363, priority=150,ipv6,reg9=0x2/0x3,reg14=0x1,reg15=0x2,metadata=0x2 actions=controller(userdata=00.00.00.14.00.00.00.00.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.01.00.00.00.00.00.00.00.01.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.00.00.00.00.00.00.00.00.02.00.19.00.10.80.00.06.06.fa.16.3e.26.6f.30.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.80.00.34.10.80.00.36.10.00.00.00.00.00.19.00.18.80.00.34.10.fe.80.00.00.00.00.00.00.f8.16.3e.ff.fe.26.6f.30.00.19.00.10.00.01.3a.01.ff.00.00.00.00.00.00.00.00.19.00.10.80.00.3a.01.02.00.00.00.00.00.00.00.00.19.00.10.80.00.3c.01.00.00.00.00.00.00.00.00.ff.ff.00.28.00.00.23.20.00.25.00.00.00.00.00.00.00.03.00.10.00.00.00.15.00.00.00.00.00.00.05.a2.00.04.00.04.00.00.00.00.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.08.00.00.00)
+ cookie=0x4f1a0da3, duration=363.056s, table=27, n_packets=0, n_bytes=0, idle_age=363, priority=150,ip,reg9=0x2/0x3,reg14=0x1,reg15=0x2,metadata=0x2 actions=controller(userdata=00.00.00.0e.00.00.00.00.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.01.00.00.00.00.00.00.00.01.00.19.00.18.80.01.09.10.00.00.00.00.00.00.00.00.00.00.00.00.00.00.00.02.00.19.00.10.80.00.06.06.fa.16.3e.26.6f.30.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.80.00.16.04.80.00.18.04.00.00.00.00.00.19.00.10.80.00.16.04.0a.00.00.01.00.00.00.00.00.19.00.10.00.01.3a.01.ff.00.00.00.00.00.00.00.00.19.00.10.80.00.26.01.03.00.00.00.00.00.00.00.00.19.00.10.80.00.28.01.04.00.00.00.00.00.00.00.ff.ff.00.28.00.00.23.20.00.25.00.00.00.00.00.00.00.03.00.0e.00.00.00.0d.00.00.00.00.05.a2.00.00.00.04.00.04.00.00.00.00.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.08.00.00.00)
+ cookie=0x5a48c0d3, duration=363.145s, table=27, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,28)
+ cookie=0x5a48c0d3, duration=363.141s, table=27, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,28)
+ cookie=0xb41d5378, duration=363.060s, table=27, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=resubmit(,28)
+ cookie=0x5200f1f6, duration=363.146s, table=28, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x2002/0x2002,metadata=0x3 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark,move:NXM_NX_XXREG0[0..31]->NXM_NX_CT_LABEL[96..127])),resubmit(,29)
+ cookie=0x5200f1f6, duration=363.146s, table=28, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x2002/0x2002,metadata=0x3 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark,move:NXM_NX_XXREG0[0..31]->NXM_NX_CT_LABEL[96..127])),resubmit(,29)
+ cookie=0xf3f234c6, duration=363.143s, table=28, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x2/0x2002,metadata=0x3 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark)),resubmit(,29)
+ cookie=0xf3f234c6, duration=363.143s, table=28, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x2/0x2002,metadata=0x3 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark)),resubmit(,29)
+ cookie=0x5200f1f6, duration=363.141s, table=28, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x2002/0x2002,metadata=0x1 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark,move:NXM_NX_XXREG0[0..31]->NXM_NX_CT_LABEL[96..127])),resubmit(,29)
+ cookie=0x5200f1f6, duration=363.141s, table=28, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x2002/0x2002,metadata=0x1 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark,move:NXM_NX_XXREG0[0..31]->NXM_NX_CT_LABEL[96..127])),resubmit(,29)
+ cookie=0xf3f234c6, duration=363.140s, table=28, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x2/0x2002,metadata=0x1 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark)),resubmit(,29)
+ cookie=0xf3f234c6, duration=363.139s, table=28, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x2/0x2002,metadata=0x1 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark)),resubmit(,29)
+ cookie=0x324bf1c7, duration=363.063s, table=28, n_packets=0, n_bytes=0, idle_age=363, priority=50,reg15=0x2,metadata=0x2 actions=set_field:0x3->reg15,resubmit(,29)
+ cookie=0x7a539ce8, duration=363.145s, table=28, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,29)
+ cookie=0x7a539ce8, duration=363.141s, table=28, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,29)
+ cookie=0x72ad0a57, duration=363.056s, table=28, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=resubmit(,29)
+ cookie=0xa535597f, duration=363.063s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg0=0xa000000/0xfffffc00,reg15=0x1,metadata=0x2 actions=set_field:0/0xf0000000->reg10,resubmit(,30)
+ cookie=0x3ef5a234, duration=363.063s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg0=0xac180400/0xffffff00,reg15=0x2,metadata=0x2 actions=set_field:0/0xf0000000->reg10,resubmit(,30)
+ cookie=0xb794c796, duration=363.144s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x3 actions=resubmit(,30)
+ cookie=0xb794c796, duration=363.140s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,30)
+ cookie=0x8ab10115, duration=363.060s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=resubmit(,30)
+ cookie=0x565ad835, duration=363.056s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=105,metadata=0x2 actions=set_field:0/0xf0000000->reg10,resubmit(,30)
+ cookie=0xaec6fd89, duration=363.062s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=100,icmp6,reg14=0x3,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::1:ff6e:6c41,nw_ttl=255,icmp_type=135,icmp_code=0,nd_target=fe80::f816:3eff:fe6e:6c41 actions=resubmit(,30)
+ cookie=0xb46f6c8e, duration=363.057s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=100,icmp6,reg14=0x2,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::1:ff26:6f30,nw_ttl=255,icmp_type=135,icmp_code=0,nd_target=fe80::f816:3eff:fe26:6f30 actions=resubmit(,30)
+ cookie=0x15ecf011, duration=363.061s, table=29, n_packets=5, n_bytes=210, idle_age=347, priority=100,arp,reg14=0x3,metadata=0x3,dl_dst=ff:ff:ff:ff:ff:ff,arp_tpa=172.24.4.91,arp_op=1 actions=resubmit(,30)
+ cookie=0x3fa0a6fb, duration=363.057s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=100,arp,reg14=0x2,metadata=0x1,dl_dst=ff:ff:ff:ff:ff:ff,arp_tpa=10.0.0.1,arp_op=1 actions=resubmit(,30)
+ cookie=0xb4591871, duration=363.058s, table=29, n_packets=12, n_bytes=936, idle_age=64, priority=100,reg14=0x1,metadata=0x3 actions=resubmit(,30)
+ cookie=0xf0d522f1, duration=363.060s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=50,arp,metadata=0x3,dl_dst=ff:ff:ff:ff:ff:ff,arp_tpa=172.24.4.91,arp_op=1 actions=move:NXM_OF_ETH_SRC[]->NXM_OF_ETH_DST[],set_field:fa:16:3e:6e:6c:41->eth_src,set_field:2->arp_op,move:NXM_NX_ARP_SHA[]->NXM_NX_ARP_THA[],set_field:fa:16:3e:6e:6c:41->arp_sha,move:NXM_OF_ARP_SPA[]->NXM_OF_ARP_TPA[],set_field:172.24.4.91->arp_spa,move:NXM_NX_REG14[]->NXM_NX_REG15[],set_field:0x1/0x1->reg10,resubmit(,37)
+ cookie=0x2608972d, duration=363.059s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=50,arp,metadata=0x1,dl_dst=ff:ff:ff:ff:ff:ff,arp_tpa=10.0.0.1,arp_op=1 actions=move:NXM_OF_ETH_SRC[]->NXM_OF_ETH_DST[],set_field:fa:16:3e:26:6f:30->eth_src,set_field:2->arp_op,move:NXM_NX_ARP_SHA[]->NXM_NX_ARP_THA[],set_field:fa:16:3e:26:6f:30->arp_sha,move:NXM_OF_ARP_SPA[]->NXM_OF_ARP_TPA[],set_field:10.0.0.1->arp_spa,move:NXM_NX_REG14[]->NXM_NX_REG15[],set_field:0x1/0x1->reg10,resubmit(,37)
+ cookie=0x5cb623b, duration=363.057s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=50,arp,metadata=0x1,dl_dst=ff:ff:ff:ff:ff:ff,arp_tpa=10.0.0.2,arp_op=1 actions=move:NXM_OF_ETH_SRC[]->NXM_OF_ETH_DST[],set_field:fa:16:3e:8a:3c:08->eth_src,set_field:2->arp_op,move:NXM_NX_ARP_SHA[]->NXM_NX_ARP_THA[],set_field:fa:16:3e:8a:3c:08->arp_sha,move:NXM_OF_ARP_SPA[]->NXM_OF_ARP_TPA[],set_field:10.0.0.2->arp_spa,move:NXM_NX_REG14[]->NXM_NX_REG15[],set_field:0x1/0x1->reg10,resubmit(,37)
+ cookie=0x85558b93, duration=363.059s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=50,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::1:ff26:6f30,nw_ttl=255,icmp_type=135,icmp_code=0,nd_target=fe80::f816:3eff:fe26:6f30 actions=controller(userdata=00.00.00.0c.00.00.00.00.00.19.00.10.80.00.08.06.fa.16.3e.26.6f.30.00.00.00.19.00.18.80.00.34.10.fe.80.00.00.00.00.00.00.f8.16.3e.ff.fe.26.6f.30.00.19.00.18.80.00.3e.10.fe.80.00.00.00.00.00.00.f8.16.3e.ff.fe.26.6f.30.00.19.00.10.80.00.42.06.fa.16.3e.26.6f.30.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.00.01.1c.04.00.01.1e.04.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0x6d91827b, duration=363.056s, table=29, n_packets=0, n_bytes=0, idle_age=363, priority=50,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::1:ff6e:6c41,nw_ttl=255,icmp_type=135,icmp_code=0,nd_target=fe80::f816:3eff:fe6e:6c41 actions=controller(userdata=00.00.00.0c.00.00.00.00.00.19.00.10.80.00.08.06.fa.16.3e.6e.6c.41.00.00.00.19.00.18.80.00.34.10.fe.80.00.00.00.00.00.00.f8.16.3e.ff.fe.6e.6c.41.00.19.00.18.80.00.3e.10.fe.80.00.00.00.00.00.00.f8.16.3e.ff.fe.6e.6c.41.00.19.00.10.80.00.42.06.fa.16.3e.6e.6c.41.00.00.00.1c.00.18.00.20.00.00.00.00.00.00.00.01.1c.04.00.01.1e.04.00.00.00.00.00.19.00.10.00.01.15.08.00.00.00.01.00.00.00.01.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00)
+ cookie=0xb3061b82, duration=363.059s, table=30, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,metadata=0x2,dl_dst=00:00:00:00:00:00 actions=controller(userdata=00.00.00.09.00.00.00.00.00.1c.00.18.00.80.00.00.00.00.00.00.00.01.de.10.80.00.3e.10.00.00.00.00.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00,pause),resubmit(,37)
+ cookie=0xb1d9caf, duration=363.057s, table=30, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,metadata=0x2,dl_dst=00:00:00:00:00:00 actions=controller(userdata=00.00.00.00.00.00.00.00.00.19.00.10.80.00.06.06.ff.ff.ff.ff.ff.ff.00.00.00.1c.00.18.00.20.00.40.00.00.00.00.00.01.de.10.80.00.2c.04.00.00.00.00.00.1c.00.18.00.20.00.60.00.00.00.00.00.01.de.10.80.00.2e.04.00.00.00.00.00.19.00.10.80.00.2a.02.00.01.00.00.00.00.00.00.ff.ff.00.10.00.00.23.20.00.0e.ff.f8.25.00.00.00,pause),resubmit(,37)
+ cookie=0xbd93272d, duration=363.143s, table=30, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,31)
+ cookie=0xbd93272d, duration=363.140s, table=30, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,31)
+ cookie=0x98a030e8, duration=363.061s, table=30, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=resubmit(,37)
+ cookie=0xa37e1c74, duration=363.145s, table=31, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,32)
+ cookie=0xa37e1c74, duration=363.140s, table=31, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,32)
+ cookie=0x580e2cc7, duration=363.146s, table=32, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,33)
+ cookie=0x580e2cc7, duration=363.141s, table=32, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,33)
+ cookie=0x19101949, duration=363.146s, table=33, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,34)
+ cookie=0x19101949, duration=363.143s, table=33, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,34)
+ cookie=0x8d751763, duration=363.145s, table=34, n_packets=17, n_bytes=1146, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,35)
+ cookie=0x8d751763, duration=363.140s, table=34, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,35)
+ cookie=0x383cd17d, duration=363.146s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,dl_dst=b2:96:3e:60:65:17 actions=controller(userdata=00.00.00.12.00.00.00.00)
+ cookie=0x383cd17d, duration=363.146s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=110,tcp6,metadata=0x3,dl_dst=b2:96:3e:60:65:17 actions=controller(userdata=00.00.00.12.00.00.00.00)
+ cookie=0x383cd17d, duration=363.146s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=110,tcp,metadata=0x3,dl_dst=b2:96:3e:60:65:17 actions=controller(userdata=00.00.00.12.00.00.00.00)
+ cookie=0x383cd17d, duration=363.146s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp,metadata=0x3,dl_dst=b2:96:3e:60:65:17 actions=controller(userdata=00.00.00.12.00.00.00.00)
+ cookie=0x383cd17d, duration=363.141s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,dl_dst=b2:96:3e:60:65:17 actions=controller(userdata=00.00.00.12.00.00.00.00)
+ cookie=0x383cd17d, duration=363.141s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=110,tcp6,metadata=0x1,dl_dst=b2:96:3e:60:65:17 actions=controller(userdata=00.00.00.12.00.00.00.00)
+ cookie=0x383cd17d, duration=363.141s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=110,tcp,metadata=0x1,dl_dst=b2:96:3e:60:65:17 actions=controller(userdata=00.00.00.12.00.00.00.00)
+ cookie=0x383cd17d, duration=363.141s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp,metadata=0x1,dl_dst=b2:96:3e:60:65:17 actions=controller(userdata=00.00.00.12.00.00.00.00)
+ cookie=0x1a70069b, duration=363.063s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=80,icmp6,reg10=0/0x2,metadata=0x1,nw_ttl=255,icmp_type=135,icmp_code=0,nd_target=fe80::f816:3eff:fe26:6f30 actions=clone(set_field:0x2->reg15,resubmit(,37)),set_field:0x8004->reg15,resubmit(,37)
+ cookie=0x24cdbb4a, duration=363.061s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=80,icmp6,reg10=0/0x2,metadata=0x3,nw_ttl=255,icmp_type=135,icmp_code=0,nd_target=fe80::f816:3eff:fe6e:6c41 actions=clone(set_field:0x3->reg15,resubmit(,37)),set_field:0x8004->reg15,resubmit(,37)
+OFPST_FLOW reply (OF1.5) (xid=0x2):
+ cookie=0x44ac9374, duration=363.063s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=80,arp,reg10=0/0x2,metadata=0x1,arp_tpa=10.0.0.1,arp_op=1 actions=clone(set_field:0x2->reg15,resubmit(,37)),set_field:0x8004->reg15,resubmit(,37)
+ cookie=0x88cec4ca, duration=363.062s, table=35, n_packets=5, n_bytes=210, idle_age=347, priority=80,arp,reg10=0/0x2,metadata=0x3,arp_tpa=172.24.4.91,arp_op=1 actions=clone(set_field:0x3->reg15,resubmit(,37)),set_field:0x8004->reg15,resubmit(,37)
+ cookie=0xd8c4acd0, duration=363.062s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=75,icmp6,metadata=0x1,dl_src=fa:16:3e:26:6f:30,dl_dst=ff:ff:ff:ff:ff:ff,nw_ttl=255,icmp_type=135,icmp_code=0 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0xf5a60564, duration=363.057s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=75,icmp6,metadata=0x3,dl_src=fa:16:3e:6e:6c:41,dl_dst=ff:ff:ff:ff:ff:ff,nw_ttl=255,icmp_type=135,icmp_code=0 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0xd8c4acd0, duration=363.060s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=75,arp,metadata=0x1,dl_src=fa:16:3e:26:6f:30,dl_dst=ff:ff:ff:ff:ff:ff,arp_op=1 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0xf5a60564, duration=363.058s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=75,arp,metadata=0x3,dl_src=fa:16:3e:6e:6c:41,dl_dst=ff:ff:ff:ff:ff:ff,arp_op=1 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0xf5a60564, duration=363.057s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=75,rarp,metadata=0x3,dl_src=fa:16:3e:6e:6c:41,dl_dst=ff:ff:ff:ff:ff:ff,arp_op=3 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0xd8c4acd0, duration=363.056s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=75,rarp,metadata=0x1,dl_src=fa:16:3e:26:6f:30,dl_dst=ff:ff:ff:ff:ff:ff,arp_op=3 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0x6870a717, duration=363.141s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=72,icmp6,metadata=0x1,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00,nw_ttl=255,icmp_type=136,icmp_code=0 actions=set_field:0x8000->reg15,resubmit(,37)
+ cookie=0x6870a717, duration=363.145s, table=35, n_packets=7, n_bytes=490, idle_age=64, priority=72,icmp6,metadata=0x3,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00,nw_ttl=255,icmp_type=133,icmp_code=0 actions=set_field:0x8000->reg15,resubmit(,37)
+ cookie=0x6870a717, duration=363.141s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=72,icmp6,metadata=0x1,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00,nw_ttl=255,icmp_type=133,icmp_code=0 actions=set_field:0x8000->reg15,resubmit(,37)
+ cookie=0x6870a717, duration=363.145s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=72,icmp6,metadata=0x3,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00,nw_ttl=255,icmp_type=134,icmp_code=0 actions=set_field:0x8000->reg15,resubmit(,37)
+ cookie=0x6870a717, duration=363.145s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=72,icmp6,metadata=0x3,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00,nw_ttl=255,icmp_type=136,icmp_code=0 actions=set_field:0x8000->reg15,resubmit(,37)
+ cookie=0x6870a717, duration=363.141s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=72,icmp6,metadata=0x1,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00,nw_ttl=255,icmp_type=134,icmp_code=0 actions=set_field:0x8000->reg15,resubmit(,37)
+ cookie=0xe5511f10, duration=363.143s, table=35, n_packets=5, n_bytes=446, idle_age=357, priority=71,ipv6,metadata=0x3,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0xe5511f10, duration=363.140s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=71,ipv6,metadata=0x1,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0xe5511f10, duration=363.143s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=71,ip,metadata=0x3,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0x4cba928c, duration=363.146s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=71,arp,metadata=0x3,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0x8000->reg15,resubmit(,37)
+ cookie=0xe5511f10, duration=363.140s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=71,ip,metadata=0x1,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0x4cba928c, duration=363.141s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=71,arp,metadata=0x1,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0x8000->reg15,resubmit(,37)
+ cookie=0x6ebbda0d, duration=363.145s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=70,metadata=0x3,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0x6ebbda0d, duration=363.141s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=70,metadata=0x1,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0x8004->reg15,resubmit(,37)
+ cookie=0x259e2cce, duration=363.063s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=50,metadata=0x3,dl_dst=fa:16:3e:95:0f:59 actions=set_field:0x2->reg15,resubmit(,37)
+ cookie=0xe746d03d, duration=363.061s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=50,metadata=0x1,dl_dst=fa:16:3e:26:6f:30 actions=set_field:0x2->reg15,resubmit(,37)
+ cookie=0xd7718b46, duration=363.058s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=50,metadata=0x3,dl_dst=fa:16:3e:6e:6c:41 actions=set_field:0x3->reg15,resubmit(,37)
+ cookie=0x8a99c303, duration=363.058s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=50,metadata=0x1,dl_dst=fa:16:3e:8a:3c:08 actions=set_field:0x1->reg15,resubmit(,37)
+ cookie=0xb40ec6f6, duration=363.144s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x3 actions=set_field:0->reg15,resubmit(,71),resubmit(,36)
+ cookie=0xb40ec6f6, duration=363.140s, table=35, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=set_field:0->reg15,resubmit(,71),resubmit(,36)
+ cookie=0x6469b2e9, duration=363.061s, table=36, n_packets=0, n_bytes=0, idle_age=363, priority=50,reg15=0,metadata=0x1 actions=drop
+ cookie=0x8afc962d, duration=363.060s, table=36, n_packets=0, n_bytes=0, idle_age=363, priority=50,reg15=0,metadata=0x3 actions=set_field:0x8001->reg15,resubmit(,37)
+ cookie=0xdf015f17, duration=363.143s, table=36, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x3 actions=resubmit(,37)
+ cookie=0xdf015f17, duration=363.140s, table=36, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,37)
+ cookie=0x0, duration=493.864s, table=37, n_packets=22, n_bytes=1356, idle_age=64, priority=0 actions=resubmit(,39)
+ cookie=0x0, duration=493.864s, table=38, n_packets=0, n_bytes=0, idle_age=493, priority=10,reg10=0x1/0x1 actions=resubmit(,40)
+ cookie=0x0, duration=493.864s, table=38, n_packets=0, n_bytes=0, idle_age=493, priority=0 actions=resubmit(,39)
+ cookie=0x0, duration=493.864s, table=39, n_packets=0, n_bytes=0, idle_age=493, priority=150,reg10=0x2/0x3 actions=resubmit(,40)
+ cookie=0x0, duration=493.864s, table=39, n_packets=0, n_bytes=0, idle_age=493, priority=150,reg10=0x10/0x10 actions=resubmit(,40)
+ cookie=0x84e7399, duration=363.055s, table=39, n_packets=0, n_bytes=0, idle_age=363, priority=120,reg10=0x3/0x3,reg15=0x8000,metadata=0x3 actions=set_field:0x3->reg15,resubmit(,41),set_field:0x8000->reg15,resubmit(,40)
+ cookie=0xbb843662, duration=363.055s, table=39, n_packets=0, n_bytes=0, idle_age=363, priority=120,reg10=0x3/0x3,reg15=0x8000,metadata=0x1 actions=set_field:0x2->reg15,resubmit(,41),set_field:0x8000->reg15,resubmit(,40)
+ cookie=0xbb843662, duration=363.055s, table=39, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg10=0/0x2,reg15=0x8000,metadata=0x1 actions=set_field:0x2->reg15,resubmit(,41),set_field:0x1->reg15,resubmit(,41),set_field:0x8000->reg15
+ cookie=0x63f8ea6d, duration=363.055s, table=39, n_packets=10, n_bytes=656, idle_age=347, priority=100,reg10=0/0x2,reg15=0x8004,metadata=0x3 actions=set_field:0x2->reg15,resubmit(,41),set_field:0x8004->reg15,resubmit(,40)
+ cookie=0xf19bd303, duration=363.055s, table=39, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg10=0/0x2,reg15=0x8004,metadata=0x1 actions=set_field:0x1->reg15,resubmit(,41),set_field:0x8004->reg15
+ cookie=0x84e7399, duration=363.055s, table=39, n_packets=7, n_bytes=490, idle_age=64, priority=100,reg10=0/0x2,reg15=0x8000,metadata=0x3 actions=set_field:0x2->reg15,resubmit(,41),set_field:0x3->reg15,resubmit(,41),set_field:0x8000->reg15,resubmit(,40)
+ cookie=0x0, duration=493.864s, table=39, n_packets=5, n_bytes=210, idle_age=347, priority=0 actions=resubmit(,40)
+ cookie=0x81532dcc, duration=363.139s, table=40, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x1,metadata=0x2 actions=set_field:0x1->reg11,set_field:0x5->reg12,resubmit(,41)
+ cookie=0xcde88385, duration=363.139s, table=40, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x2,metadata=0x2 actions=set_field:0x1->reg11,set_field:0x5->reg12,resubmit(,41)
+ cookie=0x8868cde4, duration=363.139s, table=40, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x3,metadata=0x2 actions=set_field:0x2->reg15,set_field:0x1->reg11,set_field:0x5->reg12,set_field:ANY->in_port,resubmit(,41)
+ cookie=0x97573742, duration=363.139s, table=40, n_packets=5, n_bytes=210, idle_age=347, priority=100,reg15=0x3,metadata=0x3 actions=set_field:0x4->reg11,set_field:0x3->reg12,resubmit(,41)
+ cookie=0x6d06ccc6, duration=363.139s, table=40, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x2,metadata=0x1 actions=set_field:0x2->reg11,set_field:0x6->reg12,resubmit(,41)
+ cookie=0xdac48ebe, duration=363.056s, table=40, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x8001,metadata=0x3 actions=set_field:0x8/0xffff->reg13,set_field:0x1->reg15,resubmit(,41),set_field:0x8001->reg15
+ cookie=0x358db8ba, duration=363.055s, table=40, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x8002,metadata=0x3 actions=set_field:0x8/0xffff->reg13,set_field:0x1->reg15,resubmit(,41),set_field:0x8002->reg15
+ cookie=0x63f8ea6d, duration=363.055s, table=40, n_packets=10, n_bytes=656, idle_age=347, priority=100,reg15=0x8004,metadata=0x3 actions=set_field:0x8/0xffff->reg13,set_field:0x1->reg15,resubmit(,41),set_field:0x8004->reg15
+ cookie=0x84e7399, duration=363.055s, table=40, n_packets=7, n_bytes=490, idle_age=64, priority=100,reg15=0x8000,metadata=0x3 actions=set_field:0x8/0xffff->reg13,set_field:0x1->reg15,resubmit(,41),set_field:0x8000->reg15
+ cookie=0x8782d515, duration=363.023s, table=40, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x1,metadata=0x3 actions=set_field:0x8/0xffff->reg13,set_field:0x4->reg11,set_field:0x3->reg12,resubmit(,41)
+ cookie=0x2f7bd380, duration=363.023s, table=40, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x2,metadata=0x3 actions=set_field:0x1->reg15,resubmit(,40)
+ cookie=0x0, duration=493.864s, table=40, n_packets=0, n_bytes=0, idle_age=493, priority=0 actions=drop
+ cookie=0x8782d515, duration=363.023s, table=41, n_packets=0, n_bytes=0, idle_age=363, priority=160,reg10=0x10/0x40010,reg15=0x1,metadata=0x3 actions=drop
+ cookie=0x8782d515, duration=363.023s, table=41, n_packets=0, n_bytes=0, idle_age=363, priority=160,reg10=0x400/0x400,reg15=0x1,metadata=0x3 actions=drop
+ cookie=0x81532dcc, duration=363.139s, table=41, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg10=0/0x1,reg14=0x1,reg15=0x1,metadata=0x2 actions=drop
+ cookie=0x6d06ccc6, duration=363.139s, table=41, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg10=0/0x1,reg14=0x2,reg15=0x2,metadata=0x1 actions=drop
+ cookie=0xcde88385, duration=363.139s, table=41, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg10=0/0x1,reg14=0x2,reg15=0x2,metadata=0x2 actions=drop
+ cookie=0x97573742, duration=363.139s, table=41, n_packets=5, n_bytes=210, idle_age=347, priority=100,reg10=0/0x1,reg14=0x3,reg15=0x3,metadata=0x3 actions=drop
+ cookie=0x8782d515, duration=363.023s, table=41, n_packets=12, n_bytes=936, idle_age=64, priority=100,reg10=0/0x1,reg14=0x1,reg15=0x1,metadata=0x3 actions=drop
+ cookie=0x0, duration=493.864s, table=41, n_packets=29, n_bytes=1846, idle_age=64, priority=0 actions=set_field:0->reg0,set_field:0->reg1,set_field:0->reg2,set_field:0->reg3,set_field:0->reg4,set_field:0->reg5,set_field:0->reg6,set_field:0->reg7,set_field:0->reg8,set_field:0->reg9,resubmit(,42)
+ cookie=0x86927802, duration=363.145s, table=42, n_packets=0, n_bytes=0, idle_age=363, priority=110,metadata=0x3,dl_src=b2:96:3e:60:65:17 actions=resubmit(,43)
+ cookie=0x86927802, duration=363.140s, table=42, n_packets=0, n_bytes=0, idle_age=363, priority=110,metadata=0x1,dl_src=b2:96:3e:60:65:17 actions=resubmit(,43)
+ cookie=0x9c83baf0, duration=363.145s, table=42, n_packets=29, n_bytes=1846, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,43)
+ cookie=0x9c83baf0, duration=363.140s, table=42, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,43)
+ cookie=0x1bfe9c9d, duration=363.060s, table=42, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=set_field:0/0x10->xreg4,resubmit(,43)
+ cookie=0x22f519ec, duration=363.146s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,metadata=0x3,dl_src=b2:96:3e:60:65:17 actions=resubmit(,44)
+ cookie=0x22f519ec, duration=363.143s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,metadata=0x1,dl_src=b2:96:3e:60:65:17 actions=resubmit(,44)
+ cookie=0x5fd4e3cb, duration=363.145s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,reg0=0x10000/0x10000,metadata=0x3 actions=resubmit(,44)
+ cookie=0x5fd4e3cb, duration=363.141s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,reg0=0x10000/0x10000,metadata=0x1 actions=resubmit(,44)
+ cookie=0xd4feb376, duration=363.143s, table=43, n_packets=29, n_bytes=1846, idle_age=64, priority=110,metadata=0x3,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=resubmit(,44)
+ cookie=0xd4feb376, duration=363.140s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,metadata=0x1,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.143s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,nw_ttl=255,icmp_type=136,icmp_code=0 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.143s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,nw_ttl=255,icmp_type=135,icmp_code=0 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.143s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,nw_ttl=255,icmp_type=133,icmp_code=0 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.143s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,nw_ttl=255,icmp_type=134,icmp_code=0 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.140s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,nw_ttl=255,icmp_type=136,icmp_code=0 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.140s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,nw_ttl=255,icmp_type=135,icmp_code=0 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.140s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,nw_ttl=255,icmp_type=133,icmp_code=0 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.140s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,nw_ttl=255,icmp_type=134,icmp_code=0 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.143s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::16,icmp_type=143 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.140s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::16,icmp_type=143 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.143s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=130 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.143s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=131 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.143s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=132 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.140s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=130 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.140s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=131 actions=resubmit(,44)
+ cookie=0xf326e01c, duration=363.140s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=132 actions=resubmit(,44)
+ cookie=0xcd599153, duration=363.063s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg15=0x3,metadata=0x3 actions=ct_clear,resubmit(,44)
+ cookie=0x6b5c6994, duration=363.061s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,ipv6,reg15=0x2,metadata=0x1 actions=ct_clear,resubmit(,44)
+ cookie=0xd5bb560, duration=363.061s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,ipv6,reg15=0x1,metadata=0x3 actions=ct_clear,resubmit(,44)
+ cookie=0xd5bb560, duration=363.059s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg15=0x1,metadata=0x3 actions=ct_clear,resubmit(,44)
+ cookie=0xcd599153, duration=363.058s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,ipv6,reg15=0x3,metadata=0x3 actions=ct_clear,resubmit(,44)
+ cookie=0x6b5c6994, duration=363.057s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg15=0x2,metadata=0x1 actions=ct_clear,resubmit(,44)
+ cookie=0xb898224c, duration=363.143s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x3 actions=resubmit(,44)
+ cookie=0xb898224c, duration=363.140s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,44)
+ cookie=0x56beecc8, duration=363.060s, table=43, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=resubmit(,44)
+ cookie=0x59725858, duration=363.146s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=110,ipv6,reg0=0x4/0x4,metadata=0x3 actions=ct(table=45,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0x59725858, duration=363.146s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg0=0x4/0x4,metadata=0x3 actions=ct(table=45,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0x59725858, duration=363.141s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=110,ipv6,reg0=0x4/0x4,metadata=0x1 actions=ct(table=45,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0x59725858, duration=363.141s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=110,ip,reg0=0x4/0x4,metadata=0x1 actions=ct(table=45,zone=NXM_NX_REG13[0..15],nat)
+ cookie=0xa3ebc39d, duration=363.145s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x1/0x1,metadata=0x3 actions=ct(table=45,zone=NXM_NX_REG13[0..15])
+ cookie=0xa3ebc39d, duration=363.145s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x1/0x1,metadata=0x3 actions=ct(table=45,zone=NXM_NX_REG13[0..15])
+ cookie=0xa3ebc39d, duration=363.140s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x1/0x1,metadata=0x1 actions=ct(table=45,zone=NXM_NX_REG13[0..15])
+ cookie=0xa3ebc39d, duration=363.140s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x1/0x1,metadata=0x1 actions=ct(table=45,zone=NXM_NX_REG13[0..15])
+ cookie=0x22d758f4, duration=363.063s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=70,ct_state=-rpl+trk,ip,reg15=0x2,metadata=0x2 actions=ct(table=45,zone=NXM_NX_REG12[0..15])
+ cookie=0x22d758f4, duration=363.058s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=70,ct_state=-trk,ip,reg15=0x2,metadata=0x2 actions=ct(table=45,zone=NXM_NX_REG12[0..15])
+ cookie=0x6602023f, duration=363.145s, table=44, n_packets=29, n_bytes=1846, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,45)
+ cookie=0x6602023f, duration=363.141s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,45)
+ cookie=0xd36bf8e, duration=363.061s, table=44, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=resubmit(,45)
+ cookie=0x736db764, duration=363.145s, table=45, n_packets=29, n_bytes=1846, idle_age=64, priority=65535,metadata=0x3 actions=resubmit(,46)
+ cookie=0x736db764, duration=363.141s, table=45, n_packets=0, n_bytes=0, idle_age=363, priority=65535,metadata=0x1 actions=resubmit(,46)
+ cookie=0x8d6ab6fb, duration=363.057s, table=45, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=resubmit(,46)
+ cookie=0x6301a632, duration=363.062s, table=45, n_packets=0, n_bytes=0, idle_age=363, priority=129,ct_state=-rpl+trk,ip,reg15=0x2,metadata=0x2 actions=ct(commit,table=46,zone=NXM_NX_REG12[0..15],nat(src=172.24.4.91))
+ cookie=0xa7732934, duration=363.056s, table=45, n_packets=0, n_bytes=0, idle_age=363, priority=129,ip,reg14=0x2,metadata=0x2 actions=ct(table=46,zone=NXM_NX_REG12[0..15],nat)
+ cookie=0x6301a632, duration=363.056s, table=45, n_packets=0, n_bytes=0, idle_age=363, priority=129,ct_state=-trk,ip,reg15=0x2,metadata=0x2 actions=ct(commit,table=46,zone=NXM_NX_REG12[0..15],nat(src=172.24.4.91))
+ cookie=0xcde12b69, duration=363.061s, table=45, n_packets=0, n_bytes=0, idle_age=363, priority=120,icmp6,metadata=0x2,nw_ttl=255,icmp_type=135,icmp_code=0 actions=resubmit(,46)
+ cookie=0x2922ded4, duration=363.146s, table=46, n_packets=29, n_bytes=1846, idle_age=64, priority=65535,metadata=0x3 actions=resubmit(,47)
+ cookie=0x2922ded4, duration=363.143s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65535,metadata=0x1 actions=resubmit(,47)
+ cookie=0xea539471, duration=363.056s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=resubmit(,47)
+ cookie=0x70325965, duration=363.145s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=136,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.145s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=135,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.145s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=134,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.145s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,nw_ttl=255,icmp_type=133,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.141s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=136,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.141s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=135,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.141s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=134,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.141s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,nw_ttl=255,icmp_type=133,icmp_code=0 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.145s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::16,icmp_type=143 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.142s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_dst=ff02::16,icmp_type=143 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.146s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=130 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.146s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=131 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.146s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x3,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=132 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.142s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=130 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.142s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=131 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0x70325965, duration=363.142s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=65532,icmp6,metadata=0x1,dl_dst=33:33:00:00:00:00/ff:ff:00:00:00:00,ipv6_src=fe80::/10,icmp_type=132 actions=set_field:0x1000000000000/0x1000000000000->xreg4,resubmit(,47)
+ cookie=0xad736c2b, duration=363.059s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=129,ct_state=+new+trk,ip,reg14=0x2,metadata=0x2 actions=ct(commit,table=47,zone=NXM_NX_REG12[0..15])
+ cookie=0x5d6c58e9, duration=363.064s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=100,icmp6,reg10=0x20000/0x20000,metadata=0x2 actions=ct(commit,table=47,zone=NXM_NX_REG12[0..15],nat)
+ cookie=0x5d6c58e9, duration=363.064s, table=46, n_packets=0, n_bytes=0, idle_age=363, priority=100,icmp,reg10=0x20000/0x20000,metadata=0x2 actions=ct(commit,table=47,zone=NXM_NX_REG12[0..15],nat)
+ cookie=0xfeddecde, duration=363.057s, table=47, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg15=0x2,metadata=0x2,nw_dst=172.24.4.91 actions=clone(ct_clear,move:NXM_NX_REG15[]->NXM_NX_REG14[],set_field:0->reg15,push:NXM_OF_ETH_SRC[],push:NXM_OF_ETH_DST[],pop:NXM_OF_ETH_SRC[],pop:NXM_OF_ETH_DST[],set_field:0->reg10,set_field:0x1/0x1->reg10,set_field:0/0xffffffff000000000000000000000000->xxreg0,set_field:0/0xffffffff0000000000000000->xxreg0,set_field:0/0xffffffff00000000->xxreg0,set_field:0/0xffffffff->xxreg0,set_field:0/0xffffffff000000000000000000000000->xxreg1,set_field:0/0xffffffff0000000000000000->xxreg1,set_field:0/0xffffffff00000000->xxreg1,set_field:0/0xffffffff->xxreg1,set_field:0/0xffffffff00000000->xreg4,set_field:0/0xffffffff->xreg4,set_field:0x1/0x1->xreg4,resubmit(,8))
+ cookie=0x4117c266, duration=363.147s, table=47, n_packets=29, n_bytes=1846, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,48)
+ cookie=0x4117c266, duration=363.142s, table=47, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,48)
+ cookie=0x332f6e75, duration=363.062s, table=47, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=resubmit(,48)
+ cookie=0xb86b0b8b, duration=363.062s, table=48, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x2,metadata=0x2 actions=resubmit(,64)
+ cookie=0x553e9677, duration=363.057s, table=48, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x1,metadata=0x2 actions=resubmit(,64)
+ cookie=0x68bf9ae6, duration=363.146s, table=48, n_packets=29, n_bytes=1846, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,49)
+ cookie=0x68bf9ae6, duration=363.142s, table=48, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,49)
+ cookie=0x5be0a0c, duration=363.057s, table=48, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x2 actions=drop
+ cookie=0x1b622b1f, duration=363.147s, table=49, n_packets=29, n_bytes=1846, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,50)
+ cookie=0x1b622b1f, duration=363.144s, table=49, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,50)
+ cookie=0x2ff4a6b5, duration=363.147s, table=50, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x2/0x2002,metadata=0x3 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark)),resubmit(,51)
+ cookie=0x2ff4a6b5, duration=363.147s, table=50, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x2/0x2002,metadata=0x3 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark)),resubmit(,51)
+ cookie=0x969f1054, duration=363.146s, table=50, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x2002/0x2002,metadata=0x3 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark,move:NXM_NX_XXREG0[0..31]->NXM_NX_CT_LABEL[96..127])),resubmit(,51)
+ cookie=0x969f1054, duration=363.146s, table=50, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x2002/0x2002,metadata=0x3 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark,move:NXM_NX_XXREG0[0..31]->NXM_NX_CT_LABEL[96..127])),resubmit(,51)
+ cookie=0x2ff4a6b5, duration=363.144s, table=50, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x2/0x2002,metadata=0x1 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark)),resubmit(,51)
+ cookie=0x2ff4a6b5, duration=363.142s, table=50, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x2/0x2002,metadata=0x1 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark)),resubmit(,51)
+ cookie=0x969f1054, duration=363.141s, table=50, n_packets=0, n_bytes=0, idle_age=363, priority=100,ip,reg0=0x2002/0x2002,metadata=0x1 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark,move:NXM_NX_XXREG0[0..31]->NXM_NX_CT_LABEL[96..127])),resubmit(,51)
+ cookie=0x969f1054, duration=363.141s, table=50, n_packets=0, n_bytes=0, idle_age=363, priority=100,ipv6,reg0=0x2002/0x2002,metadata=0x1 actions=ct(commit,zone=NXM_NX_REG13[0..15],nat(src),exec(set_field:0/0x1->ct_mark,move:NXM_NX_XXREG0[0..31]->NXM_NX_CT_LABEL[96..127])),resubmit(,51)
+ cookie=0x76a03bee, duration=363.146s, table=50, n_packets=29, n_bytes=1846, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,51)
+ cookie=0x76a03bee, duration=363.142s, table=50, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,51)
+ cookie=0x56181f71, duration=363.147s, table=51, n_packets=29, n_bytes=1846, idle_age=64, priority=100,metadata=0x3,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0/0x8000000000000000000000000000->xxreg0,resubmit(,52)
+ cookie=0x56181f71, duration=363.142s, table=51, n_packets=0, n_bytes=0, idle_age=363, priority=100,metadata=0x1,dl_dst=01:00:00:00:00:00/01:00:00:00:00:00 actions=set_field:0/0x8000000000000000000000000000->xxreg0,resubmit(,52)
+ cookie=0x10f293b6, duration=363.147s, table=51, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x3 actions=set_field:0/0x1000->reg10,resubmit(,75),move:NXM_NX_REG10[12]->NXM_NX_XXREG0[111],resubmit(,52)
+ cookie=0x10f293b6, duration=363.144s, table=51, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=set_field:0/0x1000->reg10,resubmit(,75),move:NXM_NX_REG10[12]->NXM_NX_XXREG0[111],resubmit(,52)
+ cookie=0x4ed0ffd8, duration=363.147s, table=52, n_packets=0, n_bytes=0, idle_age=363, priority=50,reg0=0x8000/0x8000,metadata=0x3 actions=drop
+ cookie=0x4ed0ffd8, duration=363.142s, table=52, n_packets=0, n_bytes=0, idle_age=363, priority=50,reg0=0x8000/0x8000,metadata=0x1 actions=drop
+ cookie=0x7e7148fc, duration=363.146s, table=52, n_packets=29, n_bytes=1846, idle_age=64, priority=0,metadata=0x3 actions=resubmit(,64)
+ cookie=0x7e7148fc, duration=363.142s, table=52, n_packets=0, n_bytes=0, idle_age=363, priority=0,metadata=0x1 actions=resubmit(,64)
+ cookie=0xcde88385, duration=363.140s, table=64, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg10=0x1/0x1,reg15=0x2,metadata=0x2 actions=push:NXM_OF_IN_PORT[],set_field:ANY->in_port,resubmit(,65),pop:NXM_OF_IN_PORT[]
+ cookie=0x97573742, duration=363.140s, table=64, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg10=0x1/0x1,reg15=0x3,metadata=0x3 actions=push:NXM_OF_IN_PORT[],set_field:ANY->in_port,resubmit(,65),pop:NXM_OF_IN_PORT[]
+ cookie=0x81532dcc, duration=363.140s, table=64, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg10=0x1/0x1,reg15=0x1,metadata=0x2 actions=push:NXM_OF_IN_PORT[],set_field:ANY->in_port,resubmit(,65),pop:NXM_OF_IN_PORT[]
+ cookie=0x6d06ccc6, duration=363.140s, table=64, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg10=0x1/0x1,reg15=0x2,metadata=0x1 actions=push:NXM_OF_IN_PORT[],set_field:ANY->in_port,resubmit(,65),pop:NXM_OF_IN_PORT[]
+ cookie=0x8782d515, duration=363.024s, table=64, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg10=0x1/0x1,reg15=0x1,metadata=0x3 actions=push:NXM_OF_IN_PORT[],set_field:ANY->in_port,resubmit(,65),pop:NXM_OF_IN_PORT[]
+ cookie=0x0, duration=493.865s, table=64, n_packets=29, n_bytes=1846, idle_age=64, priority=0 actions=resubmit(,65)
+ cookie=0x6d06ccc6, duration=363.140s, table=65, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x2,metadata=0x1 actions=clone(ct_clear,set_field:0->reg11,set_field:0->reg12,set_field:0/0xffff->reg13,set_field:0x1->reg11,set_field:0x5->reg12,set_field:0x2->metadata,set_field:0x1->reg14,set_field:0->reg10,set_field:0->reg15,set_field:0->reg0,set_field:0->reg1,set_field:0->reg2,set_field:0->reg3,set_field:0->reg4,set_field:0->reg5,set_field:0->reg6,set_field:0->reg7,set_field:0->reg8,set_field:0->reg9,resubmit(,8))
+ cookie=0x97573742, duration=363.140s, table=65, n_packets=7, n_bytes=490, idle_age=64, priority=100,reg15=0x3,metadata=0x3 actions=clone(ct_clear,set_field:0->reg11,set_field:0->reg12,set_field:0/0xffff->reg13,set_field:0x1->reg11,set_field:0x5->reg12,set_field:0x2->metadata,set_field:0x2->reg14,set_field:0->reg10,set_field:0->reg15,set_field:0->reg0,set_field:0->reg1,set_field:0->reg2,set_field:0->reg3,set_field:0->reg4,set_field:0->reg5,set_field:0->reg6,set_field:0->reg7,set_field:0->reg8,set_field:0->reg9,resubmit(,8))
+ cookie=0x81532dcc, duration=363.140s, table=65, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x1,metadata=0x2 actions=clone(ct_clear,set_field:0->reg11,set_field:0->reg12,set_field:0/0xffff->reg13,set_field:0x2->reg11,set_field:0x6->reg12,set_field:0x1->metadata,set_field:0x2->reg14,set_field:0->reg10,set_field:0->reg15,set_field:0->reg0,set_field:0->reg1,set_field:0->reg2,set_field:0->reg3,set_field:0->reg4,set_field:0->reg5,set_field:0->reg6,set_field:0->reg7,set_field:0->reg8,set_field:0->reg9,resubmit(,8))
+ cookie=0xcde88385, duration=363.140s, table=65, n_packets=0, n_bytes=0, idle_age=363, priority=100,reg15=0x2,metadata=0x2 actions=clone(ct_clear,set_field:0->reg11,set_field:0->reg12,set_field:0/0xffff->reg13,set_field:0x4->reg11,set_field:0x3->reg12,set_field:0x3->metadata,set_field:0x3->reg14,set_field:0->reg10,set_field:0->reg15,set_field:0->reg0,set_field:0->reg1,set_field:0->reg2,set_field:0->reg3,set_field:0->reg4,set_field:0->reg5,set_field:0->reg6,set_field:0->reg7,set_field:0->reg8,set_field:0->reg9,resubmit(,8))
+ cookie=0x8782d515, duration=363.024s, table=65, n_packets=5, n_bytes=210, idle_age=347, priority=100,reg15=0x1,metadata=0x3 actions=output:1
+ cookie=0x0, duration=493.865s, table=65, n_packets=17, n_bytes=1146, idle_age=64, priority=0 actions=drop
+ cookie=0x0, duration=493.865s, table=80, n_packets=0, n_bytes=0, idle_age=493, priority=0 actions=resubmit(,8)
+ cookie=0x0, duration=493.865s, table=81, n_packets=0, n_bytes=0, idle_age=493, priority=100,ct_state=+est+trk,ip actions=move:NXM_NX_CT_NW_DST[]->NXM_NX_REG1[]
+ cookie=0x0, duration=493.865s, table=82, n_packets=0, n_bytes=0, idle_age=493, priority=100,ct_state=+est+trk,ipv6 actions=move:NXM_NX_CT_IPV6_DST[]->NXM_NX_XXREG1[]
+ cookie=0x0, duration=493.865s, table=83, n_packets=0, n_bytes=0, idle_age=493, priority=100,ct_state=+est+trk actions=move:NXM_NX_CT_TP_DST[]->NXM_NX_REG2[0..15]
+ cookie=0x0, duration=493.865s, table=85, n_packets=0, n_bytes=0, idle_age=493, priority=65535,ct_state=-trk actions=set_field:0/0xff->reg4
+ cookie=0x0, duration=493.865s, table=85, n_packets=0, n_bytes=0, idle_age=493, priority=65534 actions=move:NXM_NX_CT_STATE[0..7]->NXM_NX_REG4[0..7]
+
+
+IP Tables Dump
+==============
+
+sudo iptables --line-numbers -L -nv -t filter
+---------------------------------------------
+
+Chain INPUT (policy ACCEPT 138M packets, 139G bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1     138M  139G LIBVIRT_INP  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 LIBVIRT_FWX  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+2        0     0 LIBVIRT_FWI  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+3        0     0 LIBVIRT_FWO  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain OUTPUT (policy ACCEPT 92M packets, 37G bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1      92M   37G LIBVIRT_OUT  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain LIBVIRT_FWI (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 ACCEPT     0    --  *      virbr0  0.0.0.0/0            192.168.122.0/24     ctstate RELATED,ESTABLISHED
+2        0     0 REJECT     0    --  *      virbr0  0.0.0.0/0            0.0.0.0/0            reject-with icmp-port-unreachable
+
+Chain LIBVIRT_FWO (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 ACCEPT     0    --  virbr0 *       192.168.122.0/24     0.0.0.0/0           
+2        0     0 REJECT     0    --  virbr0 *       0.0.0.0/0            0.0.0.0/0            reject-with icmp-port-unreachable
+
+Chain LIBVIRT_FWX (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 ACCEPT     0    --  virbr0 virbr0  0.0.0.0/0            0.0.0.0/0           
+
+Chain LIBVIRT_INP (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 ACCEPT     17   --  virbr0 *       0.0.0.0/0            0.0.0.0/0            udp dpt:53
+2        0     0 ACCEPT     6    --  virbr0 *       0.0.0.0/0            0.0.0.0/0            tcp dpt:53
+3        0     0 ACCEPT     17   --  virbr0 *       0.0.0.0/0            0.0.0.0/0            udp dpt:67
+4        0     0 ACCEPT     6    --  virbr0 *       0.0.0.0/0            0.0.0.0/0            tcp dpt:67
+
+Chain LIBVIRT_OUT (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 ACCEPT     17   --  *      virbr0  0.0.0.0/0            0.0.0.0/0            udp dpt:53
+2        0     0 ACCEPT     6    --  *      virbr0  0.0.0.0/0            0.0.0.0/0            tcp dpt:53
+3        0     0 ACCEPT     17   --  *      virbr0  0.0.0.0/0            0.0.0.0/0            udp dpt:68
+4        0     0 ACCEPT     6    --  *      virbr0  0.0.0.0/0            0.0.0.0/0            tcp dpt:68
+
+sudo iptables --line-numbers -L -nv -t nat
+------------------------------------------
+
+Chain PREROUTING (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain POSTROUTING (policy ACCEPT 704K packets, 42M bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1     704K   42M LIBVIRT_PRT  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+2        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+3        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+4        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+5        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+6        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+7        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+8        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+9        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+10       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+11       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+12       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+13       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+14       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+15       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+16       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+17       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+18       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+19       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+20       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+21       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+22       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+23       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+24       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+25       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+26       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+27       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+28       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+29       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+30       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+31       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+32       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+33       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+34       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+35       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+36       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+37       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+38       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+39       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+40       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+41       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+42       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+43       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+44       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+45       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+46       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+47       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+48       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+49       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+50       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+51       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+52       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+53       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+54       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+55       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+56       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+57       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+58       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+59       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+60       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+61       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+62       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+63       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+64       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+65       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+66       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+67       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+68       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+69       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+70       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+71       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+72       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+73       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+74       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+75       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+76       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+77       0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
+
+Chain LIBVIRT_PRT (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 RETURN     0    --  *      *       192.168.122.0/24     224.0.0.0/24        
+2        0     0 RETURN     0    --  *      *       192.168.122.0/24     255.255.255.255     
+3        0     0 MASQUERADE  6    --  *      *       192.168.122.0/24    !192.168.122.0/24     masq ports: 1024-65535
+4        0     0 MASQUERADE  17   --  *      *       192.168.122.0/24    !192.168.122.0/24     masq ports: 1024-65535
+5        0     0 MASQUERADE  0    --  *      *       192.168.122.0/24    !192.168.122.0/24    
+
+sudo iptables --line-numbers -L -nv -t mangle
+---------------------------------------------
+
+Chain PREROUTING (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+
+Chain POSTROUTING (policy ACCEPT 92M packets, 37G bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1      92M   37G LIBVIRT_PRT  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain LIBVIRT_PRT (1 references)
+num   pkts bytes target     prot opt in     out     source               destination         
+1        0     0 CHECKSUM   17   --  *      virbr0  0.0.0.0/0            0.0.0.0/0            udp dpt:68 CHECKSUM fill
+
+
+EB Tables Dump
+==============
+
+sudo ebtables -t filter -L
+--------------------------
+
+Bridge table: filter
+
+Bridge chain: INPUT, entries: 0, policy: ACCEPT
+
+Bridge chain: FORWARD, entries: 0, policy: ACCEPT
+
+Bridge chain: OUTPUT, entries: 0, policy: ACCEPT
+
+sudo ebtables -t nat -L
+-----------------------
+
+Bridge table: nat
+
+Bridge chain: PREROUTING, entries: 0, policy: ACCEPT
+
+Bridge chain: OUTPUT, entries: 0, policy: ACCEPT
+
+Bridge chain: POSTROUTING, entries: 0, policy: ACCEPT
+
+
+Compute consoles
+================
+
+
+nova-compute Guru Meditation Report
+===================================
+
+2936356
+killall -e -USR2 nova-compute
+-----------------------------
+
+
+guru meditation report in nova-compute log
+
+neutron-dhcp-agent Guru Meditation Report
+=========================================
+
+Skipping as neutron-dhcp-agent does not appear to be running
+
+neutron-l3-agent Guru Meditation Report
+=======================================
+
+Skipping as neutron-l3-agent does not appear to be running
+
+neutron-metadata-agent Guru Meditation Report
+=============================================
+
+Skipping as neutron-metadata-agent does not appear to be running
+
+neutron-openvswitch-agent Guru Meditation Report
+================================================
+
+Skipping as neutron-openvswitch-agent does not appear to be running
+
+cinder-volume Guru Meditation Report
+====================================
+
+2940197
+2940375
+killall -e -USR2 cinder-volume
+------------------------------
+
+
+guru meditation report in cinder-volume log
