@@ -19,7 +19,7 @@ ps axo user,ppid,pid,pcpu,pmem,vsz,rss,tty,stat,start,time,args
 ---------------------------------------------------------------
 
 USER        PPID     PID %CPU %MEM    VSZ   RSS TT       STAT  STARTED     TIME COMMAND
-root           0       1  0.6  0.0  23168 14460 ?        Ss     Dec 11 01:09:38 /sbin/init
+root           0       1  0.6  0.0  23168 14460 ?        Ss     Dec 11 01:09:45 /sbin/init
 root           0       2  0.0  0.0      0     0 ?        S      Dec 11 00:00:01 [kthreadd]
 root           2       3  0.0  0.0      0     0 ?        S      Dec 11 00:00:00 [pool_workqueue_release]
 root           2       4  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-rcu_g]
@@ -31,8 +31,8 @@ root           2      13  0.0  0.0      0     0 ?        I      Dec 11 00:00:00 
 root           2      14  0.0  0.0      0     0 ?        I      Dec 11 00:00:00 [rcu_tasks_rude_kthread]
 root           2      15  0.0  0.0      0     0 ?        I      Dec 11 00:00:00 [rcu_tasks_trace_kthread]
 root           2      16  0.0  0.0      0     0 ?        S      Dec 11 00:00:40 [ksoftirqd/0]
-root           2      17  0.0  0.0      0     0 ?        I      Dec 11 00:10:00 [rcu_preempt]
-root           2      18  0.0  0.0      0     0 ?        S      Dec 11 00:00:09 [migration/0]
+root           2      17  0.0  0.0      0     0 ?        I      Dec 11 00:10:01 [rcu_preempt]
+root           2      18  0.0  0.0      0     0 ?        S      Dec 11 00:00:10 [migration/0]
 root           2      19  0.0  0.0      0     0 ?        S      Dec 11 00:00:00 [idle_inject/0]
 root           2      20  0.0  0.0      0     0 ?        S      Dec 11 00:00:00 [cpuhp/0]
 root           2      21  0.0  0.0      0     0 ?        S      Dec 11 00:00:00 [cpuhp/1]
@@ -46,7 +46,7 @@ root           2      30  0.0  0.0      0     0 ?        S      Dec 11 00:00:37 
 root           2      33  0.0  0.0      0     0 ?        S      Dec 11 00:00:00 [cpuhp/3]
 root           2      34  0.0  0.0      0     0 ?        S      Dec 11 00:00:00 [idle_inject/3]
 root           2      35  0.0  0.0      0     0 ?        S      Dec 11 00:00:09 [migration/3]
-root           2      36  0.0  0.0      0     0 ?        S      Dec 11 00:00:37 [ksoftirqd/3]
+root           2      36  0.0  0.0      0     0 ?        S      Dec 11 00:00:38 [ksoftirqd/3]
 root           2      43  0.0  0.0      0     0 ?        S      Dec 11 00:00:00 [kdevtmpfs]
 root           2      44  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-inet_]
 root           2      45  0.0  0.0      0     0 ?        S      Dec 11 00:00:00 [kauditd]
@@ -184,7 +184,7 @@ root           2     281  0.0  0.0      0     0 ?        S      Dec 11 00:00:00 
 root           2     282  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-scsi_]
 root           2     340  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-kdmfl]
 root           2     381  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-raid5]
-root           2     432  0.1  0.0      0     0 ?        S      Dec 11 00:14:28 [jbd2/dm-0-8]
+root           2     432  0.1  0.0      0     0 ?        S      Dec 11 00:14:29 [jbd2/dm-0-8]
 root           2     433  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-ext4-]
 root           2     530  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-nvme-]
 root           2     531  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-nvme-]
@@ -202,11 +202,11 @@ root           2     723  0.0  0.0      0     0 ?        S      Dec 11 00:00:00 
 root           2     724  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-ext4-]
 systemd+       1     755  0.0  0.0  22040 10052 ?        Ss     Dec 11 00:00:18 /usr/lib/systemd/systemd-networkd
 systemd+       1     849  0.0  0.0  21336 13008 ?        Ss     Dec 11 00:00:02 /usr/lib/systemd/systemd-resolved
-systemd+       1     863  0.0  0.0  91380  8280 ?        Ssl    Dec 11 00:01:20 /usr/lib/systemd/systemd-timesyncd
+systemd+       1     863  0.0  0.0  91380  8280 ?        Ssl    Dec 11 00:01:21 /usr/lib/systemd/systemd-timesyncd
 root           2     911  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-cfg80]
-message+       1     992  0.1  0.0  10236  5924 ?        Ss     Dec 11 00:11:15 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+message+       1     992  0.1  0.0  10236  5924 ?        Ss     Dec 11 00:11:16 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
 polkitd        1    1005  0.0  0.0 308180  8180 ?        Ssl    Dec 11 00:00:27 /usr/lib/polkit-1/polkitd --no-debug
-root           1    1024  0.0  0.0  18628  9652 ?        Ss     Dec 11 00:03:05 /usr/lib/systemd/systemd-logind
+root           1    1024  0.0  0.0  18628  9652 ?        Ss     Dec 11 00:03:06 /usr/lib/systemd/systemd-logind
 root           1    1025  0.0  0.0  17580  8008 ?        Ss     Dec 11 00:02:57 /usr/lib/systemd/systemd-machined
 root           1    1026  0.0  0.0 468980 13812 ?        Ssl    Dec 11 00:00:07 /usr/libexec/udisks2/udisksd
 root           1    1027  0.0  0.0  71292 15304 ?        Ss     Dec 11 00:00:00 /usr/sbin/virtlockd
@@ -221,16 +221,16 @@ root        1688    1691  0.0  0.0  14792  5736 ?        S      Dec 11 00:00:00 
 root           2    1692  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-targe]
 root           2    1693  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-targe]
 root           2    1694  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-xcopy]
-root        1691    1705  0.0  0.0  15604  7444 ?        S      Dec 11 00:04:13 /var/lib/pcp/pmdas/proc/pmdaproc -d 3
+root        1691    1705  0.0  0.0  15604  7444 ?        S      Dec 11 00:04:14 /var/lib/pcp/pmdas/proc/pmdaproc -d 3
 root        1691    1707  0.0  0.0  14024  5452 ?        S      Dec 11 00:00:02 /var/lib/pcp/pmdas/xfs/pmdaxfs -d 11
-root        1691    1708  0.5  0.0  14968  7104 ?        S      Dec 11 00:58:00 /var/lib/pcp/pmdas/linux/pmdalinux
+root        1691    1708  0.5  0.0  14968  7104 ?        S      Dec 11 00:58:02 /var/lib/pcp/pmdas/linux/pmdalinux
 root        1691    1711  0.0  0.0  14084  5772 ?        S      Dec 11 00:00:02 /var/lib/pcp/pmdas/kvm/pmdakvm -d 95
-pcp            1    1714  0.0  0.0  15564  9532 ?        Ssl    Dec 11 00:03:50 /usr/lib/pcp/bin/pmproxy -F -A
+pcp            1    1714  0.0  0.0  15564  9532 ?        Ssl    Dec 11 00:03:51 /usr/lib/pcp/bin/pmproxy -F -A
 pcp            1    2450  0.0  0.0  14572  6924 ?        S      Dec 11 00:00:03 /usr/bin/pmie -b -m pmie_check -F -P -l /var/log/pcp/pmie/ubuntu/pmie.log -c config.default
 pcp            1    2462  0.0  0.0  13852  4828 ?        Ss     Dec 11 00:00:00 /usr/lib/pcp/bin/pmpause
 libvirt+       1    2468  0.0  0.0  11492  2332 ?        S      Dec 11 00:00:00 /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
 root        2468    2469  0.0  0.0  11492  1292 ?        S      Dec 11 00:00:00 /usr/sbin/dnsmasq --conf-file=/var/lib/libvirt/dnsmasq/default.conf --leasefile-ro --dhcp-script=/usr/lib/libvirt/libvirt_leaseshelper
-pcp            1    2533  0.0  0.0  15536  7628 ?        S      Dec 11 00:00:32 /usr/lib/pcp/bin/pmlogger -N -P -d "/var/log/pcp/pmlogger/LOCALHOSTNAME" -r -T24h10m -c config.default -v 100mb -mreexec %Y%m%d.%H.%M
+pcp            1    2533  0.0  0.0  15680  7756 ?        S      Dec 11 00:00:32 /usr/lib/pcp/bin/pmlogger -N -P -d "/var/log/pcp/pmlogger/LOCALHOSTNAME" -r -T24h10m -c config.default -v 100mb -mreexec %Y%m%d.%H.%M
 pcp            1    2682  0.0  0.0  13852  4772 ?        Ss     Dec 11 00:00:00 /usr/lib/pcp/bin/pmpause
 root           1    3246  0.0  0.0  12024  8312 ?        Ss     Dec 11 00:00:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
 root           2    3426  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 [kworker/R-tls-s]
@@ -241,64 +241,65 @@ root           2  128513  0.0  0.0      0     0 ?        I<     Dec 11 00:00:00 
 root           2  246099  0.0  0.0      0     0 ?        I<     Dec 16 00:00:19 [kworker/2:0H-kblockd]
 root           2  304009  0.0  0.0      0     0 ?        I<     Dec 11 00:00:50 [kworker/1:2H-kblockd]
 root           1  699169  0.0  0.0  53468 12444 ?        Ss     Dec 12 00:00:00 /usr/bin/VGAuthService
-root           1  699170  0.1  0.0 316180  9964 ?        Ssl    Dec 12 00:19:20 /usr/bin/vmtoolsd
-root           1  699183  0.0  0.1 420188 27716 ?        SLsl   Dec 12 00:01:37 /sbin/multipathd -d -s
-root        3246  812324  0.1  0.0  16200 12060 ?        Ss     Dec 13 00:16:27 sshd: root@notty
+root           1  699170  0.1  0.0 316180  9964 ?        Rsl    Dec 12 00:19:28 /usr/bin/vmtoolsd
+root           1  699183  0.0  0.1 420188 27716 ?        SLsl   Dec 12 00:01:38 /sbin/multipathd -d -s
+root        3246  812324  0.1  0.0  16200 12060 ?        Ss     Dec 13 00:16:29 sshd: root@notty
 root           1  812329  0.0  0.0  20104 11324 ?        Ss     Dec 13 00:00:03 /usr/lib/systemd/systemd --user
 root      812329  812331  0.0  0.0  21168  3500 ?        S      Dec 13 00:00:00 (sd-pam)
 root           2  812336  0.0  0.0      0     0 ?        S      Dec 13 00:00:00 [psimon]
-root      812324  812445  0.9  1.2 7848912 207116 ?      Ssl    Dec 13 01:22:34 java -jar remoting.jar -workDir /root/jenkins-agent -jar-cache /root/jenkins-agent/remoting/jarCache
+root      812324  812445  0.9  1.2 7848912 207128 ?      Ssl    Dec 13 01:23:05 java -jar remoting.jar -workDir /root/jenkins-agent -jar-cache /root/jenkins-agent/remoting/jarCache
 root           1 1004678  0.0  0.1 464692 28736 ?        Ssl    Dec 14 00:00:33 /usr/libexec/fwupd/fwupd
 root           2 1085669  0.0  0.0      0     0 ?        I      Dec 16 00:00:09 [kworker/u8:0-dm-thin]
 root           2 1724730  0.0  0.0      0     0 ?        I<     Dec 17 00:00:00 [kworker/0:0H]
 root           2 1797444  0.0  0.0      0     0 ?        I<     Dec 17 00:00:00 [kworker/3:1H]
 root           2 1989816  0.0  0.0      0     0 ?        I<     Dec 17 00:00:00 [kworker/1:0H]
-root           1 2135661  0.0  0.0  13816  1976 ?        Ss     Dec 17 00:00:06 /usr/sbin/iscsid
+root           1 2135661  0.0  0.0  13816  1976 ?        Ss     Dec 17 00:00:07 /usr/sbin/iscsid
 root           1 2135662  0.0  0.0  14200 14184 ?        S<Ls   Dec 17 00:00:00 /usr/sbin/iscsid
 root           1 2142496  0.0  0.0  71296 15628 ?        Ss     Dec 17 00:00:00 /usr/sbin/virtlogd
-root           1 2247439  0.0  0.7 263464 123744 ?       S<s    Dec 17 00:00:22 /usr/lib/systemd/systemd-journald
+root           1 2247439  0.0  0.7 263464 124824 ?       S<s    Dec 17 00:00:23 /usr/lib/systemd/systemd-journald
 root           2 2278161  0.0  0.0      0     0 ?        I<     Dec 17 00:00:00 [kworker/2:2H]
 root           2 2370305  0.0  0.0      0     0 ?        I<     Dec 14 00:00:41 [kworker/3:2H-kblockd]
 root           2 2417920  0.0  0.0      0     0 ?        I    11:13:04 00:00:02 [kworker/u8:2-ext4-rsv-conversion]
-root           2 2564358  0.0  0.0      0     0 ?        I    21:39:35 00:00:00 [kworker/u9:4-writeback]
-root           1 2590907  0.0  0.0  96924 12620 ?        Ss   21:48:59 00:00:00 /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
-haproxy  2590907 2590951  0.0  0.0 246216  6952 ?        Sl   21:48:59 00:00:00 /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
-root           2 2593245  0.0  0.0      0     0 ?        S    21:49:18 00:00:00 [psimon]
-root           2 2595388  0.0  0.0      0     0 ?        I    22:33:31 00:00:02 [kworker/u10:2-events_unbound]
-root           2 2597173  0.8  0.0      0     0 ?        I    23:25:03 00:01:10 [kworker/2:0-cgroup_free]
-root           2 2597472  0.4  0.0      0     0 ?        I    23:28:12 00:00:33 [kworker/3:0-cgroup_free]
-root           2 2597605  0.0  0.0      0     0 ?        I    23:46:02 00:00:00 [kworker/u11:1-events_power_efficient]
-root           2 2598630  0.0  0.0      0     0 ?        I    00:05:05 00:00:00 [kworker/u12:1-flush-252:0]
-root           2 2598912  1.6  0.0      0     0 ?        I    00:10:00 00:01:27 [kworker/2:2-events]
-root           2 2599457  0.0  0.0      0     0 ?        I    00:13:30 00:00:01 [kworker/u10:3-writeback]
-root           2 2599505  0.0  0.0      0     0 ?        I    00:20:00 00:00:00 [kworker/1:1-cgroup_free]
-root           2 2600468  0.0  0.0      0     0 ?        I    00:35:42 00:00:00 [kworker/u12:3-writeback]
-root           2 2600555  0.0  0.0      0     0 ?        I    00:45:28 00:00:00 [kworker/u9:1-events_freezable_power_]
-root           2 2600591  0.5  0.0      0     0 ?        I    00:50:00 00:00:18 [kworker/0:0-events]
-root           2 2600604  0.0  0.0      0     0 ?        I    00:51:58 00:00:01 [kworker/u10:1-events_power_efficient]
-root           2 2601205  0.1  0.0      0     0 ?        I    00:55:10 00:00:02 [kworker/1:0-events]
-root           2 2601661  0.1  0.0      0     0 ?        I    01:20:00 00:00:01 [kworker/3:3-events]
-root           2 2602351  0.0  0.0      0     0 ?        I    01:25:10 00:00:00 [kworker/0:3-cgroup_free]
-root           2 2602352  0.0  0.0      0     0 ?        I    01:25:10 00:00:00 [kworker/u12:0-events_unbound]
-root           2 2602569  0.0  0.0      0     0 ?        I    01:29:36 00:00:00 [kworker/u11:0-events_power_efficient]
-root           2 2602579  0.0  0.0      0     0 ?        I    01:30:05 00:00:00 [kworker/u9:2-events_unbound]
+root           2 2600555  0.0  0.0      0     0 ?        I    00:45:28 00:00:00 [kworker/u9:1-events_unbound]
+root           2 2600591  0.5  0.0      0     0 ?        I    00:50:00 00:00:37 [kworker/0:0-events]
+root           2 2601205  0.4  0.0      0     0 ?        I    00:55:10 00:00:29 [kworker/1:0-events]
+root           2 2602579  0.0  0.0      0     0 ?        I    01:30:05 00:00:00 [kworker/u9:2-events_power_efficient]
 root           2 2602616  0.0  0.0      0     0 ?        I    01:35:32 00:00:00 [kworker/u11:2-writeback]
-root           2 2602900  0.0  0.0      0     0 ?        I    01:40:00 00:00:00 [kworker/3:1]
-root           1 2602954  0.0  0.0   2804   984 ?        S    01:40:15 00:00:00 sh -c (cp '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/script.sh' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/script.sh.copy'; { while [ -d '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885' -a \! -f '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-result.txt' ]; do touch '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-log.txt'; sleep 3; done } & jsc=durable-47a4cf96a3f0b15f575f7d5d14bbdeb30dab0352c3c288bcefab1603953048d4; JENKINS_SERVER_COOKIE=$jsc 'sh' -xe  '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/script.sh.copy' > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-log.txt' 2>&1; echo $? > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-result.txt.tmp'; mv '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-result.txt.tmp' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-result.txt'; wait) >&- 2>&- &
-root     2602954 2602956  0.0  0.0   2804   924 ?        S    01:40:15 00:00:00 sh -c (cp '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/script.sh' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/script.sh.copy'; { while [ -d '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885' -a \! -f '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-result.txt' ]; do touch '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-log.txt'; sleep 3; done } & jsc=durable-47a4cf96a3f0b15f575f7d5d14bbdeb30dab0352c3c288bcefab1603953048d4; JENKINS_SERVER_COOKIE=$jsc 'sh' -xe  '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/script.sh.copy' > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-log.txt' 2>&1; echo $? > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-result.txt.tmp'; mv '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-result.txt.tmp' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/jenkins-result.txt'; wait) >&- 2>&- &
-root     2602954 2602957  0.0  0.0   2800  1916 ?        S    01:40:15 00:00:00 sh -xe /root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-de19e885/script.sh.copy
-root     2602957 2602963  0.0  0.0  16920  7312 ?        S    01:40:15 00:00:00 sudo -u stack bash -c export TERM=xterm-256color; cd /opt/stack/devstack && ./stack.sh
-stack    2602963 2602964  0.0  0.0   7340  3576 ?        S    01:40:15 00:00:00 bash -c export TERM=xterm-256color; cd /opt/stack/devstack && ./stack.sh
-stack    2602964 2602965  6.7  0.0   9820  6236 ?        S    01:40:15 00:00:02 bash ./stack.sh
-stack    2602965 2605547  0.8  0.0  20016 12620 ?        S    01:40:29 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-19-014029
-stack    2602965 2605556  0.5  0.0  20016 12600 ?        S    01:40:29 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-19-014029.summary.2026-12-19-014029
-root           2 2606064  0.0  0.0      0     0 ?        I    01:40:33 00:00:00 [kworker/0:1]
-root           1 2606211  0.9  0.1 372600 21076 ?        Ssl  01:40:35 00:00:00 /usr/libexec/packagekitd
-root        1140 2606250  0.0  0.0   5684  2172 ?        S    01:40:38 00:00:00 sleep 60
-root     2602956 2606835  0.0  0.0   5684  2176 ?        S    01:40:48 00:00:00 sleep 3
-stack    2602965 2606934 62.5  0.0  20352 13448 ?        S    01:40:48 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/worlddump.py -d /opt/stack/logs
-stack    2606934 2606937  0.0  0.0   2800  1844 ?        S    01:40:48 00:00:00 /bin/sh -c ps axo user,ppid,pid,pcpu,pmem,vsz,rss,tty,stat,start,time,args
-stack    2606937 2606938  0.0  0.0  11020  4696 ?        R    01:40:48 00:00:00 ps axo user,ppid,pid,pcpu,pmem,vsz,rss,tty,stat,start,time,args
+root           2 2609301  1.1  0.0      0     0 ?        I    01:41:35 00:00:43 [kworker/2:1-events]
+root           2 2611305  0.0  0.0      0     0 ?        I    01:41:51 00:00:00 [kworker/u12:2-flush-252:0]
+root           1 2617563  0.0  0.0  96924 12772 ?        Ss   01:42:33 00:00:00 /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+haproxy  2617563 2617594  0.0  0.0 246216  7004 ?        Sl   01:42:33 00:00:00 /usr/sbin/haproxy -Ws -f /etc/haproxy/haproxy.cfg -p /run/haproxy.pid -S /run/haproxy-master.sock
+root           2 2621570  0.0  0.0      0     0 ?        S    01:43:04 00:00:00 [psimon]
+root           2 2622741  0.0  0.0      0     0 ?        I    02:03:02 00:00:00 [kworker/u11:0-events_power_efficient]
+root           2 2622748  0.0  0.0      0     0 ?        I    02:04:08 00:00:00 [kworker/u10:0-flush-252:0]
+root           2 2622755  0.0  0.0      0     0 ?        I    02:04:54 00:00:00 [kworker/u11:1-events_power_efficient]
+root           2 2622773  0.0  0.0      0     0 ?        I    02:07:18 00:00:00 [kworker/u12:1-events_power_efficient]
+root           2 2622796  0.4  0.0      0     0 ?        I    02:09:59 00:00:09 [kworker/3:3-events]
+root           2 2622810  0.0  0.0      0     0 ?        I    02:12:25 00:00:00 [kworker/u12:0-events_power_efficient]
+root           2 2622823  0.0  0.0      0     0 ?        I    02:14:13 00:00:00 [kworker/u10:2-events_unbound]
+root           2 2622872  0.0  0.0      0     0 ?        I    02:20:00 00:00:00 [kworker/2:0-cgroup_free]
+root           2 2623562  0.0  0.0      0     0 ?        I    02:25:14 00:00:00 [kworker/1:2-cgroup_free]
+root           2 2623775  0.0  0.0      0     0 ?        I    02:28:14 00:00:00 [kworker/3:2-cgroup_free]
+root           2 2623776  0.0  0.0      0     0 ?        I    02:28:27 00:00:00 [kworker/u10:4-flush-252:0]
+root           2 2623792  0.0  0.0      0     0 ?        I    02:30:00 00:00:00 [kworker/0:1-cgroup_free]
+root           2 2623793  0.0  0.0      0     0 ?        I    02:30:23 00:00:00 [kworker/u9:0-events_power_efficient]
+root           2 2623819  0.0  0.0      0     0 ?        I    02:34:19 00:00:00 [kworker/u12:3-flush-252:0]
+root           2 2623864  0.0  0.0      0     0 ?        I    02:40:00 00:00:00 [kworker/3:0-cgroup_free]
+root        1140 2624170  0.0  0.0   5684  2176 ?        S    02:43:47 00:00:00 sleep 60
+root           1 2624197  0.0  0.0   2804   984 ?        S    02:43:50 00:00:00 sh -c (cp '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/script.sh' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/script.sh.copy'; { while [ -d '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648' -a \! -f '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-result.txt' ]; do touch '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-log.txt'; sleep 3; done } & jsc=durable-47a4cf96a3f0b15f575f7d5d14bbdeb30dab0352c3c288bcefab1603953048d4; JENKINS_SERVER_COOKIE=$jsc 'sh' -xe  '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/script.sh.copy' > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-log.txt' 2>&1; echo $? > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-result.txt.tmp'; mv '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-result.txt.tmp' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-result.txt'; wait) >&- 2>&- &
+root     2624197 2624199  0.0  0.0   2804   924 ?        S    02:43:50 00:00:00 sh -c (cp '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/script.sh' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/script.sh.copy'; { while [ -d '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648' -a \! -f '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-result.txt' ]; do touch '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-log.txt'; sleep 3; done } & jsc=durable-47a4cf96a3f0b15f575f7d5d14bbdeb30dab0352c3c288bcefab1603953048d4; JENKINS_SERVER_COOKIE=$jsc 'sh' -xe  '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/script.sh.copy' > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-log.txt' 2>&1; echo $? > '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-result.txt.tmp'; mv '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-result.txt.tmp' '/root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/jenkins-result.txt'; wait) >&- 2>&- &
+root     2624197 2624200  0.0  0.0   2800  1920 ?        S    02:43:50 00:00:00 sh -xe /root/jenkins-agent/workspace/OpenstackCI/AlletraMP CI/Openstack iSCSi CI@tmp/durable-19079648/script.sh.copy
+root     2624200 2624206  0.0  0.0  16916  7344 ?        S    02:43:50 00:00:00 sudo -u stack bash -c export TERM=xterm-256color; cd /opt/stack/devstack && ./stack.sh
+stack    2624206 2624207  0.0  0.0   7340  3536 ?        S    02:43:50 00:00:00 bash -c export TERM=xterm-256color; cd /opt/stack/devstack && ./stack.sh
+stack    2624207 2624208  6.6  0.0   9820  6216 ?        S    02:43:50 00:00:02 bash ./stack.sh
+stack    2624208 2626789  0.8  0.0  20016 12612 ?        S    02:44:04 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-19-024404
+stack    2624208 2626798  0.5  0.0  20016 12652 ?        S    02:44:04 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-19-024404.summary.2026-12-19-024404
+root           2 2627302  0.0  0.0      0     0 ?        I    02:44:08 00:00:00 [kworker/1:1]
+root           1 2627451  0.6  0.1 372600 21008 ?        Ssl  02:44:09 00:00:00 /usr/libexec/packagekitd
+root     2624199 2628163  0.0  0.0   5684  2172 ?        S    02:44:23 00:00:00 sleep 3
+stack    2624208 2628170 61.1  0.0  20352 13452 ?        S    02:44:23 00:00:00 /usr/bin/python3.12 /opt/stack/devstack/tools/worlddump.py -d /opt/stack/logs
+stack    2628170 2628173  0.0  0.0   2800  1848 ?        S    02:44:23 00:00:00 /bin/sh -c ps axo user,ppid,pid,pcpu,pmem,vsz,rss,tty,stat,start,time,args
+stack    2628173 2628174  700  0.0  11020  4716 ?        R    02:44:23 00:00:00 ps axo user,ppid,pid,pcpu,pmem,vsz,rss,tty,stat,start,time,args
 
 
 Network Dump
@@ -430,9 +431,9 @@ num   pkts bytes target     prot opt in     out     source               destina
 Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
 num   pkts bytes target     prot opt in     out     source               destination         
 
-Chain POSTROUTING (policy ACCEPT 577K packets, 35M bytes)
+Chain POSTROUTING (policy ACCEPT 579K packets, 35M bytes)
 num   pkts bytes target     prot opt in     out     source               destination         
-1     577K   35M LIBVIRT_PRT  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+1     579K   35M LIBVIRT_PRT  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
 2        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
 3        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
 4        0     0 MASQUERADE  0    --  *      ens192  172.24.4.0/24        0.0.0.0/0           
