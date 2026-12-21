@@ -1,0 +1,189 @@
+2026-12-21 19:39:31.232 | +[38;5;242m./stack.sh:main:491                      (B[m exec
+2026-12-21 19:39:31.232 | +[38;5;242m./stack.sh:main:499                      (B[m echo_summary 'stack.sh log /opt/stack/logs/stack.sh.log.2026-12-21-193930'
+2026-12-21 19:39:31.232 | ++[38;5;242m./stack.sh:main:491                      (B[m /usr/bin/python3.12 /opt/stack/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-21-193930.summary.2026-12-21-193930
+2026-12-21 19:39:31.232 | +[38;5;242m./stack.sh:echo_summary:444              (B[m [[ -t 3 ]]
+2026-12-21 19:39:31.232 | +[38;5;242m./stack.sh:echo_summary:450              (B[m echo -e stack.sh log /opt/stack/logs/stack.sh.log.2026-12-21-193930
+2026-12-21 19:39:31.232 | +[38;5;242m./stack.sh:main:501                      (B[m ln -sf /opt/stack/logs/stack.sh.log.2026-12-21-193930 /opt/stack/logs/stack.sh.log
+2026-12-21 19:39:31.448 | +[38;5;242m./stack.sh:main:502                      (B[m ln -sf /opt/stack/logs/stack.sh.log.2026-12-21-193930.summary.2026-12-21-193930 /opt/stack/logs/stack.sh.log.summary
+2026-12-21 19:39:31.530 | +[38;5;242m./stack.sh:main:517                      (B[m check_path_perm_sanity /opt/stack
+2026-12-21 19:39:31.552 | +[38;5;242mfunctions:check_path_perm_sanity:615     (B[m local real_path
+2026-12-21 19:39:31.579 | ++[38;5;242mfunctions:check_path_perm_sanity:616     (B[m readlink -f /opt/stack
+2026-12-21 19:39:31.633 | +[38;5;242mfunctions:check_path_perm_sanity:616     (B[m real_path=/opt/stack
+2026-12-21 19:39:31.659 | +[38;5;242mfunctions:check_path_perm_sanity:617     (B[m local rebuilt_path=
+2026-12-21 19:39:31.686 | ++[38;5;242mfunctions:check_path_perm_sanity:618     (B[m tr / ' '
+2026-12-21 19:39:31.687 | ++[38;5;242mfunctions:check_path_perm_sanity:618     (B[m echo /opt/stack
+2026-12-21 19:39:31.716 | +[38;5;242mfunctions:check_path_perm_sanity:618     (B[m for i in $(echo ${real_path} | tr "/" " ")
+2026-12-21 19:39:31.739 | +[38;5;242mfunctions:check_path_perm_sanity:619     (B[m rebuilt_path=/opt
+2026-12-21 19:39:31.764 | ++[38;5;242mfunctions:check_path_perm_sanity:621     (B[m stat -c %a /opt
+2026-12-21 19:39:31.791 | +[38;5;242mfunctions:check_path_perm_sanity:621     (B[m [[ 755 = 700 ]]
+2026-12-21 19:39:31.815 | +[38;5;242mfunctions:check_path_perm_sanity:618     (B[m for i in $(echo ${real_path} | tr "/" " ")
+2026-12-21 19:39:31.836 | +[38;5;242mfunctions:check_path_perm_sanity:619     (B[m rebuilt_path=/opt/stack
+2026-12-21 19:39:31.864 | ++[38;5;242mfunctions:check_path_perm_sanity:621     (B[m stat -c %a /opt/stack
+2026-12-21 19:39:31.894 | +[38;5;242mfunctions:check_path_perm_sanity:621     (B[m [[ 751 = 700 ]]
+2026-12-21 19:39:31.916 | +[38;5;242m./stack.sh:main:523                      (B[m trap exit_trap EXIT
+2026-12-21 19:39:31.940 | +[38;5;242m./stack.sh:main:564                      (B[m trap err_trap ERR
+2026-12-21 19:39:31.964 | +[38;5;242m./stack.sh:main:577                      (B[m set -o errexit
+2026-12-21 19:39:31.990 | +[38;5;242m./stack.sh:main:580                      (B[m uname -a
+2026-12-21 19:39:31.995 | Linux ubuntu 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+2026-12-21 19:39:32.020 | +[38;5;242m./stack.sh:main:583                      (B[m SSL_BUNDLE_FILE=/opt/stack/data/ca-bundle.pem
+2026-12-21 19:39:32.043 | +[38;5;242m./stack.sh:main:584                      (B[m rm -f /opt/stack/data/ca-bundle.pem
+2026-12-21 19:39:32.074 | +[38;5;242m./stack.sh:main:587                      (B[m source /opt/stack/devstack/lib/database
+2026-12-21 19:39:32.289 | +[38;5;242m./stack.sh:main:588                      (B[m source /opt/stack/devstack/lib/rpc_backend
+2026-12-21 19:39:32.419 | +[38;5;242m./stack.sh:main:591                      (B[m source /opt/stack/devstack/lib/host
+2026-12-21 19:39:32.443 | +++[38;5;242mlib/host:source:12                       (B[m trueorfalse True ENABLE_KSM
+2026-12-21 19:39:32.572 | ++[38;5;242mlib/host:source:12                       (B[m ENABLE_KSM=True
+2026-12-21 19:39:32.599 | +++[38;5;242mlib/host:source:13                       (B[m trueorfalse True ENABLE_KSMTUNED
+2026-12-21 19:39:32.731 | ++[38;5;242mlib/host:source:13                       (B[m ENABLE_KSMTUNED=True
+2026-12-21 19:39:32.757 | +++[38;5;242mlib/host:source:56                       (B[m trueorfalse False ENABLE_ZSWAP
+2026-12-21 19:39:32.884 | ++[38;5;242mlib/host:source:56                       (B[m ENABLE_ZSWAP=False
+2026-12-21 19:39:32.905 | ++[38;5;242mlib/host:source:59                       (B[m ZSWAP_COMPRESSOR=lz4
+2026-12-21 19:39:32.928 | ++[38;5;242mlib/host:source:60                       (B[m ZSWAP_ZPOOL=zsmalloc
+2026-12-21 19:39:32.954 | +++[38;5;242mlib/host:source:82                       (B[m trueorfalse False ENABLE_SYSCTL_MEM_TUNING
+2026-12-21 19:39:33.079 | ++[38;5;242mlib/host:source:82                       (B[m ENABLE_SYSCTL_MEM_TUNING=False
+2026-12-21 19:39:33.105 | +++[38;5;242mlib/host:source:104                      (B[m trueorfalse False ENABLE_SYSCTL_NET_TUNING
+2026-12-21 19:39:33.233 | ++[38;5;242mlib/host:source:104                      (B[m ENABLE_SYSCTL_NET_TUNING=False
+2026-12-21 19:39:33.256 | +[38;5;242m./stack.sh:main:594                      (B[m tune_host
+2026-12-21 19:39:33.282 | +[38;5;242mlib/host:tune_host:125                   (B[m configure_host_mem
+2026-12-21 19:39:33.305 | +[38;5;242mlib/host:configure_host_mem:99           (B[m configure_zswap
+2026-12-21 19:39:33.327 | +[38;5;242mlib/host:configure_zswap:69              (B[m [[ False == \T\r\u\e ]]
+2026-12-21 19:39:33.348 | +[38;5;242mlib/host:configure_host_mem:100          (B[m configure_ksm
+2026-12-21 19:39:33.370 | +[38;5;242mlib/host:configure_ksm:39                (B[m [[ True == \T\r\u\e ]]
+2026-12-21 19:39:33.394 | +[38;5;242mlib/host:configure_ksm:40                (B[m install_package ksmtuned
+2026-12-21 19:39:33.416 | +[38;5;242mfunctions-common:install_package:1438    (B[m update_package_repo
+2026-12-21 19:39:33.439 | +[38;5;242mfunctions-common:update_package_repo:1412 (B[m NO_UPDATE_REPOS=False
+2026-12-21 19:39:33.462 | +[38;5;242mfunctions-common:update_package_repo:1413 (B[m REPOS_UPDATED=False
+2026-12-21 19:39:33.484 | +[38;5;242mfunctions-common:update_package_repo:1414 (B[m RETRY_UPDATE=False
+2026-12-21 19:39:33.507 | +[38;5;242mfunctions-common:update_package_repo:1416 (B[m [[ False = \T\r\u\e ]]
+2026-12-21 19:39:33.529 | +[38;5;242mfunctions-common:update_package_repo:1420 (B[m is_ubuntu
+2026-12-21 19:39:33.554 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-21 19:39:33.578 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-21 19:39:33.600 | +[38;5;242mfunctions-common:update_package_repo:1421 (B[m apt_get_update
+2026-12-21 19:39:33.621 | +[38;5;242mfunctions-common:apt_get_update:1166     (B[m [[ False == \T\r\u\e ]]
+2026-12-21 19:39:33.642 | +[38;5;242mfunctions-common:apt_get_update:1171     (B[m [[ False = \T\r\u\e ]]
+2026-12-21 19:39:33.664 | +[38;5;242mfunctions-common:apt_get_update:1173     (B[m local sudo=sudo
+2026-12-21 19:39:33.689 | ++[38;5;242mfunctions-common:apt_get_update:1174     (B[m id -u
+2026-12-21 19:39:33.716 | +[38;5;242mfunctions-common:apt_get_update:1174     (B[m [[ 1001 = \0 ]]
+2026-12-21 19:39:33.739 | +[38;5;242mfunctions-common:apt_get_update:1177     (B[m time_start apt-get-update
+2026-12-21 19:39:33.764 | +[38;5;242mfunctions-common:time_start:2406         (B[m local name=apt-get-update
+2026-12-21 19:39:33.787 | +[38;5;242mfunctions-common:time_start:2407         (B[m local start_time=
+2026-12-21 19:39:33.810 | +[38;5;242mfunctions-common:time_start:2408         (B[m [[ -n '' ]]
+2026-12-21 19:39:33.836 | ++[38;5;242mfunctions-common:time_start:2411         (B[m date +%s%3N
+2026-12-21 19:39:33.863 | +[38;5;242mfunctions-common:time_start:2411         (B[m _TIME_START[$name]=1797881973840
+2026-12-21 19:39:33.885 | +[38;5;242mfunctions-common:apt_get_update:1179     (B[m local 'proxies=http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.5.87,10.201.4.29,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 '
+2026-12-21 19:39:33.909 | +[38;5;242mfunctions-common:apt_get_update:1180     (B[m local 'update_cmd=sudo http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.5.87,10.201.4.29,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208  apt-get update'
+2026-12-21 19:39:33.931 | +[38;5;242mfunctions-common:apt_get_update:1181     (B[m timeout 300 sh -c 'while ! sudo http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.5.87,10.201.4.29,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208  apt-get update; do sleep 30; done'
+2026-12-21 19:39:35.813 | Hit:1 https://security.ubuntu.com/ubuntu noble-security InRelease
+2026-12-21 19:39:35.827 | Hit:2 https://in.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-21 19:39:36.198 | Hit:3 https://in.archive.ubuntu.com/ubuntu noble-updates InRelease
+2026-12-21 19:39:36.559 | Hit:4 https://in.archive.ubuntu.com/ubuntu noble-backports InRelease
+2026-12-21 19:39:42.658 | Reading package lists...
+2026-12-21 19:39:42.728 | +[38;5;242mfunctions-common:apt_get_update:1185     (B[m REPOS_UPDATED=True
+2026-12-21 19:39:42.745 | +[38;5;242mfunctions-common:apt_get_update:1187     (B[m time_stop apt-get-update
+2026-12-21 19:39:42.763 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-21 19:39:42.781 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-21 19:39:42.801 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-21 19:39:42.824 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-21 19:39:42.846 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-21 19:39:42.868 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=apt-get-update
+2026-12-21 19:39:42.890 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1797881973840
+2026-12-21 19:39:42.914 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1797881973840 ]]
+2026-12-21 19:39:42.939 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-21 19:39:42.972 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1797881982944
+2026-12-21 19:39:42.997 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=9104
+2026-12-21 19:39:43.020 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=0
+2026-12-21 19:39:43.043 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-21 19:39:43.065 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=9104
+2026-12-21 19:39:43.089 | +[38;5;242mfunctions-common:install_package:1439    (B[m real_install_package ksmtuned
+2026-12-21 19:39:43.113 | +[38;5;242mfunctions-common:real_install_package:1426 (B[m is_ubuntu
+2026-12-21 19:39:43.136 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-21 19:39:43.161 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-21 19:39:43.184 | +[38;5;242mfunctions-common:real_install_package:1427 (B[m apt_get install ksmtuned
+2026-12-21 19:39:43.324 | +[38;5;242mfunctions-common:apt_get:1207            (B[m sudo DEBIAN_FRONTEND=noninteractive http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.5.87,10.201.4.29,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 apt-get --option Dpkg::Options::=--force-confold --assume-yes install ksmtuned
+2026-12-21 19:39:43.379 | E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem. 
+2026-12-21 19:39:43.410 | +[38;5;242mfunctions-common:apt_get:1211            (B[m result=100
+2026-12-21 19:39:43.431 | +[38;5;242mfunctions-common:apt_get:1214            (B[m time_stop apt-get
+2026-12-21 19:39:43.456 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-21 19:39:43.480 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-21 19:39:43.502 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-21 19:39:43.526 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-21 19:39:43.547 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-21 19:39:43.568 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=apt-get
+2026-12-21 19:39:43.591 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1797881983300
+2026-12-21 19:39:43.614 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1797881983300 ]]
+2026-12-21 19:39:43.637 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-21 19:39:43.666 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1797881983642
+2026-12-21 19:39:43.691 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=342
+2026-12-21 19:39:43.716 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=504
+2026-12-21 19:39:43.738 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-21 19:39:43.762 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=846
+2026-12-21 19:39:43.785 | +[38;5;242mfunctions-common:apt_get:1215            (B[m return 100
+2026-12-21 19:39:43.813 | +[38;5;242mfunctions-common:install_package:1440    (B[m RETRY_UPDATE=True
+2026-12-21 19:39:43.838 | +[38;5;242mfunctions-common:install_package:1440    (B[m update_package_repo
+2026-12-21 19:39:43.860 | +[38;5;242mfunctions-common:update_package_repo:1412 (B[m NO_UPDATE_REPOS=False
+2026-12-21 19:39:43.888 | +[38;5;242mfunctions-common:update_package_repo:1413 (B[m REPOS_UPDATED=True
+2026-12-21 19:39:43.913 | +[38;5;242mfunctions-common:update_package_repo:1414 (B[m RETRY_UPDATE=True
+2026-12-21 19:39:43.938 | +[38;5;242mfunctions-common:update_package_repo:1416 (B[m [[ False = \T\r\u\e ]]
+2026-12-21 19:39:43.963 | +[38;5;242mfunctions-common:update_package_repo:1420 (B[m is_ubuntu
+2026-12-21 19:39:43.987 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-21 19:39:44.010 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-21 19:39:44.028 | +[38;5;242mfunctions-common:update_package_repo:1421 (B[m apt_get_update
+2026-12-21 19:39:44.048 | +[38;5;242mfunctions-common:apt_get_update:1166     (B[m [[ True == \T\r\u\e ]]
+2026-12-21 19:39:44.072 | +[38;5;242mfunctions-common:apt_get_update:1166     (B[m [[ True != \T\r\u\e ]]
+2026-12-21 19:39:44.093 | +[38;5;242mfunctions-common:apt_get_update:1171     (B[m [[ False = \T\r\u\e ]]
+2026-12-21 19:39:44.115 | +[38;5;242mfunctions-common:apt_get_update:1173     (B[m local sudo=sudo
+2026-12-21 19:39:44.140 | ++[38;5;242mfunctions-common:apt_get_update:1174     (B[m id -u
+2026-12-21 19:39:44.170 | +[38;5;242mfunctions-common:apt_get_update:1174     (B[m [[ 1001 = \0 ]]
+2026-12-21 19:39:44.195 | +[38;5;242mfunctions-common:apt_get_update:1177     (B[m time_start apt-get-update
+2026-12-21 19:39:44.217 | +[38;5;242mfunctions-common:time_start:2406         (B[m local name=apt-get-update
+2026-12-21 19:39:44.239 | +[38;5;242mfunctions-common:time_start:2407         (B[m local start_time=
+2026-12-21 19:39:44.262 | +[38;5;242mfunctions-common:time_start:2408         (B[m [[ -n '' ]]
+2026-12-21 19:39:44.285 | ++[38;5;242mfunctions-common:time_start:2411         (B[m date +%s%3N
+2026-12-21 19:39:44.313 | +[38;5;242mfunctions-common:time_start:2411         (B[m _TIME_START[$name]=1797881984289
+2026-12-21 19:39:44.335 | +[38;5;242mfunctions-common:apt_get_update:1179     (B[m local 'proxies=http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.5.87,10.201.4.29,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 '
+2026-12-21 19:39:44.358 | +[38;5;242mfunctions-common:apt_get_update:1180     (B[m local 'update_cmd=sudo http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.5.87,10.201.4.29,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208  apt-get update'
+2026-12-21 19:39:44.380 | +[38;5;242mfunctions-common:apt_get_update:1181     (B[m timeout 300 sh -c 'while ! sudo http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.5.87,10.201.4.29,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208  apt-get update; do sleep 30; done'
+2026-12-21 19:39:45.873 | Hit:1 https://in.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-21 19:39:45.873 | Hit:2 https://security.ubuntu.com/ubuntu noble-security InRelease
+2026-12-21 19:39:46.138 | Hit:3 https://in.archive.ubuntu.com/ubuntu noble-updates InRelease
+2026-12-21 19:39:46.443 | Hit:4 https://in.archive.ubuntu.com/ubuntu noble-backports InRelease
+2026-12-21 19:39:49.466 | Reading package lists...
+2026-12-21 19:39:49.543 | +[38;5;242mfunctions-common:apt_get_update:1185     (B[m REPOS_UPDATED=True
+2026-12-21 19:39:49.565 | +[38;5;242mfunctions-common:apt_get_update:1187     (B[m time_stop apt-get-update
+2026-12-21 19:39:49.587 | +[38;5;242mfunctions-common:time_stop:2420          (B[m local name
+2026-12-21 19:39:49.609 | +[38;5;242mfunctions-common:time_stop:2421          (B[m local end_time
+2026-12-21 19:39:49.633 | +[38;5;242mfunctions-common:time_stop:2422          (B[m local elapsed_time
+2026-12-21 19:39:49.658 | +[38;5;242mfunctions-common:time_stop:2423          (B[m local total
+2026-12-21 19:39:49.681 | +[38;5;242mfunctions-common:time_stop:2424          (B[m local start_time
+2026-12-21 19:39:49.704 | +[38;5;242mfunctions-common:time_stop:2426          (B[m name=apt-get-update
+2026-12-21 19:39:49.726 | +[38;5;242mfunctions-common:time_stop:2427          (B[m start_time=1797881984289
+2026-12-21 19:39:49.750 | +[38;5;242mfunctions-common:time_stop:2429          (B[m [[ -z 1797881984289 ]]
+2026-12-21 19:39:49.777 | ++[38;5;242mfunctions-common:time_stop:2432          (B[m date +%s%3N
+2026-12-21 19:39:49.807 | +[38;5;242mfunctions-common:time_stop:2432          (B[m end_time=1797881989781
+2026-12-21 19:39:49.833 | +[38;5;242mfunctions-common:time_stop:2433          (B[m elapsed_time=5492
+2026-12-21 19:39:49.855 | +[38;5;242mfunctions-common:time_stop:2434          (B[m total=9104
+2026-12-21 19:39:49.879 | +[38;5;242mfunctions-common:time_stop:2436          (B[m _TIME_START[$name]=
+2026-12-21 19:39:49.901 | +[38;5;242mfunctions-common:time_stop:2437          (B[m _TIME_TOTAL[$name]=14596
+2026-12-21 19:39:49.927 | +[38;5;242mfunctions-common:install_package:1440    (B[m real_install_package ksmtuned
+2026-12-21 19:39:49.950 | +[38;5;242mfunctions-common:real_install_package:1426 (B[m is_ubuntu
+2026-12-21 19:39:49.978 | +[38;5;242mfunctions-common:is_ubuntu:546           (B[m [[ -z deb ]]
+2026-12-21 19:39:50.004 | +[38;5;242mfunctions-common:is_ubuntu:549           (B[m '[' deb = deb ']'
+2026-12-21 19:39:50.032 | +[38;5;242mfunctions-common:real_install_package:1427 (B[m apt_get install ksmtuned
+2026-12-21 19:39:50.177 | +[38;5;242mfunctions-common:apt_get:1207            (B[m sudo DEBIAN_FRONTEND=noninteractive http_proxy=http://10.120.61.146:80 https_proxy=http://10.120.61.146:443 no_proxy=10.132.239.244,10.201.5.87,10.201.4.29,10.201.3.85,10.201.3.86,localhost,127.0.0.1,10.201.4.31,10.201.4.32,10.201.4.33,10.201.4.34,10.201.1.221,172.28.65.17,172.28.65.18,172.28.65.207,172.28.65.208 apt-get --option Dpkg::Options::=--force-confold --assume-yes install ksmtuned
+2026-12-21 19:39:50.233 | E: dpkg was interrupted, you must manually run 'sudo dpkg --configure -a' to correct the problem. 
+2026-12-21 19:39:50.268 | +[38;5;242mfunctions-common:apt_get:1               (B[m exit_trap
+2026-12-21 19:39:50.294 | +[38;5;242m./stack.sh:exit_trap:525                 (B[m local r=100
+2026-12-21 19:39:50.321 | ++[38;5;242m./stack.sh:exit_trap:526                 (B[m jobs -p
+2026-12-21 19:39:50.349 | +[38;5;242m./stack.sh:exit_trap:526                 (B[m jobs=
+2026-12-21 19:39:50.374 | +[38;5;242m./stack.sh:exit_trap:529                 (B[m [[ -n '' ]]
+2026-12-21 19:39:50.399 | +[38;5;242m./stack.sh:exit_trap:535                 (B[m '[' -f '' ']'
+2026-12-21 19:39:50.423 | +[38;5;242m./stack.sh:exit_trap:540                 (B[m kill_spinner
+2026-12-21 19:39:50.449 | +[38;5;242m./stack.sh:kill_spinner:435              (B[m '[' '!' -z '' ']'
+2026-12-21 19:39:50.475 | +[38;5;242m./stack.sh:exit_trap:542                 (B[m [[ 100 -ne 0 ]]
+2026-12-21 19:39:50.500 | +[38;5;242m./stack.sh:exit_trap:543                 (B[m echo 'Error on exit'
+2026-12-21 19:39:50.500 | Error on exit
+2026-12-21 19:39:50.527 | +[38;5;242m./stack.sh:exit_trap:545                 (B[m type -p generate-subunit
+2026-12-21 19:39:50.553 | +[38;5;242m./stack.sh:exit_trap:548                 (B[m [[ -z /opt/stack/logs ]]
+2026-12-21 19:39:50.580 | +[38;5;242m./stack.sh:exit_trap:551                 (B[m /usr/bin/python3.12 /opt/stack/devstack/tools/worlddump.py -d /opt/stack/logs
+2026-12-21 19:39:51.098 | ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (No such file or directory)
+2026-12-21 19:39:51.286 | ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (No such file or directory)
+2026-12-21 19:39:52.285 | +[38;5;242m./stack.sh:exit_trap:560                 (B[m exit 100
